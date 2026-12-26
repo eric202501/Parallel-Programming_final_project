@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-Hant"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>V4 · Residual RMSNorm</title>
+<style>body{margin:3rem auto;max-width:980px;background:#eff4f7;color:#172d40;font:16px/1.6 system-ui;padding:0 1rem}
+img{width:100%;display:block;margin:1rem 0;border-radius:10px}a{color:#126590}h1{line-height:1.2}
+table{width:100%;background:white;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:right;border-bottom:1px solid #dce4ea;padding:.4rem .8rem;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}th{background:#172d40;color:white}
+div{overflow:auto;border-radius:.6rem}summary{cursor:pointer;padding:.8rem 0;font-weight:600}
+details{border-bottom:1px solid #c9d6dd}</style>
+<h1>V4 · Residual RMSNorm</h1><p>GTX 1660 SUPER　/　FP32　/　256 threads per block</p>
+<p>表格列出各尺寸 speedup 的幾何平均，超過 1× 代表加速。大型組為 N ≥ 512 且 H ≥ 4096。點選比較項目可開啟各尺寸的 heatmap。</p>
+<div><table><thead><tr><th>比較項目</th><th>全部 42 組</th><th>大型 6 組</th>
+<th>快 / 慢 / 未定（全部）</th></tr></thead><tbody><tr><td><a href="keep_striped.svg">Retention · Striped scalar</a></td><td>1.113×</td><td>1.477×</td><td>16 / 2 / 24</td></tr><tr><td><a href="keep_packed.svg">Retention · Packed scalar</a></td><td>1.161×</td><td>1.609×</td><td>28 / 1 / 13</td></tr><tr><td><a href="keep_float4.svg">Retention · float4</a></td><td>1.140×</td><td>1.609×</td><td>19 / 1 / 22</td></tr><tr><td><a href="vector_recompute.svg">128-bit 存取 · Recompute</a></td><td>1.069×</td><td>1.010×</td><td>21 / 0 / 21</td></tr><tr><td><a href="vector_keep.svg">128-bit 存取 · Retention</a></td><td>1.050×</td><td>1.010×</td><td>18 / 0 / 24</td></tr><tr><td><a href="packing_recompute.svg">Striped → packed scalar · Recompute</a></td><td>1.001×</td><td>1.007×</td><td>10 / 14 / 18</td></tr><tr><td><a href="packing_keep.svg">Striped → packed scalar · Retention</a></td><td>1.044×</td><td>1.097×</td><td>15 / 11 / 16</td></tr><tr><td><a href="striped_to_float4_recompute.svg">Striped scalar → float4 · Recompute</a></td><td>1.070×</td><td>1.016×</td><td>14 / 2 / 26</td></tr><tr><td><a href="striped_to_float4_keep.svg">Striped scalar → float4 · Retention</a></td><td>1.096×</td><td>1.107×</td><td>17 / 1 / 24</td></tr><tr><td><a href="unrolling.svg">Loop unrolling · Striped scalar recompute</a></td><td>1.069×</td><td>1.019×</td><td>20 / 0 / 22</td></tr></tbody></table></div>
+<p>Retention 比較同一種存取方式下保留與重算 Z 的差異。128-bit 存取比較同一種四元素分組下的 float4 與 packed scalar。H ≤ 256 時 striped 只有一輪，無法觀察 unrolling 效益。</p>
+<p>GPU event 時間取九輪中位數，每輪取七個 trial 平均時間的中位數。比值超過 1.03 且配對 Q1 &gt; 1 才標為快，低於 1/1.03 且配對 Q3 &lt; 1 才標為慢。此為描述性篩選。</p>
+<h2>各尺寸與硬體計數器</h2>
+<p>S 為跨步 scalar，P 為連續四元素 scalar，F 為 float4。R 代表重算，K 代表保留 Z。硬體計數器來自獨立 Nsight Compute 擷取。點選圖表可開啟原始 SVG。</p>
+<details><summary>相對 V1、V2、V3 的加速比</summary>
+<p>42 組幾何平均，欄位時間除以列中 V4 的時間。v3b256 固定每列 256 threads，v3 依原有 policy 選擇 mapping。</p>
+<div><table><thead><tr><th>V4 版本</th><th>v1</th><th>v2</th><th>v3b256</th><th>v3</th></tr></thead><tbody><tr><td>v4_sr_u1</td><td>1.624×</td><td>1.055×</td><td>0.958×</td><td>0.877×</td></tr><tr><td>v4_sr</td><td>1.736×</td><td>1.129×</td><td>1.024×</td><td>0.938×</td></tr><tr><td>v4_sk</td><td>1.933×</td><td>1.256×</td><td>1.140×</td><td>1.044×</td></tr><tr><td>v4_pr</td><td>1.738×</td><td>1.130×</td><td>1.025×</td><td>0.939×</td></tr><tr><td>v4_pk</td><td>2.018×</td><td>1.312×</td><td>1.190×</td><td>1.090×</td></tr><tr><td>v4_fr</td><td>1.858×</td><td>1.208×</td><td>1.096×</td><td>1.004×</td></tr><tr><td>v4_fk</td><td>2.118×</td><td>1.377×</td><td>1.250×</td><td>1.145×</td></tr></tbody></table></div></details><details><summary>Retention</summary><a href="keep_striped.svg"><img loading="lazy" src="keep_striped.svg" alt="keep_striped"></a>
+<a href="keep_packed.svg"><img loading="lazy" src="keep_packed.svg" alt="keep_packed"></a>
+<a href="keep_float4.svg"><img loading="lazy" src="keep_float4.svg" alt="keep_float4"></a>
+</details><details><summary>存取寬度、mapping 與展開</summary><a href="vector_recompute.svg"><img loading="lazy" src="vector_recompute.svg" alt="vector_recompute"></a>
+<a href="vector_keep.svg"><img loading="lazy" src="vector_keep.svg" alt="vector_keep"></a>
+<a href="packing_recompute.svg"><img loading="lazy" src="packing_recompute.svg" alt="packing_recompute"></a>
+<a href="packing_keep.svg"><img loading="lazy" src="packing_keep.svg" alt="packing_keep"></a>
+<a href="striped_to_float4_recompute.svg"><img loading="lazy" src="striped_to_float4_recompute.svg" alt="striped_to_float4_recompute"></a>
+<a href="striped_to_float4_keep.svg"><img loading="lazy" src="striped_to_float4_keep.svg" alt="striped_to_float4_keep"></a>
+<a href="unrolling.svg"><img loading="lazy" src="unrolling.svg" alt="unrolling"></a>
+</details><details><summary>各尺寸的 GPU latency</summary><a href="latency.svg"><img loading="lazy" src="latency.svg" alt="latency"></a>
+</details><details><summary>Registers 與 occupancy</summary><a href="registers.svg"><img loading="lazy" src="registers.svg" alt="registers"></a>
+<a href="occupancy.svg"><img loading="lazy" src="occupancy.svg" alt="occupancy"></a>
+</details><details><summary>記憶體流量、吞吐量與快取</summary><a href="traffic.svg"><img loading="lazy" src="traffic.svg" alt="traffic"></a>
+<a href="throughput.svg"><img loading="lazy" src="throughput.svg" alt="throughput"></a>
+<a href="cache.svg"><img loading="lazy" src="cache.svg" alt="cache"></a>
+</details><details><summary>指令與 sectors</summary><a href="instructions.svg"><img loading="lazy" src="instructions.svg" alt="instructions"></a>
+<a href="sectors.svg"><img loading="lazy" src="sectors.svg" alt="sectors"></a>
+</details><h2>CSV</h2><p><a href="../summary/latency.csv">latency</a> · <a href="../summary/contrasts.csv">contrasts</a> · <a href="../summary/geomeans.csv">geomeans</a> · <a href="../summary/baselines.csv">baselines</a> · <a href="../summary/profiling.csv">profiling</a> · <a href="../summary/verification.csv">verification</a></p></html>

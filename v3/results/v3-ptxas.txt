@@ -1,0 +1,31 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN2v326block_row_kernel_no_unrollILj256EEEvPKfS2_S2_Pfmf' for 'sm_75'
+ptxas info    : Function properties for _ZN2v326block_row_kernel_no_unrollILj256EEEvPKfS2_S2_Pfmf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 1 barriers, 36 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compile time = 9.755 ms
+ptxas info    : Compiling entry function '_ZN2v316block_row_kernelILj512EEEvPKfS2_S2_Pfmf' for 'sm_75'
+ptxas info    : Function properties for _ZN2v316block_row_kernelILj512EEEvPKfS2_S2_Pfmf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 27 registers, used 1 barriers, 68 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compile time = 13.861 ms
+ptxas info    : Compiling entry function '_ZN2v316block_row_kernelILj256EEEvPKfS2_S2_Pfmf' for 'sm_75'
+ptxas info    : Function properties for _ZN2v316block_row_kernelILj256EEEvPKfS2_S2_Pfmf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 27 registers, used 1 barriers, 36 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compile time = 13.928 ms
+ptxas info    : Compiling entry function '_ZN2v316block_row_kernelILj128EEEvPKfS2_S2_Pfmf' for 'sm_75'
+ptxas info    : Function properties for _ZN2v316block_row_kernelILj128EEEvPKfS2_S2_Pfmf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 27 registers, used 1 barriers, 20 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compile time = 13.715 ms
+ptxas info    : Compiling entry function '_ZN2v315warp_row_kernelILj8EEEvPKfS2_S2_Pfmmf' for 'sm_75'
+ptxas info    : Function properties for _ZN2v315warp_row_kernelILj8EEEvPKfS2_S2_Pfmmf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 0 barriers, 404 bytes cmem[0]
+ptxas info    : Compile time = 11.940 ms
+ptxas info    : Compiling entry function '_ZN2v315warp_row_kernelILj4EEEvPKfS2_S2_Pfmmf' for 'sm_75'
+ptxas info    : Function properties for _ZN2v315warp_row_kernelILj4EEEvPKfS2_S2_Pfmmf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 0 barriers, 404 bytes cmem[0]
+ptxas info    : Compile time = 12.260 ms

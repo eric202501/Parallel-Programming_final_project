@@ -1,0 +1,16 @@
+==PROF== Connected to process 18083 (/home/ppl_project/v4/build/ppl_bench)
+Residual + RMSNorm | V0 and shared CUDA harness 1.0
+Mode: profile | cases: 1 | seed: 2026
+Tolerance: |actual - reference| <= 1e-05 + 0.0001 * |reference|
+Epsilon: 1e-06 | max_tolerance_ratio <= 1 means PASS
+GPU: NVIDIA GeForce GTX 1660 SUPER | compute capability 7.5
+
+Case 1/1 | N=8 H=16384 | pattern=random
+==PROF== Profiling "block_row_kernel" - 0: 0%....50%....100% - 34 passes
+  CPU reference generated: 131072 values in 0.507 ms (oracle preparation, not a GPU timing)
+  v3b256: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+
+Summary | reference cases=1 | GPU PASS=1 | FAIL=0 | ERROR=0
+Profiling capture completed; profiler timings are not benchmark results.
+==PROF== Disconnected from process 18083
+==PROF== Report: /home/ppl_project/v4/results/gtx1660s-02/profiling/v3b256_N8_H16384.ncu-repz

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="880" viewBox="0 0 950 880" font-family="system-ui, sans-serif"><title>DRAM throughput</title><rect x="0" y="0" width="950" height="880" rx="2" fill="#ffffff"><title></title></rect><text x="24" y="33" font-size="18" fill="#172d40" text-anchor="start" font-weight="650">DRAM throughput</text><text x="24" y="59" font-size="13" fill="#52657b" text-anchor="start" font-weight="400">N = 2048   ·   GB/s · Nsight Compute</text>
+<rect x="470" y="47" width="15" height="11" rx="2" fill="#126590"><title></title></rect>
+<text x="492" y="58" font-size="13" fill="#172d40" text-anchor="start" font-weight="400">Read + write</text>
+<text x="22" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 128</text>
+<text x="98" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="116" width="84.51962707176719" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read + write 115.7</title></rect>
+<text x="338" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">115.7</text>
+<text x="98" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="143" width="84.43419682834093" height="16" rx="1" fill="#126590"><title>v4_sr Read + write 115.6</title></rect>
+<text x="338" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">115.6</text>
+<text x="98" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="170" width="84.26672661622506" height="16" rx="1" fill="#126590"><title>v4_sk Read + write 115.4</title></rect>
+<text x="338" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">115.4</text>
+<text x="98" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="197" width="74.43024968898733" height="16" rx="1" fill="#126590"><title>v4_pr Read + write 101.9</title></rect>
+<text x="338" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">101.9</text>
+<text x="98" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="224" width="79.06577852432491" height="16" rx="1" fill="#126590"><title>v4_pk Read + write 108.3</title></rect>
+<text x="338" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">108.3</text>
+<text x="98" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="251" width="83.93876088487612" height="16" rx="1" fill="#126590"><title>v4_fr Read + write 114.9</title></rect>
+<text x="338" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">114.9</text>
+<text x="98" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="278" width="84.1436047287714" height="16" rx="1" fill="#126590"><title>v4_fk Read + write 115.2</title></rect>
+<text x="338" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">115.2</text>
+<text x="98" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="305" width="66.81231286826217" height="16" rx="1" fill="#126590"><title>v3b256 Read + write 91.49</title></rect>
+<text x="338" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">91.5</text>
+<text x="487" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 256</text>
+<text x="563" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="116" width="149.20213771784364" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read + write 204.3</title></rect>
+<text x="803" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">204.3</text>
+<text x="563" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="143" width="151.53468723993728" height="16" rx="1" fill="#126590"><title>v4_sr Read + write 207.5</title></rect>
+<text x="803" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">207.5</text>
+<text x="563" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="170" width="158.18016984025564" height="16" rx="1" fill="#126590"><title>v4_sk Read + write 216.6</title></rect>
+<text x="803" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">216.6</text>
+<text x="563" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="197" width="106.97407281678441" height="16" rx="1" fill="#126590"><title>v4_pr Read + write 146.5</title></rect>
+<text x="803" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">146.5</text>
+<text x="563" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="224" width="141.6881012190199" height="16" rx="1" fill="#126590"><title>v4_pk Read + write 194</title></rect>
+<text x="803" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">194.0</text>
+<text x="563" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="251" width="156.94885314628047" height="16" rx="1" fill="#126590"><title>v4_fr Read + write 214.9</title></rect>
+<text x="803" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">214.9</text>
+<text x="563" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="278" width="161.0869476455386" height="16" rx="1" fill="#126590"><title>v4_fk Read + write 220.6</title></rect>
+<text x="803" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">220.6</text>
+<text x="563" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="305" width="119.24330841643958" height="16" rx="1" fill="#126590"><title>v3b256 Read + write 163.3</title></rect>
+<text x="803" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">163.3</text>
+<text x="22" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 1024</text>
+<text x="98" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="378" width="183.38961890977427" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read + write 251.1</title></rect>
+<text x="338" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">251.1</text>
+<text x="98" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="405" width="199.98062516475116" height="16" rx="1" fill="#126590"><title>v4_sr Read + write 273.9</title></rect>
+<text x="338" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">273.9</text>
+<text x="98" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="432" width="210.51724879356098" height="16" rx="1" fill="#126590"><title>v4_sk Read + write 288.3</title></rect>
+<text x="338" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">288.3</text>
+<text x="98" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="459" width="181.06915717695128" height="16" rx="1" fill="#126590"><title>v4_pr Read + write 248</title></rect>
+<text x="338" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">248.0</text>
+<text x="98" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="486" width="209.75569897741613" height="16" rx="1" fill="#126590"><title>v4_pk Read + write 287.2</title></rect>
+<text x="338" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">287.2</text>
+<text x="98" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="513" width="202.79898749888983" height="16" rx="1" fill="#126590"><title>v4_fr Read + write 277.7</title></rect>
+<text x="338" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">277.7</text>
+<text x="98" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="540" width="212.77924036201563" height="16" rx="1" fill="#126590"><title>v4_fk Read + write 291.4</title></rect>
+<text x="338" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">291.4</text>
+<text x="98" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="567" width="198.63963168479575" height="16" rx="1" fill="#126590"><title>v3b256 Read + write 272</title></rect>
+<text x="338" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">272.0</text>
+<text x="487" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 4096</text>
+<text x="563" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="378" width="211.59429949857508" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read + write 289.8</title></rect>
+<text x="803" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">289.8</text>
+<text x="563" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="405" width="215.96967853579798" height="16" rx="1" fill="#126590"><title>v4_sr Read + write 295.7</title></rect>
+<text x="803" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">295.7</text>
+<text x="563" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="432" width="215.7402448597846" height="16" rx="1" fill="#126590"><title>v4_sk Read + write 295.4</title></rect>
+<text x="803" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">295.4</text>
+<text x="563" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="459" width="217.31072751725355" height="16" rx="1" fill="#126590"><title>v4_pr Read + write 297.6</title></rect>
+<text x="803" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">297.6</text>
+<text x="563" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="486" width="214.4075849551597" height="16" rx="1" fill="#126590"><title>v4_pk Read + write 293.6</title></rect>
+<text x="803" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">293.6</text>
+<text x="563" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="513" width="219.0" height="16" rx="1" fill="#126590"><title>v4_fr Read + write 299.9</title></rect>
+<text x="803" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">299.9</text>
+<text x="563" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="540" width="217.2016647261363" height="16" rx="1" fill="#126590"><title>v4_fk Read + write 297.4</title></rect>
+<text x="803" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">297.4</text>
+<text x="563" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="567" width="216.4983880967774" height="16" rx="1" fill="#126590"><title>v3b256 Read + write 296.5</title></rect>
+<text x="803" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">296.5</text>
+<text x="22" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 8192</text>
+<text x="98" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="640" width="212.95438778287058" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read + write 291.6</title></rect>
+<text x="338" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">291.6</text>
+<text x="98" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="667" width="214.42755937541943" height="16" rx="1" fill="#126590"><title>v4_sr Read + write 293.6</title></rect>
+<text x="338" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">293.6</text>
+<text x="98" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="694" width="189.02165762365783" height="16" rx="1" fill="#126590"><title>v4_sk Read + write 258.8</title></rect>
+<text x="338" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">258.8</text>
+<text x="98" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="721" width="218.5388135163062" height="16" rx="1" fill="#126590"><title>v4_pr Read + write 299.3</title></rect>
+<text x="338" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">299.3</text>
+<text x="98" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="748" width="216.47717790147885" height="16" rx="1" fill="#126590"><title>v4_pk Read + write 296.4</title></rect>
+<text x="338" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">296.4</text>
+<text x="98" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="775" width="218.54959288507817" height="16" rx="1" fill="#126590"><title>v4_fr Read + write 299.3</title></rect>
+<text x="338" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">299.3</text>
+<text x="98" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="802" width="216.92567297209436" height="16" rx="1" fill="#126590"><title>v4_fk Read + write 297.1</title></rect>
+<text x="338" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">297.1</text>
+<text x="98" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="829" width="215.48975270204062" height="16" rx="1" fill="#126590"><title>v3b256 Read + write 295.1</title></rect>
+<text x="338" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">295.1</text>
+<text x="487" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 16384</text>
+<text x="563" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="640" width="209.46008724420832" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read + write 286.8</title></rect>
+<text x="803" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">286.8</text>
+<text x="563" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="667" width="211.90382720210744" height="16" rx="1" fill="#126590"><title>v4_sr Read + write 290.2</title></rect>
+<text x="803" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">290.2</text>
+<text x="563" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="694" width="170.36738457098957" height="16" rx="1" fill="#126590"><title>v4_sk Read + write 233.3</title></rect>
+<text x="803" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">233.3</text>
+<text x="563" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="721" width="217.7985045242306" height="16" rx="1" fill="#126590"><title>v4_pr Read + write 298.3</title></rect>
+<text x="803" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">298.3</text>
+<text x="563" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="748" width="214.4988418225833" height="16" rx="1" fill="#126590"><title>v4_pk Read + write 293.7</title></rect>
+<text x="803" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">293.7</text>
+<text x="563" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="775" width="217.224635529317" height="16" rx="1" fill="#126590"><title>v4_fr Read + write 297.5</title></rect>
+<text x="803" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">297.5</text>
+<text x="563" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="802" width="210.1157433049953" height="16" rx="1" fill="#126590"><title>v4_fk Read + write 287.7</title></rect>
+<text x="803" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">287.7</text>
+<text x="563" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="829" width="213.69664318172292" height="16" rx="1" fill="#126590"><title>v3b256 Read + write 292.6</title></rect>
+<text x="803" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">292.6</text></svg>

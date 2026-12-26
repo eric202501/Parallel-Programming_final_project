@@ -1,0 +1,248 @@
+
+Fatbin ptx code:
+================
+arch = sm_75
+code version = [9,5]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /home/ppl_project/v4/v4_adapter.cu
+ptxasOptions = -v  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_75
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /home/ppl_project/v4/v4_adapter.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin ptx code:
+================
+arch = sm_75
+code version = [9,5]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /home/ppl_project/v4/v4.cu
+ptxasOptions = -v  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_75
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /home/ppl_project/v4/v4.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _ZN2v45fusedILi2ELb1ELi16ELb0EEEvPKfS2_S2_Pfmf:
+  REG:98 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb1ELi8ELb0EEEvPKfS2_S2_Pfmf:
+  REG:64 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb1ELi4ELb0EEEvPKfS2_S2_Pfmf:
+  REG:56 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb1ELi3ELb0EEEvPKfS2_S2_Pfmf:
+  REG:44 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb1ELi2ELb0EEEvPKfS2_S2_Pfmf:
+  REG:25 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb1ELi1ELb0EEEvPKfS2_S2_Pfmf:
+  REG:20 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb0ELi16ELb0EEEvPKfS2_S2_Pfmf:
+  REG:34 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb0ELi8ELb0EEEvPKfS2_S2_Pfmf:
+  REG:70 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb0ELi4ELb0EEEvPKfS2_S2_Pfmf:
+  REG:42 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb0ELi3ELb0EEEvPKfS2_S2_Pfmf:
+  REG:34 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb0ELi2ELb0EEEvPKfS2_S2_Pfmf:
+  REG:26 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi2ELb0ELi1ELb0EEEvPKfS2_S2_Pfmf:
+  REG:22 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb1ELi16ELb0EEEvPKfS2_S2_Pfmf:
+  REG:80 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb1ELi8ELb0EEEvPKfS2_S2_Pfmf:
+  REG:63 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb1ELi4ELb0EEEvPKfS2_S2_Pfmf:
+  REG:56 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb1ELi3ELb0EEEvPKfS2_S2_Pfmf:
+  REG:44 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb1ELi2ELb0EEEvPKfS2_S2_Pfmf:
+  REG:26 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb1ELi1ELb0EEEvPKfS2_S2_Pfmf:
+  REG:22 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb0ELi16ELb0EEEvPKfS2_S2_Pfmf:
+  REG:33 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb0ELi8ELb0EEEvPKfS2_S2_Pfmf:
+  REG:64 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb0ELi4ELb0EEEvPKfS2_S2_Pfmf:
+  REG:40 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb0ELi3ELb0EEEvPKfS2_S2_Pfmf:
+  REG:32 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb0ELi2ELb0EEEvPKfS2_S2_Pfmf:
+  REG:25 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi1ELb0ELi1ELb0EEEvPKfS2_S2_Pfmf:
+  REG:23 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb1ELi64ELb0EEEvPKfS2_S2_Pfmf:
+  REG:80 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb1ELi32ELb0EEEvPKfS2_S2_Pfmf:
+  REG:52 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb1ELi16ELb0EEEvPKfS2_S2_Pfmf:
+  REG:36 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb1ELi8ELb0EEEvPKfS2_S2_Pfmf:
+  REG:28 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb1ELi4ELb0EEEvPKfS2_S2_Pfmf:
+  REG:22 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb1ELi3ELb0EEEvPKfS2_S2_Pfmf:
+  REG:19 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb1ELi2ELb0EEEvPKfS2_S2_Pfmf:
+  REG:18 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb1ELi1ELb0EEEvPKfS2_S2_Pfmf:
+  REG:17 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi64ELb0EEEvPKfS2_S2_Pfmf:
+  REG:78 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi32ELb0EEEvPKfS2_S2_Pfmf:
+  REG:73 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi16ELb0EEEvPKfS2_S2_Pfmf:
+  REG:63 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi8ELb0EEEvPKfS2_S2_Pfmf:
+  REG:28 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi4ELb0EEEvPKfS2_S2_Pfmf:
+  REG:18 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi3ELb0EEEvPKfS2_S2_Pfmf:
+  REG:18 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi2ELb0EEEvPKfS2_S2_Pfmf:
+  REG:18 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi1ELb0EEEvPKfS2_S2_Pfmf:
+  REG:18 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi64ELb1EEEvPKfS2_S2_Pfmf:
+  REG:16 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi32ELb1EEEvPKfS2_S2_Pfmf:
+  REG:16 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi16ELb1EEEvPKfS2_S2_Pfmf:
+  REG:16 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi8ELb1EEEvPKfS2_S2_Pfmf:
+  REG:16 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi4ELb1EEEvPKfS2_S2_Pfmf:
+  REG:16 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi3ELb1EEEvPKfS2_S2_Pfmf:
+  REG:16 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi2ELb1EEEvPKfS2_S2_Pfmf:
+  REG:16 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v45fusedILi0ELb0ELi1ELb1EEEvPKfS2_S2_Pfmf:
+  REG:18 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v48fallbackEPKfS1_S1_Pfmf:
+  REG:24 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_75
+code version = [9,5]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /home/ppl_project/v1/v1.cu
+ptxasOptions = -v  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_75
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /home/ppl_project/v1/v1.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _Z14rmsnorm_kernelPKfS0_Pfmf:
+  REG:16 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:388 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _Z10add_kernelPKfS0_Pfm:
+  REG:8 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:384 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_75
+code version = [9,5]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /home/ppl_project/v2/v2.cu
+ptxasOptions = -v  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_75
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /home/ppl_project/v2/v2.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _Z12fused_kernelPKfS0_S0_Pfmf:
+  REG:16 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_75
+code version = [9,5]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /home/ppl_project/v3/v3.cu
+ptxasOptions = -v  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_75
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /home/ppl_project/v3/v3.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _ZN2v326block_row_kernel_no_unrollILj256EEEvPKfS2_S2_Pfmf:
+  REG:20 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v316block_row_kernelILj512EEEvPKfS2_S2_Pfmf:
+  REG:27 STACK:0 SHARED:68 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v316block_row_kernelILj256EEEvPKfS2_S2_Pfmf:
+  REG:27 STACK:0 SHARED:36 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v316block_row_kernelILj128EEEvPKfS2_S2_Pfmf:
+  REG:27 STACK:0 SHARED:20 LOCAL:0 CONSTANT[0]:396 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v315warp_row_kernelILj8EEEvPKfS2_S2_Pfmmf:
+  REG:26 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:404 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN2v315warp_row_kernelILj4EEEvPKfS2_S2_Pfmmf:
+  REG:26 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:404 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_75
+code version = [9,5]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /home/ppl_project/v0/src/gpu.cu
+ptxasOptions = -v  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_75
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /home/ppl_project/v0/src/gpu.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0

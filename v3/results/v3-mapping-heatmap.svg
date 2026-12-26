@@ -1,0 +1,390 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="604" viewBox="0 0 780 604" font-family="'PingFang TC','Noto Sans CJK TC','Microsoft JhengHei',system-ui,sans-serif">
+<style>.cell rect{transition:stroke .1s}.cell:hover rect{stroke:#191919;stroke-width:2}</style>
+<rect width="780" height="604" fill="#ffffff"/>
+<text x="92" y="30" font-size="16" font-weight="600" fill="#191919">warp-per-row 與 block-per-row：哪一種比較快（calibration 尺寸）</text>
+<text x="92" y="52" font-size="12" fill="#666666">格內：最快的設定，以及較快的 mapping 領先幾倍。顏色深淺＝領先幅度（2 倍以上同色）。</text>
+<text x="365.0" y="92" font-size="12" fill="#666666" text-anchor="middle">H（hidden dimension）</text>
+<text x="131.0" y="112" font-size="12" fill="#191919" text-anchor="middle">128</text>
+<text x="209.0" y="112" font-size="12" fill="#191919" text-anchor="middle">256</text>
+<text x="287.0" y="112" font-size="12" fill="#191919" text-anchor="middle">768</text>
+<text x="365.0" y="112" font-size="12" fill="#191919" text-anchor="middle">1024</text>
+<text x="443.0" y="112" font-size="12" fill="#191919" text-anchor="middle">4096</text>
+<text x="521.0" y="112" font-size="12" fill="#191919" text-anchor="middle">8192</text>
+<text x="599.0" y="112" font-size="12" fill="#191919" text-anchor="middle">16384</text>
+<text x="22" y="284.0" font-size="12" fill="#666666" text-anchor="middle" transform="rotate(-90 22 284.0)">N（列數）</text>
+<text x="82" y="153.0" font-size="12" fill="#191919" text-anchor="end">1</text>
+<text x="82" y="207.0" font-size="12" fill="#191919" text-anchor="end">8</text>
+<text x="82" y="261.0" font-size="12" fill="#191919" text-anchor="end">32</text>
+<text x="82" y="315.0" font-size="12" fill="#191919" text-anchor="end">128</text>
+<text x="82" y="369.0" font-size="12" fill="#191919" text-anchor="end">512</text>
+<text x="82" y="423.0" font-size="12" fill="#191919" text-anchor="end">2048</text>
+<g class="cell"><title>N=1  H=128
+v3b128: 5.93 µs（最快）
+v3b512: 6.08 µs
+v3w8: 6.33 µs
+v3b256: 6.41 µs
+v3w4: 6.52 µs
+warp 最快 w8 ÷ block 最快 b128 = 1.067</title><rect x="93.0" y="123.0" width="76" height="52" rx="4" fill="#e9b8b4" stroke="#e9b8b4"/><text x="131.0" y="147.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="131.0" y="163.0" font-size="11" fill="#191919" text-anchor="middle">1.07×</text></g>
+<g class="cell"><title>N=1  H=256
+v3b256: 6.37 µs（最快）
+v3w4: 6.82 µs
+v3b128: 6.93 µs
+v3w8: 7.21 µs
+v3b512: 7.47 µs
+warp 最快 w4 ÷ block 最快 b256 = 1.070</title><rect x="171.0" y="123.0" width="76" height="52" rx="4" fill="#e9b8b3" stroke="#e9b8b3"/><text x="209.0" y="147.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b256</text><text x="209.0" y="163.0" font-size="11" fill="#191919" text-anchor="middle">1.07×</text></g>
+<g class="cell"><title>N=1  H=768
+v3b512: 7.68 µs（最快）
+v3b256: 7.70 µs
+v3b128: 7.86 µs
+v3w8: 9.89 µs
+v3w4: 9.99 µs
+warp 最快 w8 ÷ block 最快 b512 = 1.287</title><rect x="249.0" y="123.0" width="76" height="52" rx="4" fill="#e2968f" stroke="#e2968f"/><text x="287.0" y="147.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="287.0" y="163.0" font-size="11" fill="#191919" text-anchor="middle">1.29×</text></g>
+<g class="cell"><title>N=1  H=1024
+v3b512: 7.72 µs（最快）
+v3b256: 7.78 µs
+v3b128: 8.01 µs
+v3w8: 10.66 µs
+v3w4: 10.80 µs
+warp 最快 w8 ÷ block 最快 b512 = 1.381</title><rect x="327.0" y="123.0" width="76" height="52" rx="4" fill="#de8882" stroke="#de8882"/><text x="365.0" y="147.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="365.0" y="163.0" font-size="11" fill="#191919" text-anchor="middle">1.38×</text></g>
+<g class="cell"><title>N=1  H=4096
+v3b512: 8.72 µs（最快）
+v3b256: 9.13 µs
+v3b128: 11.08 µs
+v3w8: 24.14 µs
+v3w4: 24.15 µs
+warp 最快 w8 ÷ block 最快 b512 = 2.768</title><rect x="405.0" y="123.0" width="76" height="52" rx="4" fill="#c73a3b" stroke="#c73a3b"/><text x="443.0" y="147.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="443.0" y="163.0" font-size="11" fill="#ffffff" text-anchor="middle">2.77×</text></g>
+<g class="cell"><title>N=1  H=8192
+v3b512: 9.26 µs（最快）
+v3b256: 11.44 µs
+v3b128: 16.45 µs
+v3w8: 47.33 µs
+v3w4: 47.37 µs
+warp 最快 w8 ÷ block 最快 b512 = 5.112</title><rect x="483.0" y="123.0" width="76" height="52" rx="4" fill="#c73a3b" stroke="#c73a3b"/><text x="521.0" y="147.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="521.0" y="163.0" font-size="11" fill="#ffffff" text-anchor="middle">5.11×</text></g>
+<g class="cell"><title>N=1  H=16384
+v3b512: 10.53 µs（最快）
+v3b256: 16.88 µs
+v3b128: 27.88 µs
+v3w8: 92.01 µs
+v3w4: 92.02 µs
+warp 最快 w8 ÷ block 最快 b512 = 8.741</title><rect x="561.0" y="123.0" width="76" height="52" rx="4" fill="#c73a3b" stroke="#c73a3b"/><text x="599.0" y="147.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="599.0" y="163.0" font-size="11" fill="#ffffff" text-anchor="middle">8.74×</text></g>
+<g class="cell"><title>N=8  H=128
+v3b128: 5.90 µs（最快）
+v3b256: 6.00 µs
+v3b512: 6.09 µs
+v3w4: 6.21 µs
+v3w8: 6.37 µs
+warp 最快 w4 ÷ block 最快 b128 = 1.052</title><rect x="93.0" y="177.0" width="76" height="52" rx="4" fill="#eabbb7" stroke="#eabbb7"/><text x="131.0" y="201.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="131.0" y="217.0" font-size="11" fill="#191919" text-anchor="middle">1.05×</text></g>
+<g class="cell"><title>N=8  H=256
+v3b128: 6.05 µs（最快）
+v3b256: 6.06 µs
+v3b512: 6.15 µs
+v3w8: 6.54 µs
+v3w4: 6.80 µs
+warp 最快 w8 ÷ block 最快 b128 = 1.081</title><rect x="171.0" y="177.0" width="76" height="52" rx="4" fill="#e9b6b1" stroke="#e9b6b1"/><text x="209.0" y="201.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="209.0" y="217.0" font-size="11" fill="#191919" text-anchor="middle">1.08×</text></g>
+<g class="cell"><title>N=8  H=768
+v3b512: 6.23 µs（最快）
+v3b256: 6.35 µs
+v3b128: 6.88 µs
+v3w4: 9.26 µs
+v3w8: 9.45 µs
+warp 最快 w4 ÷ block 最快 b512 = 1.487</title><rect x="249.0" y="177.0" width="76" height="52" rx="4" fill="#da7a74" stroke="#da7a74"/><text x="287.0" y="201.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="287.0" y="217.0" font-size="11" fill="#191919" text-anchor="middle">1.49×</text></g>
+<g class="cell"><title>N=8  H=1024
+v3b512: 6.53 µs（最快）
+v3b256: 6.74 µs
+v3b128: 7.09 µs
+v3w8: 9.80 µs
+v3w4: 9.99 µs
+warp 最快 w8 ÷ block 最快 b512 = 1.500</title><rect x="327.0" y="177.0" width="76" height="52" rx="4" fill="#da7872" stroke="#da7872"/><text x="365.0" y="201.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="365.0" y="217.0" font-size="11" fill="#191919" text-anchor="middle">1.50×</text></g>
+<g class="cell"><title>N=8  H=4096
+v3b512: 7.25 µs（最快）
+v3b256: 8.21 µs
+v3b128: 10.11 µs
+v3w4: 26.61 µs
+v3w8: 27.20 µs
+warp 最快 w4 ÷ block 最快 b512 = 3.674</title><rect x="405.0" y="177.0" width="76" height="52" rx="4" fill="#c73a3b" stroke="#c73a3b"/><text x="443.0" y="201.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="443.0" y="217.0" font-size="11" fill="#ffffff" text-anchor="middle">3.67×</text></g>
+<g class="cell"><title>N=8  H=8192
+v3b512: 9.09 µs（最快）
+v3b256: 10.10 µs
+v3b128: 16.81 µs
+v3w8: 50.25 µs
+v3w4: 50.63 µs
+warp 最快 w8 ÷ block 最快 b512 = 5.526</title><rect x="483.0" y="177.0" width="76" height="52" rx="4" fill="#c73a3b" stroke="#c73a3b"/><text x="521.0" y="201.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="521.0" y="217.0" font-size="11" fill="#ffffff" text-anchor="middle">5.53×</text></g>
+<g class="cell"><title>N=8  H=16384
+v3b512: 16.17 µs（最快）
+v3b256: 23.62 µs
+v3b128: 39.04 µs
+v3w4: 147.93 µs
+v3w8: 159.46 µs
+warp 最快 w4 ÷ block 最快 b512 = 9.150</title><rect x="561.0" y="177.0" width="76" height="52" rx="4" fill="#c73a3b" stroke="#c73a3b"/><text x="599.0" y="201.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="599.0" y="217.0" font-size="11" fill="#ffffff" text-anchor="middle">9.15×</text></g>
+<g class="cell"><title>N=32  H=128
+v3b128: 6.00 µs（最快）
+v3b256: 6.08 µs
+v3b512: 6.11 µs
+v3w8: 6.14 µs
+v3w4: 6.32 µs
+warp 最快 w8 ÷ block 最快 b128 = 1.024</title><rect x="93.0" y="231.0" width="76" height="52" rx="4" fill="#efefef" stroke="#efefef"/><text x="131.0" y="255.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="131.0" y="271.0" font-size="11" fill="#191919" text-anchor="middle">差 &lt;3%</text></g>
+<g class="cell"><title>N=32  H=256
+v3b128: 6.21 µs（最快）
+v3b512: 6.25 µs
+v3b256: 6.29 µs
+v3w8: 6.59 µs
+v3w4: 6.84 µs
+warp 最快 w8 ÷ block 最快 b128 = 1.063</title><rect x="171.0" y="231.0" width="76" height="52" rx="4" fill="#e9b9b5" stroke="#e9b9b5"/><text x="209.0" y="255.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="209.0" y="271.0" font-size="11" fill="#191919" text-anchor="middle">1.06×</text></g>
+<g class="cell"><title>N=32  H=768
+v3b512: 6.56 µs（最快）
+v3b256: 6.67 µs
+v3b128: 6.79 µs
+v3w4: 9.20 µs
+v3w8: 9.48 µs
+warp 最快 w4 ÷ block 最快 b512 = 1.402</title><rect x="249.0" y="231.0" width="76" height="52" rx="4" fill="#de857f" stroke="#de857f"/><text x="287.0" y="255.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="287.0" y="271.0" font-size="11" fill="#191919" text-anchor="middle">1.40×</text></g>
+<g class="cell"><title>N=32  H=1024
+v3b512: 6.67 µs（最快）
+v3b256: 6.86 µs
+v3b128: 7.25 µs
+v3w8: 9.82 µs
+v3w4: 10.34 µs
+warp 最快 w8 ÷ block 最快 b512 = 1.471</title><rect x="327.0" y="231.0" width="76" height="52" rx="4" fill="#db7c76" stroke="#db7c76"/><text x="365.0" y="255.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="365.0" y="271.0" font-size="11" fill="#191919" text-anchor="middle">1.47×</text></g>
+<g class="cell"><title>N=32  H=4096
+v3b512: 9.34 µs（最快）
+v3b256: 9.63 µs
+v3b128: 10.24 µs
+v3w4: 36.02 µs
+v3w8: 37.73 µs
+warp 最快 w4 ÷ block 最快 b512 = 3.856</title><rect x="405.0" y="231.0" width="76" height="52" rx="4" fill="#c73a3b" stroke="#c73a3b"/><text x="443.0" y="255.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="443.0" y="271.0" font-size="11" fill="#ffffff" text-anchor="middle">3.86×</text></g>
+<g class="cell"><title>N=32  H=8192
+v3b512: 21.79 µs（最快）
+v3b256: 25.49 µs
+v3b128: 34.98 µs
+v3w4: 103.26 µs
+v3w8: 106.38 µs
+warp 最快 w4 ÷ block 最快 b512 = 4.739</title><rect x="483.0" y="231.0" width="76" height="52" rx="4" fill="#c73a3b" stroke="#c73a3b"/><text x="521.0" y="255.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="521.0" y="271.0" font-size="11" fill="#ffffff" text-anchor="middle">4.74×</text></g>
+<g class="cell"><title>N=32  H=16384
+v3b512: 39.67 µs（最快）
+v3b256: 46.43 µs
+v3b128: 66.68 µs
+v3w4: 200.19 µs
+v3w8: 203.72 µs
+warp 最快 w4 ÷ block 最快 b512 = 5.047</title><rect x="561.0" y="231.0" width="76" height="52" rx="4" fill="#c73a3b" stroke="#c73a3b"/><text x="599.0" y="255.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="599.0" y="271.0" font-size="11" fill="#ffffff" text-anchor="middle">5.05×</text></g>
+<g class="cell"><title>N=128  H=128
+v3b128: 6.33 µs（最快）
+v3w4: 6.33 µs
+v3w8: 6.41 µs
+v3b256: 6.92 µs
+v3b512: 7.54 µs
+warp 最快 w4 ÷ block 最快 b128 = 1.001</title><rect x="93.0" y="285.0" width="76" height="52" rx="4" fill="#efefef" stroke="#efefef"/><text x="131.0" y="309.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="131.0" y="325.0" font-size="11" fill="#191919" text-anchor="middle">差 &lt;3%</text></g>
+<g class="cell"><title>N=128  H=256
+v3b128: 6.32 µs（最快）
+v3w4: 6.76 µs
+v3w8: 6.78 µs
+v3b256: 6.93 µs
+v3b512: 7.79 µs
+warp 最快 w4 ÷ block 最快 b128 = 1.069</title><rect x="171.0" y="285.0" width="76" height="52" rx="4" fill="#e9b8b3" stroke="#e9b8b3"/><text x="209.0" y="309.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="209.0" y="325.0" font-size="11" fill="#191919" text-anchor="middle">1.07×</text></g>
+<g class="cell"><title>N=128  H=768
+v3b128: 7.73 µs（最快）
+v3b256: 8.23 µs
+v3b512: 9.02 µs
+v3w4: 9.51 µs
+v3w8: 9.71 µs
+warp 最快 w4 ÷ block 最快 b128 = 1.231</title><rect x="249.0" y="285.0" width="76" height="52" rx="4" fill="#e49e98" stroke="#e49e98"/><text x="287.0" y="309.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="287.0" y="325.0" font-size="11" fill="#191919" text-anchor="middle">1.23×</text></g>
+<g class="cell"><title>N=128  H=1024
+v3b128: 8.66 µs（最快）
+v3b256: 9.06 µs
+v3b512: 9.55 µs
+v3w4: 9.69 µs
+v3w8: 10.37 µs
+warp 最快 w4 ÷ block 最快 b128 = 1.118</title><rect x="327.0" y="285.0" width="76" height="52" rx="4" fill="#e7b0ab" stroke="#e7b0ab"/><text x="365.0" y="309.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="365.0" y="325.0" font-size="11" fill="#191919" text-anchor="middle">1.12×</text></g>
+<g class="cell"><title>N=128  H=4096
+v3b512: 34.69 µs（最快）
+v3b256: 39.70 µs
+v3b128: 40.68 µs
+v3w4: 67.77 µs
+v3w8: 68.24 µs
+warp 最快 w4 ÷ block 最快 b512 = 1.953</title><rect x="405.0" y="285.0" width="76" height="52" rx="4" fill="#c94040" stroke="#c94040"/><text x="443.0" y="309.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="443.0" y="325.0" font-size="11" fill="#ffffff" text-anchor="middle">1.95×</text></g>
+<g class="cell"><title>N=128  H=8192
+v3b512: 74.69 µs（最快）
+v3b256: 77.31 µs
+v3b128: 78.25 µs
+v3w4: 148.93 µs
+v3w8: 151.57 µs
+warp 最快 w4 ÷ block 最快 b512 = 1.994</title><rect x="483.0" y="285.0" width="76" height="52" rx="4" fill="#c73b3c" stroke="#c73b3c"/><text x="521.0" y="309.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="521.0" y="325.0" font-size="11" fill="#ffffff" text-anchor="middle">1.99×</text></g>
+<g class="cell"><title>N=128  H=16384
+v3b512: 145.84 µs（最快）
+v3b128: 147.66 µs
+v3b256: 150.99 µs
+v3w4: 267.70 µs
+v3w8: 268.07 µs
+warp 最快 w4 ÷ block 最快 b512 = 1.836</title><rect x="561.0" y="285.0" width="76" height="52" rx="4" fill="#cd4f4c" stroke="#cd4f4c"/><text x="599.0" y="309.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b512</text><text x="599.0" y="325.0" font-size="11" fill="#ffffff" text-anchor="middle">1.84×</text></g>
+<g class="cell"><title>N=512  H=128
+v3w8: 6.72 µs（最快）
+v3w4: 6.92 µs
+v3b128: 8.29 µs
+v3b256: 9.84 µs
+v3b512: 14.02 µs
+warp 最快 w8 ÷ block 最快 b128 = 0.810</title><rect x="93.0" y="339.0" width="76" height="52" rx="4" fill="#8caddb" stroke="#8caddb"/><text x="131.0" y="363.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">w8</text><text x="131.0" y="379.0" font-size="11" fill="#191919" text-anchor="middle">1.23×</text></g>
+<g class="cell"><title>N=512  H=256
+v3w4: 8.13 µs（最快）
+v3w8: 8.17 µs
+v3b128: 9.09 µs
+v3b256: 9.95 µs
+v3b512: 16.85 µs
+warp 最快 w4 ÷ block 最快 b128 = 0.895</title><rect x="171.0" y="339.0" width="76" height="52" rx="4" fill="#a2bce0" stroke="#a2bce0"/><text x="209.0" y="363.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">w4</text><text x="209.0" y="379.0" font-size="11" fill="#191919" text-anchor="middle">1.12×</text></g>
+<g class="cell"><title>N=512  H=768
+v3b256: 20.09 µs（最快）
+v3b128: 23.73 µs
+v3b512: 24.58 µs
+v3w4: 36.02 µs
+v3w8: 36.17 µs
+warp 最快 w4 ÷ block 最快 b256 = 1.793</title><rect x="249.0" y="339.0" width="76" height="52" rx="4" fill="#cf5450" stroke="#cf5450"/><text x="287.0" y="363.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b256</text><text x="287.0" y="379.0" font-size="11" fill="#191919" text-anchor="middle">1.79×</text></g>
+<g class="cell"><title>N=512  H=1024
+v3b512: 27.32 µs（最快）
+v3b256: 27.51 µs
+v3b128: 32.69 µs
+v3w8: 38.88 µs
+v3w4: 39.59 µs
+warp 最快 w8 ÷ block 最快 b512 = 1.423</title><rect x="327.0" y="339.0" width="76" height="52" rx="4" fill="#dd837c" stroke="#dd837c"/><text x="365.0" y="363.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="365.0" y="379.0" font-size="11" fill="#191919" text-anchor="middle">1.42×</text></g>
+<g class="cell"><title>N=512  H=4096
+v3b512: 122.69 µs（最快）
+v3b256: 146.06 µs
+v3b128: 149.32 µs
+v3w4: 153.93 µs
+v3w8: 155.24 µs
+warp 最快 w4 ÷ block 最快 b512 = 1.255</title><rect x="405.0" y="339.0" width="76" height="52" rx="4" fill="#e39a94" stroke="#e39a94"/><text x="443.0" y="363.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="443.0" y="379.0" font-size="11" fill="#191919" text-anchor="middle">1.25×</text></g>
+<g class="cell"><title>N=512  H=8192
+v3b512: 288.05 µs（最快）
+v3b256: 291.46 µs
+v3b128: 296.12 µs
+v3w8: 371.10 µs
+v3w4: 372.04 µs
+warp 最快 w8 ÷ block 最快 b512 = 1.288</title><rect x="483.0" y="339.0" width="76" height="52" rx="4" fill="#e2958f" stroke="#e2958f"/><text x="521.0" y="363.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="521.0" y="379.0" font-size="11" fill="#191919" text-anchor="middle">1.29×</text></g>
+<g class="cell"><title>N=512  H=16384
+v3b256: 581.56 µs（最快）
+v3b512: 581.76 µs
+v3b128: 590.32 µs
+v3w4: 754.72 µs
+v3w8: 760.30 µs
+warp 最快 w4 ÷ block 最快 b256 = 1.298</title><rect x="561.0" y="339.0" width="76" height="52" rx="4" fill="#e1948e" stroke="#e1948e"/><text x="599.0" y="363.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b256</text><text x="599.0" y="379.0" font-size="11" fill="#191919" text-anchor="middle">1.30×</text></g>
+<g class="cell"><title>N=2048  H=128
+v3w8: 16.04 µs（最快）
+v3w4: 16.04 µs
+v3b128: 19.35 µs
+v3b256: 30.74 µs
+v3b512: 55.87 µs
+warp 最快 w8 ÷ block 最快 b128 = 0.829</title><rect x="93.0" y="393.0" width="76" height="52" rx="4" fill="#91b1dc" stroke="#91b1dc"/><text x="131.0" y="417.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">w8</text><text x="131.0" y="433.0" font-size="11" fill="#191919" text-anchor="middle">1.21×</text></g>
+<g class="cell"><title>N=2048  H=256
+v3b128: 25.37 µs（最快）
+v3w4: 33.57 µs
+v3w8: 33.64 µs
+v3b256: 36.16 µs
+v3b512: 61.79 µs
+warp 最快 w4 ÷ block 最快 b128 = 1.323</title><rect x="171.0" y="393.0" width="76" height="52" rx="4" fill="#e0908a" stroke="#e0908a"/><text x="209.0" y="417.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b128</text><text x="209.0" y="433.0" font-size="11" fill="#191919" text-anchor="middle">1.32×</text></g>
+<g class="cell"><title>N=2048  H=768
+v3b256: 69.05 µs（最快）
+v3b128: 84.49 µs
+v3b512: 87.01 µs
+v3w8: 130.90 µs
+v3w4: 130.97 µs
+warp 最快 w8 ÷ block 最快 b256 = 1.896</title><rect x="249.0" y="393.0" width="76" height="52" rx="4" fill="#cb4746" stroke="#cb4746"/><text x="287.0" y="417.0" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">b256</text><text x="287.0" y="433.0" font-size="11" fill="#ffffff" text-anchor="middle">1.90×</text></g>
+<g class="cell"><title>N=2048  H=1024
+v3b256: 96.22 µs（最快）
+v3b512: 98.43 µs
+v3b128: 122.10 µs
+v3w8: 145.26 µs
+v3w4: 146.99 µs
+warp 最快 w8 ÷ block 最快 b256 = 1.510</title><rect x="327.0" y="393.0" width="76" height="52" rx="4" fill="#da7771" stroke="#da7771"/><text x="365.0" y="417.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b256</text><text x="365.0" y="433.0" font-size="11" fill="#191919" text-anchor="middle">1.51×</text></g>
+<g class="cell"><title>N=2048  H=4096
+v3b512: 481.30 µs（最快）
+v3b256: 563.08 µs
+v3b128: 582.58 µs
+v3w4: 621.77 µs
+v3w8: 625.13 µs
+warp 最快 w4 ÷ block 最快 b512 = 1.292</title><rect x="405.0" y="393.0" width="76" height="52" rx="4" fill="#e2958f" stroke="#e2958f"/><text x="443.0" y="417.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="443.0" y="433.0" font-size="11" fill="#191919" text-anchor="middle">1.29×</text></g>
+<g class="cell"><title>N=2048  H=8192
+v3b512: 1127.49 µs（最快）
+v3b256: 1144.87 µs
+v3b128: 1184.52 µs
+v3w8: 1512.87 µs
+v3w4: 1524.16 µs
+warp 最快 w8 ÷ block 最快 b512 = 1.342</title><rect x="483.0" y="393.0" width="76" height="52" rx="4" fill="#e08e87" stroke="#e08e87"/><text x="521.0" y="417.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="521.0" y="433.0" font-size="11" fill="#191919" text-anchor="middle">1.34×</text></g>
+<g class="cell"><title>N=2048  H=16384
+v3b512: 2306.64 µs（最快）
+v3b256: 2319.16 µs
+v3b128: 2383.50 µs
+v3w8: 3008.51 µs
+v3w4: 3018.49 µs
+warp 最快 w8 ÷ block 最快 b512 = 1.304</title><rect x="561.0" y="393.0" width="76" height="52" rx="4" fill="#e1938d" stroke="#e1938d"/><text x="599.0" y="417.0" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">b512</text><text x="599.0" y="433.0" font-size="11" fill="#191919" text-anchor="middle">1.30×</text></g>
+<text x="92" y="478" font-size="12" fill="#666666">時間比（warp-per-row 最快 ÷ block-per-row 最快）</text>
+<rect x="92.00" y="490" width="6.50" height="12" fill="#1f66bf"/>
+<rect x="98.00" y="490" width="6.50" height="12" fill="#266ac0"/>
+<rect x="104.00" y="490" width="6.50" height="12" fill="#2c6dc2"/>
+<rect x="110.00" y="490" width="6.50" height="12" fill="#3271c3"/>
+<rect x="116.00" y="490" width="6.50" height="12" fill="#3874c5"/>
+<rect x="122.00" y="490" width="6.50" height="12" fill="#3d78c6"/>
+<rect x="128.00" y="490" width="6.50" height="12" fill="#437cc8"/>
+<rect x="134.00" y="490" width="6.50" height="12" fill="#487fc9"/>
+<rect x="140.00" y="490" width="6.50" height="12" fill="#4d83cb"/>
+<rect x="146.00" y="490" width="6.50" height="12" fill="#5386cc"/>
+<rect x="152.00" y="490" width="6.50" height="12" fill="#588acd"/>
+<rect x="158.00" y="490" width="6.50" height="12" fill="#5d8dcf"/>
+<rect x="164.00" y="490" width="6.50" height="12" fill="#6291d0"/>
+<rect x="170.00" y="490" width="6.50" height="12" fill="#6794d1"/>
+<rect x="176.00" y="490" width="6.50" height="12" fill="#6c97d3"/>
+<rect x="182.00" y="490" width="6.50" height="12" fill="#719bd4"/>
+<rect x="188.00" y="490" width="6.50" height="12" fill="#769ed5"/>
+<rect x="194.00" y="490" width="6.50" height="12" fill="#7ba2d7"/>
+<rect x="200.00" y="490" width="6.50" height="12" fill="#80a5d8"/>
+<rect x="206.00" y="490" width="6.50" height="12" fill="#85a9d9"/>
+<rect x="212.00" y="490" width="6.50" height="12" fill="#8bacda"/>
+<rect x="218.00" y="490" width="6.50" height="12" fill="#90b0dc"/>
+<rect x="224.00" y="490" width="6.50" height="12" fill="#95b3dd"/>
+<rect x="230.00" y="490" width="6.50" height="12" fill="#9ab6de"/>
+<rect x="236.00" y="490" width="6.50" height="12" fill="#9fbadf"/>
+<rect x="242.00" y="490" width="6.50" height="12" fill="#a4bde0"/>
+<rect x="248.00" y="490" width="6.50" height="12" fill="#a9c1e1"/>
+<rect x="254.00" y="490" width="6.50" height="12" fill="#aec4e3"/>
+<rect x="260.00" y="490" width="6.50" height="12" fill="#b3c8e4"/>
+<rect x="266.00" y="490" width="6.50" height="12" fill="#efefef"/>
+<rect x="272.00" y="490" width="6.50" height="12" fill="#efefef"/>
+<rect x="278.00" y="490" width="6.50" height="12" fill="#eabeba"/>
+<rect x="284.00" y="490" width="6.50" height="12" fill="#e9bab5"/>
+<rect x="290.00" y="490" width="6.50" height="12" fill="#e9b5b1"/>
+<rect x="296.00" y="490" width="6.50" height="12" fill="#e8b1ac"/>
+<rect x="302.00" y="490" width="6.50" height="12" fill="#e7ada8"/>
+<rect x="308.00" y="490" width="6.50" height="12" fill="#e6a9a3"/>
+<rect x="314.00" y="490" width="6.50" height="12" fill="#e5a49f"/>
+<rect x="320.00" y="490" width="6.50" height="12" fill="#e4a09a"/>
+<rect x="326.00" y="490" width="6.50" height="12" fill="#e39c96"/>
+<rect x="332.00" y="490" width="6.50" height="12" fill="#e29791"/>
+<rect x="338.00" y="490" width="6.50" height="12" fill="#e1938d"/>
+<rect x="344.00" y="490" width="6.50" height="12" fill="#e08f88"/>
+<rect x="350.00" y="490" width="6.50" height="12" fill="#df8a84"/>
+<rect x="356.00" y="490" width="6.50" height="12" fill="#de867f"/>
+<rect x="362.00" y="490" width="6.50" height="12" fill="#dd827b"/>
+<rect x="368.00" y="490" width="6.50" height="12" fill="#db7d77"/>
+<rect x="374.00" y="490" width="6.50" height="12" fill="#da7972"/>
+<rect x="380.00" y="490" width="6.50" height="12" fill="#d9746e"/>
+<rect x="386.00" y="490" width="6.50" height="12" fill="#d7706a"/>
+<rect x="392.00" y="490" width="6.50" height="12" fill="#d66b65"/>
+<rect x="398.00" y="490" width="6.50" height="12" fill="#d56661"/>
+<rect x="404.00" y="490" width="6.50" height="12" fill="#d3625c"/>
+<rect x="410.00" y="490" width="6.50" height="12" fill="#d25d58"/>
+<rect x="416.00" y="490" width="6.50" height="12" fill="#d05854"/>
+<rect x="422.00" y="490" width="6.50" height="12" fill="#ce534f"/>
+<rect x="428.00" y="490" width="6.50" height="12" fill="#cd4e4b"/>
+<rect x="434.00" y="490" width="6.50" height="12" fill="#cb4846"/>
+<rect x="440.00" y="490" width="6.50" height="12" fill="#ca4342"/>
+<rect x="446.00" y="490" width="6.50" height="12" fill="#c83d3d"/>
+<line x1="92.0" x2="92.0" y1="502" y2="506" stroke="#666666"/>
+<text x="92.0" y="519" font-size="11" fill="#666666" text-anchor="middle">0.5</text>
+<line x1="182.0" x2="182.0" y1="502" y2="506" stroke="#666666"/>
+<text x="182.0" y="519" font-size="11" fill="#666666" text-anchor="middle">0.71</text>
+<line x1="272.0" x2="272.0" y1="502" y2="506" stroke="#666666"/>
+<text x="272.0" y="519" font-size="11" fill="#666666" text-anchor="middle">1</text>
+<line x1="362.0" x2="362.0" y1="502" y2="506" stroke="#666666"/>
+<text x="362.0" y="519" font-size="11" fill="#666666" text-anchor="middle">1.41</text>
+<line x1="452.0" x2="452.0" y1="502" y2="506" stroke="#666666"/>
+<text x="452.0" y="519" font-size="11" fill="#666666" text-anchor="middle">≥2</text>
+<text x="92" y="538" font-size="12" fill="#191919">◀ warp-per-row 較快</text>
+<text x="452" y="538" font-size="12" fill="#191919" text-anchor="end">block-per-row 較快 ▶</text>
+<text x="92" y="572" font-size="11" fill="#666666">GTX 1660 SUPER · GPU event 時間，每個尺寸取 9 次 run 的中位數</text>
+<text x="92" y="590" font-size="11" fill="#666666">候選：w4、w8、b128、b256、b512 · 灰色＝差距小於 3% · 滑鼠移到格子上可看各設定的時間</text>
+</svg>

@@ -1,0 +1,9 @@
+==PROF== Connected to process 55346 (/home/ppl_project/v1/build/ppl_bench)
+==PROF== Disconnected from process 55346
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value"
+"0","55346","ppl_bench","127.0.0.1","add_kernel(const float *, const float *, float *, unsigned long)","1","13","(256, 1, 1)","(131072, 1, 1)","0","7.5","Command line profiler metrics","dram__bytes_read.sum","byte","268482560"
+"0","55346","ppl_bench","127.0.0.1","add_kernel(const float *, const float *, float *, unsigned long)","1","13","(256, 1, 1)","(131072, 1, 1)","0","7.5","Command line profiler metrics","dram__bytes_write.sum","byte","134136384"
+"0","55346","ppl_bench","127.0.0.1","add_kernel(const float *, const float *, float *, unsigned long)","1","13","(256, 1, 1)","(131072, 1, 1)","0","7.5","Command line profiler metrics","lts__t_sector_hit_rate.pct","%","33.34"
+"1","55346","ppl_bench","127.0.0.1","rmsnorm_kernel(const float *, const float *, float *, unsigned long, float)","1","13","(256, 1, 1)","(2048, 1, 1)","0","7.5","Command line profiler metrics","dram__bytes_read.sum","byte","270671616"
+"1","55346","ppl_bench","127.0.0.1","rmsnorm_kernel(const float *, const float *, float *, unsigned long, float)","1","13","(256, 1, 1)","(2048, 1, 1)","0","7.5","Command line profiler metrics","dram__bytes_write.sum","byte","133670304"
+"1","55346","ppl_bench","127.0.0.1","rmsnorm_kernel(const float *, const float *, float *, unsigned long, float)","1","13","(256, 1, 1)","(2048, 1, 1)","0","7.5","Command line profiler metrics","lts__t_sector_hit_rate.pct","%","45.82"

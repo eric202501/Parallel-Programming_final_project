@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="880" viewBox="0 0 950 880" font-family="system-ui, sans-serif"><title>Registers per thread</title><rect x="0" y="0" width="950" height="880" rx="2" fill="#ffffff"><title></title></rect><text x="24" y="33" font-size="18" fill="#172d40" text-anchor="start" font-weight="650">Registers per thread</text><text x="24" y="59" font-size="13" fill="#52657b" text-anchor="start" font-weight="400">N = 2048   ·   registers/thread</text>
+<rect x="470" y="47" width="15" height="11" rx="2" fill="#126590"><title></title></rect>
+<text x="492" y="58" font-size="13" fill="#172d40" text-anchor="start" font-weight="400">Used</text>
+<rect x="670" y="47" width="15" height="11" rx="2" fill="#bd581c"><title></title></rect>
+<text x="692" y="58" font-size="13" fill="#172d40" text-anchor="start" font-weight="400">Allocated</text>
+<text x="22" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 128</text>
+<text x="98" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="116" width="37.90384615384615" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Used 18</title></rect>
+<rect x="108" y="125" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Allocated 24</title></rect>
+<text x="338" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">18 / 24</text>
+<text x="98" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="143" width="37.90384615384615" height="7" rx="1" fill="#126590"><title>v4_sr Used 18</title></rect>
+<rect x="108" y="152" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_sr Allocated 24</title></rect>
+<text x="338" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">18 / 24</text>
+<text x="98" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="170" width="35.79807692307693" height="7" rx="1" fill="#126590"><title>v4_sk Used 17</title></rect>
+<rect x="108" y="179" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_sk Allocated 24</title></rect>
+<text x="338" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">17 / 24</text>
+<text x="98" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="197" width="48.43269230769231" height="7" rx="1" fill="#126590"><title>v4_pr Used 23</title></rect>
+<rect x="108" y="206" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_pr Allocated 24</title></rect>
+<text x="338" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">23 / 24</text>
+<text x="98" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="224" width="46.32692307692307" height="7" rx="1" fill="#126590"><title>v4_pk Used 22</title></rect>
+<rect x="108" y="233" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_pk Allocated 24</title></rect>
+<text x="338" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">22 / 24</text>
+<text x="98" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="251" width="46.32692307692307" height="7" rx="1" fill="#126590"><title>v4_fr Used 22</title></rect>
+<rect x="108" y="260" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_fr Allocated 24</title></rect>
+<text x="338" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">22 / 24</text>
+<text x="98" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="278" width="42.11538461538462" height="7" rx="1" fill="#126590"><title>v4_fk Used 20</title></rect>
+<rect x="108" y="287" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_fk Allocated 24</title></rect>
+<text x="338" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20 / 24</text>
+<text x="98" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="305" width="56.85576923076923" height="7" rx="1" fill="#126590"><title>v3b256 Used 27</title></rect>
+<rect x="108" y="314" width="67.38461538461539" height="7" rx="1" fill="#bd581c"><title>v3b256 Allocated 32</title></rect>
+<text x="338" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">27 / 32</text>
+<text x="487" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 256</text>
+<text x="563" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="116" width="37.90384615384615" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Used 18</title></rect>
+<rect x="573" y="125" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Allocated 24</title></rect>
+<text x="803" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">18 / 24</text>
+<text x="563" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="143" width="37.90384615384615" height="7" rx="1" fill="#126590"><title>v4_sr Used 18</title></rect>
+<rect x="573" y="152" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_sr Allocated 24</title></rect>
+<text x="803" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">18 / 24</text>
+<text x="563" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="170" width="35.79807692307693" height="7" rx="1" fill="#126590"><title>v4_sk Used 17</title></rect>
+<rect x="573" y="179" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_sk Allocated 24</title></rect>
+<text x="803" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">17 / 24</text>
+<text x="563" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="197" width="48.43269230769231" height="7" rx="1" fill="#126590"><title>v4_pr Used 23</title></rect>
+<rect x="573" y="206" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_pr Allocated 24</title></rect>
+<text x="803" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">23 / 24</text>
+<text x="563" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="224" width="46.32692307692307" height="7" rx="1" fill="#126590"><title>v4_pk Used 22</title></rect>
+<rect x="573" y="233" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_pk Allocated 24</title></rect>
+<text x="803" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">22 / 24</text>
+<text x="563" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="251" width="46.32692307692307" height="7" rx="1" fill="#126590"><title>v4_fr Used 22</title></rect>
+<rect x="573" y="260" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_fr Allocated 24</title></rect>
+<text x="803" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">22 / 24</text>
+<text x="563" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="278" width="42.11538461538462" height="7" rx="1" fill="#126590"><title>v4_fk Used 20</title></rect>
+<rect x="573" y="287" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_fk Allocated 24</title></rect>
+<text x="803" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20 / 24</text>
+<text x="563" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="305" width="56.85576923076923" height="7" rx="1" fill="#126590"><title>v3b256 Used 27</title></rect>
+<rect x="573" y="314" width="67.38461538461539" height="7" rx="1" fill="#bd581c"><title>v3b256 Allocated 32</title></rect>
+<text x="803" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">27 / 32</text>
+<text x="22" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 1024</text>
+<text x="98" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="378" width="33.69230769230769" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Used 16</title></rect>
+<rect x="108" y="387" width="33.69230769230769" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Allocated 16</title></rect>
+<text x="338" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">16 / 16</text>
+<text x="98" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="405" width="37.90384615384615" height="7" rx="1" fill="#126590"><title>v4_sr Used 18</title></rect>
+<rect x="108" y="414" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_sr Allocated 24</title></rect>
+<text x="338" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">18 / 24</text>
+<text x="98" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="432" width="46.32692307692307" height="7" rx="1" fill="#126590"><title>v4_sk Used 22</title></rect>
+<rect x="108" y="441" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_sk Allocated 24</title></rect>
+<text x="338" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">22 / 24</text>
+<text x="98" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="459" width="48.43269230769231" height="7" rx="1" fill="#126590"><title>v4_pr Used 23</title></rect>
+<rect x="108" y="468" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_pr Allocated 24</title></rect>
+<text x="338" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">23 / 24</text>
+<text x="98" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="486" width="46.32692307692307" height="7" rx="1" fill="#126590"><title>v4_pk Used 22</title></rect>
+<rect x="108" y="495" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_pk Allocated 24</title></rect>
+<text x="338" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">22 / 24</text>
+<text x="98" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="513" width="46.32692307692307" height="7" rx="1" fill="#126590"><title>v4_fr Used 22</title></rect>
+<rect x="108" y="522" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_fr Allocated 24</title></rect>
+<text x="338" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">22 / 24</text>
+<text x="98" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="540" width="42.11538461538462" height="7" rx="1" fill="#126590"><title>v4_fk Used 20</title></rect>
+<rect x="108" y="549" width="50.53846153846154" height="7" rx="1" fill="#bd581c"><title>v4_fk Allocated 24</title></rect>
+<text x="338" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20 / 24</text>
+<text x="98" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="567" width="56.85576923076923" height="7" rx="1" fill="#126590"><title>v3b256 Used 27</title></rect>
+<rect x="108" y="576" width="67.38461538461539" height="7" rx="1" fill="#bd581c"><title>v3b256 Allocated 32</title></rect>
+<text x="338" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">27 / 32</text>
+<text x="487" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 4096</text>
+<text x="563" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="378" width="33.69230769230769" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Used 16</title></rect>
+<rect x="573" y="387" width="33.69230769230769" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Allocated 16</title></rect>
+<text x="803" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">16 / 16</text>
+<text x="563" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="405" width="132.66346153846152" height="7" rx="1" fill="#126590"><title>v4_sr Used 63</title></rect>
+<rect x="573" y="414" width="134.76923076923077" height="7" rx="1" fill="#bd581c"><title>v4_sr Allocated 64</title></rect>
+<text x="803" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">63 / 64</text>
+<text x="563" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="432" width="75.8076923076923" height="7" rx="1" fill="#126590"><title>v4_sk Used 36</title></rect>
+<rect x="573" y="441" width="84.23076923076924" height="7" rx="1" fill="#bd581c"><title>v4_sk Allocated 40</title></rect>
+<text x="803" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">36 / 40</text>
+<text x="563" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="459" width="84.23076923076924" height="7" rx="1" fill="#126590"><title>v4_pr Used 40</title></rect>
+<rect x="573" y="468" width="84.23076923076924" height="7" rx="1" fill="#bd581c"><title>v4_pr Allocated 40</title></rect>
+<text x="803" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">40 / 40</text>
+<text x="563" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="486" width="117.92307692307692" height="7" rx="1" fill="#126590"><title>v4_pk Used 56</title></rect>
+<rect x="573" y="495" width="117.92307692307692" height="7" rx="1" fill="#bd581c"><title>v4_pk Allocated 56</title></rect>
+<text x="803" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">56 / 56</text>
+<text x="563" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="513" width="88.4423076923077" height="7" rx="1" fill="#126590"><title>v4_fr Used 42</title></rect>
+<rect x="573" y="522" width="101.07692307692308" height="7" rx="1" fill="#bd581c"><title>v4_fr Allocated 48</title></rect>
+<text x="803" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">42 / 48</text>
+<text x="563" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="540" width="117.92307692307692" height="7" rx="1" fill="#126590"><title>v4_fk Used 56</title></rect>
+<rect x="573" y="549" width="117.92307692307692" height="7" rx="1" fill="#bd581c"><title>v4_fk Allocated 56</title></rect>
+<text x="803" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">56 / 56</text>
+<text x="563" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="567" width="56.85576923076923" height="7" rx="1" fill="#126590"><title>v3b256 Used 27</title></rect>
+<rect x="573" y="576" width="67.38461538461539" height="7" rx="1" fill="#bd581c"><title>v3b256 Allocated 32</title></rect>
+<text x="803" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">27 / 32</text>
+<text x="22" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 8192</text>
+<text x="98" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="640" width="33.69230769230769" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Used 16</title></rect>
+<rect x="108" y="649" width="33.69230769230769" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Allocated 16</title></rect>
+<text x="338" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">16 / 16</text>
+<text x="98" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="667" width="153.72115384615384" height="7" rx="1" fill="#126590"><title>v4_sr Used 73</title></rect>
+<rect x="108" y="676" width="168.46153846153848" height="7" rx="1" fill="#bd581c"><title>v4_sr Allocated 80</title></rect>
+<text x="338" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">73 / 80</text>
+<text x="98" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="694" width="109.5" height="7" rx="1" fill="#126590"><title>v4_sk Used 52</title></rect>
+<rect x="108" y="703" width="117.92307692307692" height="7" rx="1" fill="#bd581c"><title>v4_sk Allocated 56</title></rect>
+<text x="338" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">52 / 56</text>
+<text x="98" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="721" width="134.76923076923077" height="7" rx="1" fill="#126590"><title>v4_pr Used 64</title></rect>
+<rect x="108" y="730" width="134.76923076923077" height="7" rx="1" fill="#bd581c"><title>v4_pr Allocated 64</title></rect>
+<text x="338" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">64 / 64</text>
+<text x="98" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="748" width="132.66346153846152" height="7" rx="1" fill="#126590"><title>v4_pk Used 63</title></rect>
+<rect x="108" y="757" width="134.76923076923077" height="7" rx="1" fill="#bd581c"><title>v4_pk Allocated 64</title></rect>
+<text x="338" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">63 / 64</text>
+<text x="98" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="775" width="147.40384615384616" height="7" rx="1" fill="#126590"><title>v4_fr Used 70</title></rect>
+<rect x="108" y="784" width="151.6153846153846" height="7" rx="1" fill="#bd581c"><title>v4_fr Allocated 72</title></rect>
+<text x="338" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">70 / 72</text>
+<text x="98" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="802" width="134.76923076923077" height="7" rx="1" fill="#126590"><title>v4_fk Used 64</title></rect>
+<rect x="108" y="811" width="134.76923076923077" height="7" rx="1" fill="#bd581c"><title>v4_fk Allocated 64</title></rect>
+<text x="338" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">64 / 64</text>
+<text x="98" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="829" width="56.85576923076923" height="7" rx="1" fill="#126590"><title>v3b256 Used 27</title></rect>
+<rect x="108" y="838" width="67.38461538461539" height="7" rx="1" fill="#bd581c"><title>v3b256 Allocated 32</title></rect>
+<text x="338" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">27 / 32</text>
+<text x="487" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 16384</text>
+<text x="563" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="640" width="33.69230769230769" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Used 16</title></rect>
+<rect x="573" y="649" width="33.69230769230769" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Allocated 16</title></rect>
+<text x="803" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">16 / 16</text>
+<text x="563" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="667" width="164.25" height="7" rx="1" fill="#126590"><title>v4_sr Used 78</title></rect>
+<rect x="573" y="676" width="168.46153846153848" height="7" rx="1" fill="#bd581c"><title>v4_sr Allocated 80</title></rect>
+<text x="803" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">78 / 80</text>
+<text x="563" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="694" width="168.46153846153848" height="7" rx="1" fill="#126590"><title>v4_sk Used 80</title></rect>
+<rect x="573" y="703" width="168.46153846153848" height="7" rx="1" fill="#bd581c"><title>v4_sk Allocated 80</title></rect>
+<text x="803" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">80 / 80</text>
+<text x="563" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="721" width="69.49038461538461" height="7" rx="1" fill="#126590"><title>v4_pr Used 33</title></rect>
+<rect x="573" y="730" width="84.23076923076924" height="7" rx="1" fill="#bd581c"><title>v4_pr Allocated 40</title></rect>
+<text x="803" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">33 / 40</text>
+<text x="563" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="748" width="168.46153846153848" height="7" rx="1" fill="#126590"><title>v4_pk Used 80</title></rect>
+<rect x="573" y="757" width="168.46153846153848" height="7" rx="1" fill="#bd581c"><title>v4_pk Allocated 80</title></rect>
+<text x="803" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">80 / 80</text>
+<text x="563" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="775" width="71.59615384615385" height="7" rx="1" fill="#126590"><title>v4_fr Used 34</title></rect>
+<rect x="573" y="784" width="84.23076923076924" height="7" rx="1" fill="#bd581c"><title>v4_fr Allocated 40</title></rect>
+<text x="803" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">34 / 40</text>
+<text x="563" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="802" width="206.3653846153846" height="7" rx="1" fill="#126590"><title>v4_fk Used 98</title></rect>
+<rect x="573" y="811" width="219.0" height="7" rx="1" fill="#bd581c"><title>v4_fk Allocated 104</title></rect>
+<text x="803" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">98 / 104</text>
+<text x="563" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="829" width="56.85576923076923" height="7" rx="1" fill="#126590"><title>v3b256 Used 27</title></rect>
+<rect x="573" y="838" width="67.38461538461539" height="7" rx="1" fill="#bd581c"><title>v3b256 Allocated 32</title></rect>
+<text x="803" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">27 / 32</text></svg>

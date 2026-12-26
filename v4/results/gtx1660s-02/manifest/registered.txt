@@ -1,0 +1,14 @@
+v0: sequential C++17 reference with FP64 accumulation
+v1: Separate add + RMSNorm
+v2: Fused tree reduction
+v3: Frozen mapping policy
+v3b256: Block 256, auto unroll
+v3b256u1: Block 256, unroll 1
+v3b512: Block 512, auto unroll
+v4_sr_u1: Striped scalar, recompute, unroll 1
+v4_sr: Striped scalar, recompute
+v4_sk: Striped scalar, retain
+v4_pr: Packed scalar, recompute
+v4_pk: Packed scalar, retain
+v4_fr: float4, recompute
+v4_fk: float4, retain

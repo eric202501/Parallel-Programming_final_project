@@ -1,0 +1,2 @@
+name, uuid, driver_version, utilization.gpu [%], temperature.gpu, clocks.current.sm [MHz], clocks.current.memory [MHz]
+NVIDIA GeForce GTX 1660 SUPER, GPU-066dadef-5351-d520-7933-376ca2ca2cca, 621.14, 0 %, 35.20, 300 MHz, 405 MHz

@@ -1,0 +1,333 @@
+Residual + RMSNorm | V0 and shared CUDA harness 1.0
+Mode: verify | cases: 65 | seed: 2026
+Tolerance: |actual - reference| <= 1e-05 + 0.0001 * |reference|
+Epsilon: 1e-06 | max_tolerance_ratio <= 1 means PASS
+GPU: NVIDIA GeForce GTX 1660 SUPER | compute capability 7.5
+
+Case 1/65 | N=1 H=128 | pattern=random
+  CPU reference generated: 128 values in 0.001 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+  v3: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+
+Case 2/65 | N=1 H=256 | pattern=random
+  CPU reference generated: 256 values in 0.004 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+  v3: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+
+Case 3/65 | N=1 H=768 | pattern=random
+  CPU reference generated: 768 values in 0.002 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+  v3: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+
+Case 4/65 | N=1 H=1024 | pattern=random
+  CPU reference generated: 1024 values in 0.002 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+  v3: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+
+Case 5/65 | N=1 H=4096 | pattern=random
+  CPU reference generated: 4096 values in 0.014 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+  v3: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+
+Case 6/65 | N=1 H=8192 | pattern=random
+  CPU reference generated: 8192 values in 0.037 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+  v3: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+
+Case 7/65 | N=1 H=16384 | pattern=random
+  CPU reference generated: 16384 values in 0.054 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+  v3: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+
+Case 8/65 | N=8 H=128 | pattern=random
+  CPU reference generated: 1024 values in 0.002 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+  v3: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+
+Case 9/65 | N=8 H=256 | pattern=random
+  CPU reference generated: 2048 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+  v3: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+
+Case 10/65 | N=8 H=768 | pattern=random
+  CPU reference generated: 6144 values in 0.010 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.569e-03
+  v3: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.569e-03
+
+Case 11/65 | N=8 H=1024 | pattern=random
+  CPU reference generated: 8192 values in 0.013 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+  v3: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+
+Case 12/65 | N=8 H=4096 | pattern=random
+  CPU reference generated: 32768 values in 0.102 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+  v3: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+
+Case 13/65 | N=8 H=8192 | pattern=random
+  CPU reference generated: 65536 values in 0.185 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+  v3: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+
+Case 14/65 | N=8 H=16384 | pattern=random
+  CPU reference generated: 131072 values in 0.361 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+
+Case 15/65 | N=32 H=128 | pattern=random
+  CPU reference generated: 4096 values in 0.007 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+  v3: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+
+Case 16/65 | N=32 H=256 | pattern=random
+  CPU reference generated: 8192 values in 0.013 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+  v3: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+
+Case 17/65 | N=32 H=768 | pattern=random
+  CPU reference generated: 24576 values in 0.038 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+  v3: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+
+Case 18/65 | N=32 H=1024 | pattern=random
+  CPU reference generated: 32768 values in 0.053 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+  v3: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+
+Case 19/65 | N=32 H=4096 | pattern=random
+  CPU reference generated: 131072 values in 0.228 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=1.901e-03
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=6.071e-07 | max_tolerance_ratio=1.984e-03
+
+Case 20/65 | N=32 H=8192 | pattern=random
+  CPU reference generated: 262144 values in 0.810 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+  v3: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+
+Case 21/65 | N=32 H=16384 | pattern=random
+  CPU reference generated: 524288 values in 2.148 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+
+Case 22/65 | N=128 H=128 | pattern=random
+  CPU reference generated: 16384 values in 0.026 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+  v3: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+
+Case 23/65 | N=128 H=256 | pattern=random
+  CPU reference generated: 32768 values in 0.052 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+  v3: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=1.812e-03
+
+Case 24/65 | N=128 H=768 | pattern=random
+  CPU reference generated: 98304 values in 0.155 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=98304 | failures=0 | max_abs_error=5.269e-07 | max_tolerance_ratio=1.865e-03
+  v3: PASS | checked=98304 | failures=0 | max_abs_error=5.197e-07 | max_tolerance_ratio=1.865e-03
+
+Case 25/65 | N=128 H=1024 | pattern=random
+  CPU reference generated: 131072 values in 0.208 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=131072 | failures=0 | max_abs_error=5.792e-07 | max_tolerance_ratio=1.865e-03
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=1.924e-03
+
+Case 26/65 | N=128 H=4096 | pattern=random
+  CPU reference generated: 524288 values in 2.003 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.683e-07 | max_tolerance_ratio=2.058e-03
+
+Case 27/65 | N=128 H=8192 | pattern=random
+  CPU reference generated: 1048576 values in 4.703 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=1048576 | failures=0 | max_abs_error=5.547e-07 | max_tolerance_ratio=1.961e-03
+  v3: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+
+Case 28/65 | N=128 H=16384 | pattern=random
+  CPU reference generated: 2097152 values in 8.460 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+  v3: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+
+Case 29/65 | N=512 H=128 | pattern=random
+  CPU reference generated: 65536 values in 0.105 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+  v3: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+
+Case 30/65 | N=512 H=256 | pattern=random
+  CPU reference generated: 131072 values in 0.199 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=131072 | failures=0 | max_abs_error=5.023e-07 | max_tolerance_ratio=2.042e-03
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.248e-07 | max_tolerance_ratio=2.042e-03
+
+Case 31/65 | N=512 H=768 | pattern=random
+  CPU reference generated: 393216 values in 0.668 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.070e-03
+  v3: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.070e-03
+
+Case 32/65 | N=512 H=1024 | pattern=random
+  CPU reference generated: 524288 values in 0.910 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.026e-03
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.026e-03
+
+Case 33/65 | N=512 H=4096 | pattern=random
+  CPU reference generated: 2097152 values in 8.485 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+  v3: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.166e-03
+
+Case 34/65 | N=512 H=8192 | pattern=random
+  CPU reference generated: 4194304 values in 17.120 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=4194304 | failures=0 | max_abs_error=5.639e-07 | max_tolerance_ratio=2.058e-03
+  v3: PASS | checked=4194304 | failures=0 | max_abs_error=5.639e-07 | max_tolerance_ratio=2.058e-03
+
+Case 35/65 | N=512 H=16384 | pattern=random
+  CPU reference generated: 8388608 values in 41.949 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+  v3: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+
+Case 36/65 | N=2048 H=128 | pattern=random
+  CPU reference generated: 262144 values in 0.930 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+  v3: PASS | checked=262144 | failures=0 | max_abs_error=5.427e-07 | max_tolerance_ratio=2.161e-03
+
+Case 37/65 | N=2048 H=256 | pattern=random
+  CPU reference generated: 524288 values in 1.596 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=524288 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=2.072e-03
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.921e-07 | max_tolerance_ratio=2.112e-03
+
+Case 38/65 | N=2048 H=768 | pattern=random
+  CPU reference generated: 1572864 values in 6.460 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=1572864 | failures=0 | max_abs_error=5.617e-07 | max_tolerance_ratio=2.233e-03
+  v3: PASS | checked=1572864 | failures=0 | max_abs_error=5.617e-07 | max_tolerance_ratio=2.233e-03
+
+Case 39/65 | N=2048 H=1024 | pattern=random
+  CPU reference generated: 2097152 values in 8.215 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+  v3: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+
+Case 40/65 | N=2048 H=4096 | pattern=random
+  CPU reference generated: 8388608 values in 33.541 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+  v3: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+
+Case 41/65 | N=2048 H=8192 | pattern=random
+  CPU reference generated: 16777216 values in 83.924 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=16777216 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.029e-03
+  v3: PASS | checked=16777216 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.029e-03
+
+Case 42/65 | N=2048 H=16384 | pattern=random
+  CPU reference generated: 33554432 values in 163.133 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=33554432 | failures=0 | max_abs_error=6.511e-07 | max_tolerance_ratio=2.202e-03
+  v3: PASS | checked=33554432 | failures=0 | max_abs_error=6.511e-07 | max_tolerance_ratio=2.202e-03
+
+Case 43/65 | N=3 H=1 | pattern=random
+  CPU reference generated: 3 values in 0.000 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=3 | failures=0 | max_abs_error=9.113e-08 | max_tolerance_ratio=6.835e-04
+  v3: PASS | checked=3 | failures=0 | max_abs_error=9.113e-08 | max_tolerance_ratio=6.835e-04
+
+Case 44/65 | N=3 H=31 | pattern=random
+  CPU reference generated: 93 values in 0.002 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=93 | failures=0 | max_abs_error=1.796e-07 | max_tolerance_ratio=1.087e-03
+  v3: PASS | checked=93 | failures=0 | max_abs_error=1.796e-07 | max_tolerance_ratio=1.087e-03
+
+Case 45/65 | N=3 H=32 | pattern=random
+  CPU reference generated: 96 values in 0.000 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=96 | failures=0 | max_abs_error=2.614e-07 | max_tolerance_ratio=1.187e-03
+  v3: PASS | checked=96 | failures=0 | max_abs_error=2.614e-07 | max_tolerance_ratio=1.187e-03
+
+Case 46/65 | N=3 H=33 | pattern=random
+  CPU reference generated: 99 values in 0.000 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=99 | failures=0 | max_abs_error=2.109e-07 | max_tolerance_ratio=1.051e-03
+  v3: PASS | checked=99 | failures=0 | max_abs_error=2.109e-07 | max_tolerance_ratio=1.051e-03
+
+Case 47/65 | N=3 H=127 | pattern=random
+  CPU reference generated: 381 values in 0.001 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=381 | failures=0 | max_abs_error=5.193e-07 | max_tolerance_ratio=1.635e-03
+  v3: PASS | checked=381 | failures=0 | max_abs_error=5.193e-07 | max_tolerance_ratio=1.635e-03
+
+Case 48/65 | N=3 H=129 | pattern=random
+  CPU reference generated: 387 values in 0.001 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=387 | failures=0 | max_abs_error=3.440e-07 | max_tolerance_ratio=1.206e-03
+  v3: PASS | checked=387 | failures=0 | max_abs_error=3.440e-07 | max_tolerance_ratio=1.206e-03
+
+Case 49/65 | N=3 H=255 | pattern=random
+  CPU reference generated: 765 values in 0.001 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=765 | failures=0 | max_abs_error=2.784e-07 | max_tolerance_ratio=1.206e-03
+  v3: PASS | checked=765 | failures=0 | max_abs_error=2.784e-07 | max_tolerance_ratio=1.206e-03
+
+Case 50/65 | N=3 H=257 | pattern=random
+  CPU reference generated: 771 values in 0.001 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=771 | failures=0 | max_abs_error=2.762e-07 | max_tolerance_ratio=1.054e-03
+  v3: PASS | checked=771 | failures=0 | max_abs_error=2.762e-07 | max_tolerance_ratio=1.054e-03
+
+Case 51/65 | N=3 H=767 | pattern=random
+  CPU reference generated: 2301 values in 0.004 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=2301 | failures=0 | max_abs_error=2.820e-07 | max_tolerance_ratio=1.254e-03
+  v3: PASS | checked=2301 | failures=0 | max_abs_error=2.820e-07 | max_tolerance_ratio=1.254e-03
+
+Case 52/65 | N=3 H=769 | pattern=random
+  CPU reference generated: 2307 values in 0.004 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=2307 | failures=0 | max_abs_error=3.315e-07 | max_tolerance_ratio=1.434e-03
+  v3: PASS | checked=2307 | failures=0 | max_abs_error=3.315e-07 | max_tolerance_ratio=1.434e-03
+
+Case 53/65 | N=3 H=1023 | pattern=random
+  CPU reference generated: 3069 values in 0.006 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=3069 | failures=0 | max_abs_error=3.939e-07 | max_tolerance_ratio=1.760e-03
+  v3: PASS | checked=3069 | failures=0 | max_abs_error=3.939e-07 | max_tolerance_ratio=1.760e-03
+
+Case 54/65 | N=3 H=1025 | pattern=random
+  CPU reference generated: 3075 values in 0.005 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=3075 | failures=0 | max_abs_error=2.647e-07 | max_tolerance_ratio=1.134e-03
+  v3: PASS | checked=3075 | failures=0 | max_abs_error=2.647e-07 | max_tolerance_ratio=1.134e-03
+
+Case 55/65 | N=3 H=4095 | pattern=random
+  CPU reference generated: 12285 values in 0.019 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=12285 | failures=0 | max_abs_error=3.791e-07 | max_tolerance_ratio=1.439e-03
+  v3: PASS | checked=12285 | failures=0 | max_abs_error=3.791e-07 | max_tolerance_ratio=1.439e-03
+
+Case 56/65 | N=3 H=4097 | pattern=random
+  CPU reference generated: 12291 values in 0.019 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=12291 | failures=0 | max_abs_error=4.274e-07 | max_tolerance_ratio=1.698e-03
+  v3: PASS | checked=12291 | failures=0 | max_abs_error=4.274e-07 | max_tolerance_ratio=1.698e-03
+
+Case 57/65 | N=3 H=8191 | pattern=random
+  CPU reference generated: 24573 values in 0.037 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=24573 | failures=0 | max_abs_error=6.301e-07 | max_tolerance_ratio=1.996e-03
+  v3: PASS | checked=24573 | failures=0 | max_abs_error=6.301e-07 | max_tolerance_ratio=1.996e-03
+
+Case 58/65 | N=3 H=8193 | pattern=random
+  CPU reference generated: 24579 values in 0.041 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=24579 | failures=0 | max_abs_error=3.173e-07 | max_tolerance_ratio=1.132e-03
+  v3: PASS | checked=24579 | failures=0 | max_abs_error=3.173e-07 | max_tolerance_ratio=1.132e-03
+
+Case 59/65 | N=3 H=16383 | pattern=random
+  CPU reference generated: 49149 values in 0.076 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=49149 | failures=0 | max_abs_error=3.858e-07 | max_tolerance_ratio=1.441e-03
+  v3: PASS | checked=49149 | failures=0 | max_abs_error=3.858e-07 | max_tolerance_ratio=1.441e-03
+
+Case 60/65 | N=3 H=16385 | pattern=random
+  CPU reference generated: 49155 values in 0.089 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=49155 | failures=0 | max_abs_error=3.839e-07 | max_tolerance_ratio=1.369e-03
+  v3: PASS | checked=49155 | failures=0 | max_abs_error=3.839e-07 | max_tolerance_ratio=1.369e-03
+
+Case 61/65 | N=7 H=257 | pattern=zeros
+  CPU reference generated: 1799 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+
+Case 62/65 | N=7 H=257 | pattern=cancellation
+  CPU reference generated: 1799 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+
+Case 63/65 | N=7 H=257 | pattern=near_cancellation
+  CPU reference generated: 1799 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=1799 | failures=0 | max_abs_error=1.661e-08 | max_tolerance_ratio=7.298e-04
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=1.661e-08 | max_tolerance_ratio=7.298e-04
+
+Case 64/65 | N=7 H=257 | pattern=constant
+  CPU reference generated: 1799 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=1799 | failures=0 | max_abs_error=6.277e-08 | max_tolerance_ratio=5.625e-04
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=6.277e-08 | max_tolerance_ratio=5.625e-04
+
+Case 65/65 | N=7 H=257 | pattern=wide_range
+  CPU reference generated: 1799 values in 0.011 ms (oracle preparation, not a GPU timing)
+  v3b256u1: PASS | checked=1799 | failures=0 | max_abs_error=3.002e-07 | max_tolerance_ratio=1.189e-03
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=3.002e-07 | max_tolerance_ratio=1.189e-03
+
+Summary | reference cases=65 | GPU PASS=130 | FAIL=0 | ERROR=0
+Reports: results/v3b256u1-correctness.csv | results/v3b256u1-correctness.csv.trials.csv | results/v3b256u1-correctness.csv.meta.txt

@@ -1,0 +1,10 @@
+mode=calib tag=unroll runs=9 impls=v2,v3b256u1,v3b256
+start=2026-12-07 15:42:25 +0800 user=jasper
+48c239a0175ec0442e7820f07f668587  v3.cu
+b00861a27245549c6b20773ab909541a  v3_policy.inc
+d21cc97eae629c65039ecdbe49a63a20  v3_adapter.cu
+4379b5b3b9ad53cb8ebee7432bb482d6  ../v2/v2.cu
+6a26ff51a0c256acb635d9a02598283f  ./build/ppl_bench
+name, driver_version, utilization.gpu [%], temperature.gpu, clocks.current.sm [MHz], clocks.current.memory [MHz]
+NVIDIA GeForce GTX 1660 SUPER, 621.14, 0 %, 35.90, 300 MHz, 405 MHz
+end=2026-12-07 15:47:48 +0800

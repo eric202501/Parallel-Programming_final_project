@@ -1,0 +1,658 @@
+Residual + RMSNorm | V0 and shared CUDA harness 1.0
+Mode: verify | cases: 65 | seed: 2026
+Tolerance: |actual - reference| <= 1e-05 + 0.0001 * |reference|
+Epsilon: 1e-06 | max_tolerance_ratio <= 1 means PASS
+GPU: NVIDIA GeForce GTX 1660 SUPER | compute capability 7.5
+
+Case 1/65 | N=1 H=128 | pattern=random
+  CPU reference generated: 128 values in 0.000 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+  v3: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+  v3w4: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+  v3w8: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+  v3b128: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+  v3b256: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+  v3b512: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+
+Case 2/65 | N=1 H=256 | pattern=random
+  CPU reference generated: 256 values in 0.000 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+  v3: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+  v3w4: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+  v3w8: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+  v3b128: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+  v3b256: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+  v3b512: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+
+Case 3/65 | N=1 H=768 | pattern=random
+  CPU reference generated: 768 values in 0.006 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+  v3: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+  v3w4: PASS | checked=768 | failures=0 | max_abs_error=3.312e-07 | max_tolerance_ratio=1.068e-03
+  v3w8: PASS | checked=768 | failures=0 | max_abs_error=3.312e-07 | max_tolerance_ratio=1.068e-03
+  v3b128: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+  v3b256: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+  v3b512: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+
+Case 4/65 | N=1 H=1024 | pattern=random
+  CPU reference generated: 1024 values in 0.002 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+  v3: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+  v3w4: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+  v3w8: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+  v3b128: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+  v3b256: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+  v3b512: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+
+Case 5/65 | N=1 H=4096 | pattern=random
+  CPU reference generated: 4096 values in 0.015 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+  v3: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+  v3w4: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+  v3w8: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+  v3b128: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+  v3b256: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+  v3b512: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+
+Case 6/65 | N=1 H=8192 | pattern=random
+  CPU reference generated: 8192 values in 0.042 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+  v3: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+  v3w4: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+  v3w8: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+  v3b128: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+  v3b256: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+  v3b512: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+
+Case 7/65 | N=1 H=16384 | pattern=random
+  CPU reference generated: 16384 values in 0.064 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+  v3: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+  v3w4: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+  v3w8: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+  v3b128: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+  v3b256: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+  v3b512: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+
+Case 8/65 | N=8 H=128 | pattern=random
+  CPU reference generated: 1024 values in 0.002 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+  v3: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+  v3w4: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+  v3w8: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+  v3b128: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+  v3b256: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+  v3b512: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+
+Case 9/65 | N=8 H=256 | pattern=random
+  CPU reference generated: 2048 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+  v3: PASS | checked=2048 | failures=0 | max_abs_error=3.187e-07 | max_tolerance_ratio=1.310e-03
+  v3w4: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+  v3w8: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+  v3b128: PASS | checked=2048 | failures=0 | max_abs_error=3.187e-07 | max_tolerance_ratio=1.310e-03
+  v3b256: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+  v3b512: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+
+Case 10/65 | N=8 H=768 | pattern=random
+  CPU reference generated: 6144 values in 0.010 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.365e-03
+  v3: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.365e-03
+  v3w4: PASS | checked=6144 | failures=0 | max_abs_error=3.156e-07 | max_tolerance_ratio=1.328e-03
+  v3w8: PASS | checked=6144 | failures=0 | max_abs_error=3.156e-07 | max_tolerance_ratio=1.328e-03
+  v3b128: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.365e-03
+  v3b256: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.569e-03
+  v3b512: PASS | checked=6144 | failures=0 | max_abs_error=4.312e-07 | max_tolerance_ratio=1.569e-03
+
+Case 11/65 | N=8 H=1024 | pattern=random
+  CPU reference generated: 8192 values in 0.013 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=8192 | failures=0 | max_abs_error=4.255e-07 | max_tolerance_ratio=1.753e-03
+  v3: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+  v3w4: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+  v3w8: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+  v3b128: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+  v3b256: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+  v3b512: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+
+Case 12/65 | N=8 H=4096 | pattern=random
+  CPU reference generated: 32768 values in 0.085 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=32768 | failures=0 | max_abs_error=5.047e-07 | max_tolerance_ratio=1.648e-03
+  v3: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+  v3w4: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+  v3w8: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+  v3b128: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+  v3b256: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+  v3b512: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+
+Case 13/65 | N=8 H=8192 | pattern=random
+  CPU reference generated: 65536 values in 0.182 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+  v3: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+  v3w4: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=2.027e-03
+  v3w8: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=2.027e-03
+  v3b128: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+  v3b256: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+  v3b512: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+
+Case 14/65 | N=8 H=16384 | pattern=random
+  CPU reference generated: 131072 values in 0.384 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=131072 | failures=0 | max_abs_error=4.362e-07 | max_tolerance_ratio=1.460e-03
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+  v3w4: PASS | checked=131072 | failures=0 | max_abs_error=4.362e-07 | max_tolerance_ratio=1.460e-03
+  v3w8: PASS | checked=131072 | failures=0 | max_abs_error=4.362e-07 | max_tolerance_ratio=1.460e-03
+  v3b128: PASS | checked=131072 | failures=0 | max_abs_error=4.362e-07 | max_tolerance_ratio=1.460e-03
+  v3b256: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+  v3b512: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+
+Case 15/65 | N=32 H=128 | pattern=random
+  CPU reference generated: 4096 values in 0.007 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=4096 | failures=0 | max_abs_error=3.779e-07 | max_tolerance_ratio=1.602e-03
+  v3: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+  v3w4: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.478e-03
+  v3w8: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.478e-03
+  v3b128: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+  v3b256: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+  v3b512: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+
+Case 16/65 | N=32 H=256 | pattern=random
+  CPU reference generated: 8192 values in 0.013 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+  v3: PASS | checked=8192 | failures=0 | max_abs_error=4.569e-07 | max_tolerance_ratio=1.707e-03
+  v3w4: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+  v3w8: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+  v3b128: PASS | checked=8192 | failures=0 | max_abs_error=4.569e-07 | max_tolerance_ratio=1.707e-03
+  v3b256: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+  v3b512: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+
+Case 17/65 | N=32 H=768 | pattern=random
+  CPU reference generated: 24576 values in 0.039 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=24576 | failures=0 | max_abs_error=4.601e-07 | max_tolerance_ratio=1.868e-03
+  v3: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+  v3w4: PASS | checked=24576 | failures=0 | max_abs_error=4.601e-07 | max_tolerance_ratio=1.868e-03
+  v3w8: PASS | checked=24576 | failures=0 | max_abs_error=4.601e-07 | max_tolerance_ratio=1.868e-03
+  v3b128: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+  v3b256: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+  v3b512: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+
+Case 18/65 | N=32 H=1024 | pattern=random
+  CPU reference generated: 32768 values in 0.055 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+  v3: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+  v3w4: PASS | checked=32768 | failures=0 | max_abs_error=4.374e-07 | max_tolerance_ratio=1.770e-03
+  v3w8: PASS | checked=32768 | failures=0 | max_abs_error=4.374e-07 | max_tolerance_ratio=1.770e-03
+  v3b128: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+  v3b256: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+  v3b512: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+
+Case 19/65 | N=32 H=4096 | pattern=random
+  CPU reference generated: 131072 values in 0.220 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=131072 | failures=0 | max_abs_error=5.255e-07 | max_tolerance_ratio=1.674e-03
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=1.901e-03
+  v3w4: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=2.012e-03
+  v3w8: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=2.012e-03
+  v3b128: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=1.901e-03
+  v3b256: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=1.901e-03
+  v3b512: PASS | checked=131072 | failures=0 | max_abs_error=6.071e-07 | max_tolerance_ratio=1.984e-03
+
+Case 20/65 | N=32 H=8192 | pattern=random
+  CPU reference generated: 262144 values in 0.770 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+  v3: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+  v3w4: PASS | checked=262144 | failures=0 | max_abs_error=5.914e-07 | max_tolerance_ratio=1.945e-03
+  v3w8: PASS | checked=262144 | failures=0 | max_abs_error=5.914e-07 | max_tolerance_ratio=1.945e-03
+  v3b128: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+  v3b256: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+  v3b512: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+
+Case 21/65 | N=32 H=16384 | pattern=random
+  CPU reference generated: 524288 values in 2.000 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=524288 | failures=0 | max_abs_error=4.989e-07 | max_tolerance_ratio=1.724e-03
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+  v3w4: PASS | checked=524288 | failures=0 | max_abs_error=7.429e-07 | max_tolerance_ratio=2.278e-03
+  v3w8: PASS | checked=524288 | failures=0 | max_abs_error=7.429e-07 | max_tolerance_ratio=2.278e-03
+  v3b128: PASS | checked=524288 | failures=0 | max_abs_error=4.930e-07 | max_tolerance_ratio=1.684e-03
+  v3b256: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+  v3b512: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+
+Case 22/65 | N=128 H=128 | pattern=random
+  CPU reference generated: 16384 values in 0.026 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=16384 | failures=0 | max_abs_error=4.177e-07 | max_tolerance_ratio=2.001e-03
+  v3: PASS | checked=16384 | failures=0 | max_abs_error=4.462e-07 | max_tolerance_ratio=1.603e-03
+  v3w4: PASS | checked=16384 | failures=0 | max_abs_error=4.462e-07 | max_tolerance_ratio=1.603e-03
+  v3w8: PASS | checked=16384 | failures=0 | max_abs_error=4.462e-07 | max_tolerance_ratio=1.603e-03
+  v3b128: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+  v3b256: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+  v3b512: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+
+Case 23/65 | N=128 H=256 | pattern=random
+  CPU reference generated: 32768 values in 0.052 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=32768 | failures=0 | max_abs_error=4.953e-07 | max_tolerance_ratio=2.024e-03
+  v3: PASS | checked=32768 | failures=0 | max_abs_error=4.953e-07 | max_tolerance_ratio=2.024e-03
+  v3w4: PASS | checked=32768 | failures=0 | max_abs_error=4.953e-07 | max_tolerance_ratio=2.024e-03
+  v3w8: PASS | checked=32768 | failures=0 | max_abs_error=4.953e-07 | max_tolerance_ratio=2.024e-03
+  v3b128: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=1.812e-03
+  v3b256: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+  v3b512: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+
+Case 24/65 | N=128 H=768 | pattern=random
+  CPU reference generated: 98304 values in 0.160 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=98304 | failures=0 | max_abs_error=5.682e-07 | max_tolerance_ratio=2.035e-03
+  v3: PASS | checked=98304 | failures=0 | max_abs_error=5.682e-07 | max_tolerance_ratio=2.035e-03
+  v3w4: PASS | checked=98304 | failures=0 | max_abs_error=5.682e-07 | max_tolerance_ratio=2.035e-03
+  v3w8: PASS | checked=98304 | failures=0 | max_abs_error=5.682e-07 | max_tolerance_ratio=2.035e-03
+  v3b128: PASS | checked=98304 | failures=0 | max_abs_error=5.197e-07 | max_tolerance_ratio=1.865e-03
+  v3b256: PASS | checked=98304 | failures=0 | max_abs_error=5.269e-07 | max_tolerance_ratio=1.865e-03
+  v3b512: PASS | checked=98304 | failures=0 | max_abs_error=5.197e-07 | max_tolerance_ratio=1.804e-03
+
+Case 25/65 | N=128 H=1024 | pattern=random
+  CPU reference generated: 131072 values in 0.212 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=131072 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=1.865e-03
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.101e-07 | max_tolerance_ratio=1.785e-03
+  v3w4: PASS | checked=131072 | failures=0 | max_abs_error=5.101e-07 | max_tolerance_ratio=1.785e-03
+  v3w8: PASS | checked=131072 | failures=0 | max_abs_error=5.101e-07 | max_tolerance_ratio=1.785e-03
+  v3b128: PASS | checked=131072 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=1.924e-03
+  v3b256: PASS | checked=131072 | failures=0 | max_abs_error=5.792e-07 | max_tolerance_ratio=1.865e-03
+  v3b512: PASS | checked=131072 | failures=0 | max_abs_error=6.059e-07 | max_tolerance_ratio=1.907e-03
+
+Case 26/65 | N=128 H=4096 | pattern=random
+  CPU reference generated: 524288 values in 2.013 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+  v3w4: PASS | checked=524288 | failures=0 | max_abs_error=5.693e-07 | max_tolerance_ratio=2.035e-03
+  v3w8: PASS | checked=524288 | failures=0 | max_abs_error=5.693e-07 | max_tolerance_ratio=2.035e-03
+  v3b128: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+  v3b256: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+  v3b512: PASS | checked=524288 | failures=0 | max_abs_error=5.683e-07 | max_tolerance_ratio=2.058e-03
+
+Case 27/65 | N=128 H=8192 | pattern=random
+  CPU reference generated: 1048576 values in 4.416 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+  v3: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+  v3w4: PASS | checked=1048576 | failures=0 | max_abs_error=6.403e-07 | max_tolerance_ratio=2.145e-03
+  v3w8: PASS | checked=1048576 | failures=0 | max_abs_error=6.403e-07 | max_tolerance_ratio=2.145e-03
+  v3b128: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+  v3b256: PASS | checked=1048576 | failures=0 | max_abs_error=5.547e-07 | max_tolerance_ratio=1.961e-03
+  v3b512: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+
+Case 28/65 | N=128 H=16384 | pattern=random
+  CPU reference generated: 2097152 values in 8.930 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=2097152 | failures=0 | max_abs_error=5.286e-07 | max_tolerance_ratio=1.854e-03
+  v3: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+  v3w4: PASS | checked=2097152 | failures=0 | max_abs_error=7.300e-07 | max_tolerance_ratio=2.264e-03
+  v3w8: PASS | checked=2097152 | failures=0 | max_abs_error=7.300e-07 | max_tolerance_ratio=2.264e-03
+  v3b128: PASS | checked=2097152 | failures=0 | max_abs_error=5.675e-07 | max_tolerance_ratio=2.005e-03
+  v3b256: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+  v3b512: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+
+Case 29/65 | N=512 H=128 | pattern=random
+  CPU reference generated: 65536 values in 0.103 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=65536 | failures=0 | max_abs_error=6.356e-07 | max_tolerance_ratio=1.983e-03
+  v3: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+  v3w4: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+  v3w8: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+  v3b128: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+  v3b256: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+  v3b512: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+
+Case 30/65 | N=512 H=256 | pattern=random
+  CPU reference generated: 131072 values in 0.204 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=131072 | failures=0 | max_abs_error=5.059e-07 | max_tolerance_ratio=2.042e-03
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.248e-07 | max_tolerance_ratio=2.042e-03
+  v3w4: PASS | checked=131072 | failures=0 | max_abs_error=5.248e-07 | max_tolerance_ratio=2.042e-03
+  v3w8: PASS | checked=131072 | failures=0 | max_abs_error=5.248e-07 | max_tolerance_ratio=2.042e-03
+  v3b128: PASS | checked=131072 | failures=0 | max_abs_error=5.011e-07 | max_tolerance_ratio=1.865e-03
+  v3b256: PASS | checked=131072 | failures=0 | max_abs_error=5.023e-07 | max_tolerance_ratio=2.042e-03
+  v3b512: PASS | checked=131072 | failures=0 | max_abs_error=5.023e-07 | max_tolerance_ratio=2.042e-03
+
+Case 31/65 | N=512 H=768 | pattern=random
+  CPU reference generated: 393216 values in 0.727 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=393216 | failures=0 | max_abs_error=5.370e-07 | max_tolerance_ratio=2.004e-03
+  v3: PASS | checked=393216 | failures=0 | max_abs_error=5.690e-07 | max_tolerance_ratio=2.075e-03
+  v3w4: PASS | checked=393216 | failures=0 | max_abs_error=5.690e-07 | max_tolerance_ratio=2.075e-03
+  v3w8: PASS | checked=393216 | failures=0 | max_abs_error=5.690e-07 | max_tolerance_ratio=2.075e-03
+  v3b128: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.029e-03
+  v3b256: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.070e-03
+  v3b512: PASS | checked=393216 | failures=0 | max_abs_error=6.091e-07 | max_tolerance_ratio=1.944e-03
+
+Case 32/65 | N=512 H=1024 | pattern=random
+  CPU reference generated: 524288 values in 0.997 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=524288 | failures=0 | max_abs_error=5.415e-07 | max_tolerance_ratio=1.974e-03
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.415e-07 | max_tolerance_ratio=2.026e-03
+  v3w4: PASS | checked=524288 | failures=0 | max_abs_error=5.415e-07 | max_tolerance_ratio=2.026e-03
+  v3w8: PASS | checked=524288 | failures=0 | max_abs_error=5.415e-07 | max_tolerance_ratio=2.026e-03
+  v3b128: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.044e-03
+  v3b256: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.026e-03
+  v3b512: PASS | checked=524288 | failures=0 | max_abs_error=5.415e-07 | max_tolerance_ratio=2.026e-03
+
+Case 33/65 | N=512 H=4096 | pattern=random
+  CPU reference generated: 2097152 values in 8.398 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=2097152 | failures=0 | max_abs_error=5.736e-07 | max_tolerance_ratio=2.018e-03
+  v3: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+  v3w4: PASS | checked=2097152 | failures=0 | max_abs_error=7.367e-07 | max_tolerance_ratio=2.164e-03
+  v3w8: PASS | checked=2097152 | failures=0 | max_abs_error=7.367e-07 | max_tolerance_ratio=2.164e-03
+  v3b128: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.078e-03
+  v3b256: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+  v3b512: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.166e-03
+
+Case 34/65 | N=512 H=8192 | pattern=random
+  CPU reference generated: 4194304 values in 16.706 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=4194304 | failures=0 | max_abs_error=5.486e-07 | max_tolerance_ratio=2.058e-03
+  v3: PASS | checked=4194304 | failures=0 | max_abs_error=5.874e-07 | max_tolerance_ratio=1.996e-03
+  v3w4: PASS | checked=4194304 | failures=0 | max_abs_error=6.872e-07 | max_tolerance_ratio=2.260e-03
+  v3w8: PASS | checked=4194304 | failures=0 | max_abs_error=6.872e-07 | max_tolerance_ratio=2.260e-03
+  v3b128: PASS | checked=4194304 | failures=0 | max_abs_error=6.777e-07 | max_tolerance_ratio=1.996e-03
+  v3b256: PASS | checked=4194304 | failures=0 | max_abs_error=5.639e-07 | max_tolerance_ratio=2.058e-03
+  v3b512: PASS | checked=4194304 | failures=0 | max_abs_error=5.874e-07 | max_tolerance_ratio=1.996e-03
+
+Case 35/65 | N=512 H=16384 | pattern=random
+  CPU reference generated: 8388608 values in 34.132 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.067e-03
+  v3: PASS | checked=8388608 | failures=0 | max_abs_error=5.999e-07 | max_tolerance_ratio=2.088e-03
+  v3w4: PASS | checked=8388608 | failures=0 | max_abs_error=7.021e-07 | max_tolerance_ratio=2.302e-03
+  v3w8: PASS | checked=8388608 | failures=0 | max_abs_error=7.021e-07 | max_tolerance_ratio=2.302e-03
+  v3b128: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.083e-03
+  v3b256: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+  v3b512: PASS | checked=8388608 | failures=0 | max_abs_error=5.999e-07 | max_tolerance_ratio=2.088e-03
+
+Case 36/65 | N=2048 H=128 | pattern=random
+  CPU reference generated: 262144 values in 0.432 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=262144 | failures=0 | max_abs_error=5.728e-07 | max_tolerance_ratio=1.986e-03
+  v3: PASS | checked=262144 | failures=0 | max_abs_error=5.427e-07 | max_tolerance_ratio=2.161e-03
+  v3w4: PASS | checked=262144 | failures=0 | max_abs_error=5.427e-07 | max_tolerance_ratio=2.161e-03
+  v3w8: PASS | checked=262144 | failures=0 | max_abs_error=5.427e-07 | max_tolerance_ratio=2.161e-03
+  v3b128: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+  v3b256: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+  v3b512: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+
+Case 37/65 | N=2048 H=256 | pattern=random
+  CPU reference generated: 524288 values in 2.419 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=524288 | failures=0 | max_abs_error=5.658e-07 | max_tolerance_ratio=2.072e-03
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.227e-07 | max_tolerance_ratio=2.072e-03
+  v3w4: PASS | checked=524288 | failures=0 | max_abs_error=5.227e-07 | max_tolerance_ratio=2.072e-03
+  v3w8: PASS | checked=524288 | failures=0 | max_abs_error=5.227e-07 | max_tolerance_ratio=2.072e-03
+  v3b128: PASS | checked=524288 | failures=0 | max_abs_error=5.921e-07 | max_tolerance_ratio=2.112e-03
+  v3b256: PASS | checked=524288 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=2.072e-03
+  v3b512: PASS | checked=524288 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=2.072e-03
+
+Case 38/65 | N=2048 H=768 | pattern=random
+  CPU reference generated: 1572864 values in 6.760 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=1572864 | failures=0 | max_abs_error=5.703e-07 | max_tolerance_ratio=2.233e-03
+  v3: PASS | checked=1572864 | failures=0 | max_abs_error=7.282e-07 | max_tolerance_ratio=2.260e-03
+  v3w4: PASS | checked=1572864 | failures=0 | max_abs_error=7.282e-07 | max_tolerance_ratio=2.260e-03
+  v3w8: PASS | checked=1572864 | failures=0 | max_abs_error=7.282e-07 | max_tolerance_ratio=2.260e-03
+  v3b128: PASS | checked=1572864 | failures=0 | max_abs_error=5.703e-07 | max_tolerance_ratio=2.233e-03
+  v3b256: PASS | checked=1572864 | failures=0 | max_abs_error=5.617e-07 | max_tolerance_ratio=2.233e-03
+  v3b512: PASS | checked=1572864 | failures=0 | max_abs_error=5.603e-07 | max_tolerance_ratio=2.233e-03
+
+Case 39/65 | N=2048 H=1024 | pattern=random
+  CPU reference generated: 2097152 values in 8.186 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=2097152 | failures=0 | max_abs_error=5.922e-07 | max_tolerance_ratio=2.067e-03
+  v3: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+  v3w4: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+  v3w8: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+  v3b128: PASS | checked=2097152 | failures=0 | max_abs_error=5.879e-07 | max_tolerance_ratio=2.213e-03
+  v3b256: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+  v3b512: PASS | checked=2097152 | failures=0 | max_abs_error=6.078e-07 | max_tolerance_ratio=2.213e-03
+
+Case 40/65 | N=2048 H=4096 | pattern=random
+  CPU reference generated: 8388608 values in 33.049 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=8388608 | failures=0 | max_abs_error=6.345e-07 | max_tolerance_ratio=2.216e-03
+  v3: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+  v3w4: PASS | checked=8388608 | failures=0 | max_abs_error=7.196e-07 | max_tolerance_ratio=2.326e-03
+  v3w8: PASS | checked=8388608 | failures=0 | max_abs_error=7.196e-07 | max_tolerance_ratio=2.326e-03
+  v3b128: PASS | checked=8388608 | failures=0 | max_abs_error=6.345e-07 | max_tolerance_ratio=2.135e-03
+  v3b256: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+  v3b512: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+
+Case 41/65 | N=2048 H=8192 | pattern=random
+  CPU reference generated: 16777216 values in 75.764 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=16777216 | failures=0 | max_abs_error=6.574e-07 | max_tolerance_ratio=2.261e-03
+  v3: PASS | checked=16777216 | failures=0 | max_abs_error=6.253e-07 | max_tolerance_ratio=2.146e-03
+  v3w4: PASS | checked=16777216 | failures=0 | max_abs_error=7.277e-07 | max_tolerance_ratio=2.372e-03
+  v3w8: PASS | checked=16777216 | failures=0 | max_abs_error=7.277e-07 | max_tolerance_ratio=2.372e-03
+  v3b128: PASS | checked=16777216 | failures=0 | max_abs_error=6.838e-07 | max_tolerance_ratio=2.106e-03
+  v3b256: PASS | checked=16777216 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.029e-03
+  v3b512: PASS | checked=16777216 | failures=0 | max_abs_error=6.253e-07 | max_tolerance_ratio=2.146e-03
+
+Case 42/65 | N=2048 H=16384 | pattern=random
+  CPU reference generated: 33554432 values in 185.209 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=33554432 | failures=0 | max_abs_error=7.165e-07 | max_tolerance_ratio=2.263e-03
+  v3: PASS | checked=33554432 | failures=0 | max_abs_error=6.982e-07 | max_tolerance_ratio=2.209e-03
+  v3w4: PASS | checked=33554432 | failures=0 | max_abs_error=7.520e-07 | max_tolerance_ratio=2.466e-03
+  v3w8: PASS | checked=33554432 | failures=0 | max_abs_error=7.520e-07 | max_tolerance_ratio=2.466e-03
+  v3b128: PASS | checked=33554432 | failures=0 | max_abs_error=7.165e-07 | max_tolerance_ratio=2.188e-03
+  v3b256: PASS | checked=33554432 | failures=0 | max_abs_error=6.511e-07 | max_tolerance_ratio=2.202e-03
+  v3b512: PASS | checked=33554432 | failures=0 | max_abs_error=6.982e-07 | max_tolerance_ratio=2.209e-03
+
+Case 43/65 | N=3 H=1 | pattern=random
+  CPU reference generated: 3 values in 0.000 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=3 | failures=0 | max_abs_error=9.113e-08 | max_tolerance_ratio=6.835e-04
+  v3: PASS | checked=3 | failures=0 | max_abs_error=9.113e-08 | max_tolerance_ratio=6.835e-04
+  v3w4: PASS | checked=3 | failures=0 | max_abs_error=9.113e-08 | max_tolerance_ratio=6.835e-04
+  v3w8: PASS | checked=3 | failures=0 | max_abs_error=9.113e-08 | max_tolerance_ratio=6.835e-04
+  v3b128: PASS | checked=3 | failures=0 | max_abs_error=9.113e-08 | max_tolerance_ratio=6.835e-04
+  v3b256: PASS | checked=3 | failures=0 | max_abs_error=9.113e-08 | max_tolerance_ratio=6.835e-04
+  v3b512: PASS | checked=3 | failures=0 | max_abs_error=9.113e-08 | max_tolerance_ratio=6.835e-04
+
+Case 44/65 | N=3 H=31 | pattern=random
+  CPU reference generated: 93 values in 0.000 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=93 | failures=0 | max_abs_error=1.796e-07 | max_tolerance_ratio=1.087e-03
+  v3: PASS | checked=93 | failures=0 | max_abs_error=1.796e-07 | max_tolerance_ratio=1.087e-03
+  v3w4: PASS | checked=93 | failures=0 | max_abs_error=1.796e-07 | max_tolerance_ratio=1.087e-03
+  v3w8: PASS | checked=93 | failures=0 | max_abs_error=1.796e-07 | max_tolerance_ratio=1.087e-03
+  v3b128: PASS | checked=93 | failures=0 | max_abs_error=1.796e-07 | max_tolerance_ratio=1.087e-03
+  v3b256: PASS | checked=93 | failures=0 | max_abs_error=1.796e-07 | max_tolerance_ratio=1.087e-03
+  v3b512: PASS | checked=93 | failures=0 | max_abs_error=1.796e-07 | max_tolerance_ratio=1.087e-03
+
+Case 45/65 | N=3 H=32 | pattern=random
+  CPU reference generated: 96 values in 0.000 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=96 | failures=0 | max_abs_error=2.614e-07 | max_tolerance_ratio=1.187e-03
+  v3: PASS | checked=96 | failures=0 | max_abs_error=2.614e-07 | max_tolerance_ratio=1.187e-03
+  v3w4: PASS | checked=96 | failures=0 | max_abs_error=2.614e-07 | max_tolerance_ratio=1.187e-03
+  v3w8: PASS | checked=96 | failures=0 | max_abs_error=2.614e-07 | max_tolerance_ratio=1.187e-03
+  v3b128: PASS | checked=96 | failures=0 | max_abs_error=2.614e-07 | max_tolerance_ratio=1.187e-03
+  v3b256: PASS | checked=96 | failures=0 | max_abs_error=2.614e-07 | max_tolerance_ratio=1.187e-03
+  v3b512: PASS | checked=96 | failures=0 | max_abs_error=2.614e-07 | max_tolerance_ratio=1.187e-03
+
+Case 46/65 | N=3 H=33 | pattern=random
+  CPU reference generated: 99 values in 0.001 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=99 | failures=0 | max_abs_error=2.109e-07 | max_tolerance_ratio=1.168e-03
+  v3: PASS | checked=99 | failures=0 | max_abs_error=2.109e-07 | max_tolerance_ratio=1.051e-03
+  v3w4: PASS | checked=99 | failures=0 | max_abs_error=2.109e-07 | max_tolerance_ratio=1.168e-03
+  v3w8: PASS | checked=99 | failures=0 | max_abs_error=2.109e-07 | max_tolerance_ratio=1.168e-03
+  v3b128: PASS | checked=99 | failures=0 | max_abs_error=2.109e-07 | max_tolerance_ratio=1.051e-03
+  v3b256: PASS | checked=99 | failures=0 | max_abs_error=2.109e-07 | max_tolerance_ratio=1.051e-03
+  v3b512: PASS | checked=99 | failures=0 | max_abs_error=2.109e-07 | max_tolerance_ratio=1.051e-03
+
+Case 47/65 | N=3 H=127 | pattern=random
+  CPU reference generated: 381 values in 0.001 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=381 | failures=0 | max_abs_error=5.193e-07 | max_tolerance_ratio=1.635e-03
+  v3: PASS | checked=381 | failures=0 | max_abs_error=5.193e-07 | max_tolerance_ratio=1.635e-03
+  v3w4: PASS | checked=381 | failures=0 | max_abs_error=5.193e-07 | max_tolerance_ratio=1.635e-03
+  v3w8: PASS | checked=381 | failures=0 | max_abs_error=5.193e-07 | max_tolerance_ratio=1.635e-03
+  v3b128: PASS | checked=381 | failures=0 | max_abs_error=5.193e-07 | max_tolerance_ratio=1.635e-03
+  v3b256: PASS | checked=381 | failures=0 | max_abs_error=5.193e-07 | max_tolerance_ratio=1.635e-03
+  v3b512: PASS | checked=381 | failures=0 | max_abs_error=5.193e-07 | max_tolerance_ratio=1.635e-03
+
+Case 48/65 | N=3 H=129 | pattern=random
+  CPU reference generated: 387 values in 0.001 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=387 | failures=0 | max_abs_error=2.322e-07 | max_tolerance_ratio=1.071e-03
+  v3: PASS | checked=387 | failures=0 | max_abs_error=3.440e-07 | max_tolerance_ratio=1.206e-03
+  v3w4: PASS | checked=387 | failures=0 | max_abs_error=2.322e-07 | max_tolerance_ratio=1.071e-03
+  v3w8: PASS | checked=387 | failures=0 | max_abs_error=2.322e-07 | max_tolerance_ratio=1.071e-03
+  v3b128: PASS | checked=387 | failures=0 | max_abs_error=3.440e-07 | max_tolerance_ratio=1.206e-03
+  v3b256: PASS | checked=387 | failures=0 | max_abs_error=3.440e-07 | max_tolerance_ratio=1.206e-03
+  v3b512: PASS | checked=387 | failures=0 | max_abs_error=3.440e-07 | max_tolerance_ratio=1.206e-03
+
+Case 49/65 | N=3 H=255 | pattern=random
+  CPU reference generated: 765 values in 0.001 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=765 | failures=0 | max_abs_error=2.784e-07 | max_tolerance_ratio=1.206e-03
+  v3: PASS | checked=765 | failures=0 | max_abs_error=2.784e-07 | max_tolerance_ratio=1.206e-03
+  v3w4: PASS | checked=765 | failures=0 | max_abs_error=2.784e-07 | max_tolerance_ratio=1.206e-03
+  v3w8: PASS | checked=765 | failures=0 | max_abs_error=2.784e-07 | max_tolerance_ratio=1.206e-03
+  v3b128: PASS | checked=765 | failures=0 | max_abs_error=2.784e-07 | max_tolerance_ratio=1.206e-03
+  v3b256: PASS | checked=765 | failures=0 | max_abs_error=2.784e-07 | max_tolerance_ratio=1.206e-03
+  v3b512: PASS | checked=765 | failures=0 | max_abs_error=2.784e-07 | max_tolerance_ratio=1.206e-03
+
+Case 50/65 | N=3 H=257 | pattern=random
+  CPU reference generated: 771 values in 0.002 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=771 | failures=0 | max_abs_error=2.762e-07 | max_tolerance_ratio=1.054e-03
+  v3: PASS | checked=771 | failures=0 | max_abs_error=2.762e-07 | max_tolerance_ratio=1.054e-03
+  v3w4: PASS | checked=771 | failures=0 | max_abs_error=2.762e-07 | max_tolerance_ratio=1.054e-03
+  v3w8: PASS | checked=771 | failures=0 | max_abs_error=2.762e-07 | max_tolerance_ratio=1.054e-03
+  v3b128: PASS | checked=771 | failures=0 | max_abs_error=2.762e-07 | max_tolerance_ratio=1.054e-03
+  v3b256: PASS | checked=771 | failures=0 | max_abs_error=2.762e-07 | max_tolerance_ratio=1.054e-03
+  v3b512: PASS | checked=771 | failures=0 | max_abs_error=2.762e-07 | max_tolerance_ratio=1.054e-03
+
+Case 51/65 | N=3 H=767 | pattern=random
+  CPU reference generated: 2301 values in 0.004 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=2301 | failures=0 | max_abs_error=2.820e-07 | max_tolerance_ratio=1.254e-03
+  v3: PASS | checked=2301 | failures=0 | max_abs_error=2.820e-07 | max_tolerance_ratio=1.254e-03
+  v3w4: PASS | checked=2301 | failures=0 | max_abs_error=2.820e-07 | max_tolerance_ratio=1.254e-03
+  v3w8: PASS | checked=2301 | failures=0 | max_abs_error=2.820e-07 | max_tolerance_ratio=1.254e-03
+  v3b128: PASS | checked=2301 | failures=0 | max_abs_error=2.820e-07 | max_tolerance_ratio=1.254e-03
+  v3b256: PASS | checked=2301 | failures=0 | max_abs_error=2.820e-07 | max_tolerance_ratio=1.254e-03
+  v3b512: PASS | checked=2301 | failures=0 | max_abs_error=2.820e-07 | max_tolerance_ratio=1.254e-03
+
+Case 52/65 | N=3 H=769 | pattern=random
+  CPU reference generated: 2307 values in 0.004 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=2307 | failures=0 | max_abs_error=3.764e-07 | max_tolerance_ratio=1.742e-03
+  v3: PASS | checked=2307 | failures=0 | max_abs_error=3.315e-07 | max_tolerance_ratio=1.434e-03
+  v3w4: PASS | checked=2307 | failures=0 | max_abs_error=3.023e-07 | max_tolerance_ratio=1.254e-03
+  v3w8: PASS | checked=2307 | failures=0 | max_abs_error=3.023e-07 | max_tolerance_ratio=1.254e-03
+  v3b128: PASS | checked=2307 | failures=0 | max_abs_error=3.315e-07 | max_tolerance_ratio=1.434e-03
+  v3b256: PASS | checked=2307 | failures=0 | max_abs_error=3.315e-07 | max_tolerance_ratio=1.434e-03
+  v3b512: PASS | checked=2307 | failures=0 | max_abs_error=3.315e-07 | max_tolerance_ratio=1.434e-03
+
+Case 53/65 | N=3 H=1023 | pattern=random
+  CPU reference generated: 3069 values in 0.005 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=3069 | failures=0 | max_abs_error=3.939e-07 | max_tolerance_ratio=1.760e-03
+  v3: PASS | checked=3069 | failures=0 | max_abs_error=4.336e-07 | max_tolerance_ratio=1.760e-03
+  v3w4: PASS | checked=3069 | failures=0 | max_abs_error=3.939e-07 | max_tolerance_ratio=1.760e-03
+  v3w8: PASS | checked=3069 | failures=0 | max_abs_error=3.939e-07 | max_tolerance_ratio=1.760e-03
+  v3b128: PASS | checked=3069 | failures=0 | max_abs_error=4.336e-07 | max_tolerance_ratio=1.760e-03
+  v3b256: PASS | checked=3069 | failures=0 | max_abs_error=3.939e-07 | max_tolerance_ratio=1.760e-03
+  v3b512: PASS | checked=3069 | failures=0 | max_abs_error=3.939e-07 | max_tolerance_ratio=1.760e-03
+
+Case 54/65 | N=3 H=1025 | pattern=random
+  CPU reference generated: 3075 values in 0.005 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=3075 | failures=0 | max_abs_error=2.647e-07 | max_tolerance_ratio=1.134e-03
+  v3: PASS | checked=3075 | failures=0 | max_abs_error=2.647e-07 | max_tolerance_ratio=1.134e-03
+  v3w4: PASS | checked=3075 | failures=0 | max_abs_error=2.647e-07 | max_tolerance_ratio=1.134e-03
+  v3w8: PASS | checked=3075 | failures=0 | max_abs_error=2.647e-07 | max_tolerance_ratio=1.134e-03
+  v3b128: PASS | checked=3075 | failures=0 | max_abs_error=2.647e-07 | max_tolerance_ratio=1.134e-03
+  v3b256: PASS | checked=3075 | failures=0 | max_abs_error=2.647e-07 | max_tolerance_ratio=1.134e-03
+  v3b512: PASS | checked=3075 | failures=0 | max_abs_error=2.647e-07 | max_tolerance_ratio=1.134e-03
+
+Case 55/65 | N=3 H=4095 | pattern=random
+  CPU reference generated: 12285 values in 0.019 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=12285 | failures=0 | max_abs_error=3.791e-07 | max_tolerance_ratio=1.439e-03
+  v3: PASS | checked=12285 | failures=0 | max_abs_error=3.791e-07 | max_tolerance_ratio=1.439e-03
+  v3w4: PASS | checked=12285 | failures=0 | max_abs_error=3.791e-07 | max_tolerance_ratio=1.439e-03
+  v3w8: PASS | checked=12285 | failures=0 | max_abs_error=3.791e-07 | max_tolerance_ratio=1.439e-03
+  v3b128: PASS | checked=12285 | failures=0 | max_abs_error=3.791e-07 | max_tolerance_ratio=1.439e-03
+  v3b256: PASS | checked=12285 | failures=0 | max_abs_error=3.791e-07 | max_tolerance_ratio=1.439e-03
+  v3b512: PASS | checked=12285 | failures=0 | max_abs_error=3.791e-07 | max_tolerance_ratio=1.439e-03
+
+Case 56/65 | N=3 H=4097 | pattern=random
+  CPU reference generated: 12291 values in 0.020 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=12291 | failures=0 | max_abs_error=4.274e-07 | max_tolerance_ratio=1.698e-03
+  v3: PASS | checked=12291 | failures=0 | max_abs_error=4.274e-07 | max_tolerance_ratio=1.698e-03
+  v3w4: PASS | checked=12291 | failures=0 | max_abs_error=4.274e-07 | max_tolerance_ratio=1.698e-03
+  v3w8: PASS | checked=12291 | failures=0 | max_abs_error=4.274e-07 | max_tolerance_ratio=1.698e-03
+  v3b128: PASS | checked=12291 | failures=0 | max_abs_error=4.274e-07 | max_tolerance_ratio=1.698e-03
+  v3b256: PASS | checked=12291 | failures=0 | max_abs_error=4.274e-07 | max_tolerance_ratio=1.698e-03
+  v3b512: PASS | checked=12291 | failures=0 | max_abs_error=4.274e-07 | max_tolerance_ratio=1.698e-03
+
+Case 57/65 | N=3 H=8191 | pattern=random
+  CPU reference generated: 24573 values in 0.038 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=24573 | failures=0 | max_abs_error=6.301e-07 | max_tolerance_ratio=1.996e-03
+  v3: PASS | checked=24573 | failures=0 | max_abs_error=6.301e-07 | max_tolerance_ratio=1.996e-03
+  v3w4: PASS | checked=24573 | failures=0 | max_abs_error=6.301e-07 | max_tolerance_ratio=1.996e-03
+  v3w8: PASS | checked=24573 | failures=0 | max_abs_error=6.301e-07 | max_tolerance_ratio=1.996e-03
+  v3b128: PASS | checked=24573 | failures=0 | max_abs_error=6.301e-07 | max_tolerance_ratio=1.996e-03
+  v3b256: PASS | checked=24573 | failures=0 | max_abs_error=6.301e-07 | max_tolerance_ratio=1.996e-03
+  v3b512: PASS | checked=24573 | failures=0 | max_abs_error=6.301e-07 | max_tolerance_ratio=1.996e-03
+
+Case 58/65 | N=3 H=8193 | pattern=random
+  CPU reference generated: 24579 values in 0.043 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=24579 | failures=0 | max_abs_error=4.313e-07 | max_tolerance_ratio=1.801e-03
+  v3: PASS | checked=24579 | failures=0 | max_abs_error=3.173e-07 | max_tolerance_ratio=1.132e-03
+  v3w4: PASS | checked=24579 | failures=0 | max_abs_error=4.313e-07 | max_tolerance_ratio=1.801e-03
+  v3w8: PASS | checked=24579 | failures=0 | max_abs_error=4.313e-07 | max_tolerance_ratio=1.801e-03
+  v3b128: PASS | checked=24579 | failures=0 | max_abs_error=3.173e-07 | max_tolerance_ratio=1.132e-03
+  v3b256: PASS | checked=24579 | failures=0 | max_abs_error=3.173e-07 | max_tolerance_ratio=1.132e-03
+  v3b512: PASS | checked=24579 | failures=0 | max_abs_error=3.173e-07 | max_tolerance_ratio=1.132e-03
+
+Case 59/65 | N=3 H=16383 | pattern=random
+  CPU reference generated: 49149 values in 0.077 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=49149 | failures=0 | max_abs_error=3.858e-07 | max_tolerance_ratio=1.441e-03
+  v3: PASS | checked=49149 | failures=0 | max_abs_error=3.858e-07 | max_tolerance_ratio=1.441e-03
+  v3w4: PASS | checked=49149 | failures=0 | max_abs_error=5.406e-07 | max_tolerance_ratio=1.823e-03
+  v3w8: PASS | checked=49149 | failures=0 | max_abs_error=5.406e-07 | max_tolerance_ratio=1.823e-03
+  v3b128: PASS | checked=49149 | failures=0 | max_abs_error=3.922e-07 | max_tolerance_ratio=1.467e-03
+  v3b256: PASS | checked=49149 | failures=0 | max_abs_error=3.858e-07 | max_tolerance_ratio=1.441e-03
+  v3b512: PASS | checked=49149 | failures=0 | max_abs_error=3.858e-07 | max_tolerance_ratio=1.441e-03
+
+Case 60/65 | N=3 H=16385 | pattern=random
+  CPU reference generated: 49155 values in 0.091 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=49155 | failures=0 | max_abs_error=3.839e-07 | max_tolerance_ratio=1.369e-03
+  v3: PASS | checked=49155 | failures=0 | max_abs_error=3.839e-07 | max_tolerance_ratio=1.369e-03
+  v3w4: PASS | checked=49155 | failures=0 | max_abs_error=7.460e-07 | max_tolerance_ratio=2.264e-03
+  v3w8: PASS | checked=49155 | failures=0 | max_abs_error=7.460e-07 | max_tolerance_ratio=2.264e-03
+  v3b128: PASS | checked=49155 | failures=0 | max_abs_error=3.839e-07 | max_tolerance_ratio=1.369e-03
+  v3b256: PASS | checked=49155 | failures=0 | max_abs_error=3.839e-07 | max_tolerance_ratio=1.369e-03
+  v3b512: PASS | checked=49155 | failures=0 | max_abs_error=3.839e-07 | max_tolerance_ratio=1.369e-03
+
+Case 61/65 | N=7 H=257 | pattern=zeros
+  CPU reference generated: 1799 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3w4: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3w8: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3b128: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3b256: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3b512: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+
+Case 62/65 | N=7 H=257 | pattern=cancellation
+  CPU reference generated: 1799 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3w4: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3w8: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3b128: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3b256: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+  v3b512: PASS | checked=1799 | failures=0 | max_abs_error=0.000e+00 | max_tolerance_ratio=0.000e+00
+
+Case 63/65 | N=7 H=257 | pattern=near_cancellation
+  CPU reference generated: 1799 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=1799 | failures=0 | max_abs_error=1.661e-08 | max_tolerance_ratio=7.298e-04
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=1.661e-08 | max_tolerance_ratio=7.298e-04
+  v3w4: PASS | checked=1799 | failures=0 | max_abs_error=1.661e-08 | max_tolerance_ratio=7.298e-04
+  v3w8: PASS | checked=1799 | failures=0 | max_abs_error=1.661e-08 | max_tolerance_ratio=7.298e-04
+  v3b128: PASS | checked=1799 | failures=0 | max_abs_error=1.661e-08 | max_tolerance_ratio=7.298e-04
+  v3b256: PASS | checked=1799 | failures=0 | max_abs_error=1.661e-08 | max_tolerance_ratio=7.298e-04
+  v3b512: PASS | checked=1799 | failures=0 | max_abs_error=1.661e-08 | max_tolerance_ratio=7.298e-04
+
+Case 64/65 | N=7 H=257 | pattern=constant
+  CPU reference generated: 1799 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=1799 | failures=0 | max_abs_error=6.277e-08 | max_tolerance_ratio=5.625e-04
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=6.277e-08 | max_tolerance_ratio=5.625e-04
+  v3w4: PASS | checked=1799 | failures=0 | max_abs_error=6.277e-08 | max_tolerance_ratio=5.625e-04
+  v3w8: PASS | checked=1799 | failures=0 | max_abs_error=6.277e-08 | max_tolerance_ratio=5.625e-04
+  v3b128: PASS | checked=1799 | failures=0 | max_abs_error=6.277e-08 | max_tolerance_ratio=5.625e-04
+  v3b256: PASS | checked=1799 | failures=0 | max_abs_error=6.277e-08 | max_tolerance_ratio=5.625e-04
+  v3b512: PASS | checked=1799 | failures=0 | max_abs_error=6.277e-08 | max_tolerance_ratio=5.625e-04
+
+Case 65/65 | N=7 H=257 | pattern=wide_range
+  CPU reference generated: 1799 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v2: PASS | checked=1799 | failures=0 | max_abs_error=3.002e-07 | max_tolerance_ratio=1.189e-03
+  v3: PASS | checked=1799 | failures=0 | max_abs_error=3.002e-07 | max_tolerance_ratio=1.189e-03
+  v3w4: PASS | checked=1799 | failures=0 | max_abs_error=3.002e-07 | max_tolerance_ratio=1.189e-03
+  v3w8: PASS | checked=1799 | failures=0 | max_abs_error=3.002e-07 | max_tolerance_ratio=1.189e-03
+  v3b128: PASS | checked=1799 | failures=0 | max_abs_error=3.002e-07 | max_tolerance_ratio=1.189e-03
+  v3b256: PASS | checked=1799 | failures=0 | max_abs_error=3.002e-07 | max_tolerance_ratio=1.189e-03
+  v3b512: PASS | checked=1799 | failures=0 | max_abs_error=3.002e-07 | max_tolerance_ratio=1.189e-03
+
+Summary | reference cases=65 | GPU PASS=455 | FAIL=0 | ERROR=0
+Reports: results/v3-correctness.csv | results/v3-correctness.csv.trials.csv | results/v3-correctness.csv.meta.txt

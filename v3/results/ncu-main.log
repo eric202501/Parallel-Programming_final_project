@@ -1,0 +1,10 @@
+tag=main start=2026-12-07 15:48:48 +0800 user=jasper
+48c239a0175ec0442e7820f07f668587  v3.cu
+b00861a27245549c6b20773ab909541a  v3_policy.inc
+d21cc97eae629c65039ecdbe49a63a20  v3_adapter.cu
+4379b5b3b9ad53cb8ebee7432bb482d6  ../v2/v2.cu
+6a26ff51a0c256acb635d9a02598283f  ./build/ppl_bench
+Version 2026.4.0.0 (build 39012641) (public-release)
+name, driver_version, utilization.gpu [%], temperature.gpu
+NVIDIA GeForce GTX 1660 SUPER, 621.14, 0 %, 44.90
+end=2026-12-07 15:49:41 +0800

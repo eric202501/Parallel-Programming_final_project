@@ -1,0 +1,1772 @@
+Residual + RMSNorm | V0 and shared CUDA harness 1.0
+Mode: bench | cases: 42 | seed: 2026
+Tolerance: |actual - reference| <= 1e-05 + 0.0001 * |reference|
+Epsilon: 1e-06 | max_tolerance_ratio <= 1 means PASS
+GPU: NVIDIA GeForce GTX 1660 SUPER | compute capability 7.5
+
+Case 1/42 | N=1 H=128 | pattern=random
+  CPU reference generated: 128 values in 0.000 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.177 us | p25=6.123 | p75=6.551 | min=5.684 | max=6.825
+    Host + sync: median=42.830 us | p25=42.593 | p75=43.332 | min=42.094 | max=45.418
+  v4_sk: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.676 us | p25=6.492 | p75=6.740 | min=6.101 | max=6.982
+    Host + sync: median=42.666 us | p25=42.566 | p75=43.550 | min=42.357 | max=45.370
+  v3b256: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.114 us | p25=6.021 | p75=6.448 | min=5.967 | max=6.998
+    Host + sync: median=42.922 us | p25=42.290 | p75=43.254 | min=41.518 | max=44.381
+  v4_pr: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.607 us | p25=6.399 | p75=6.754 | min=6.139 | max=7.169
+    Host + sync: median=42.754 us | p25=42.537 | p75=42.974 | min=42.362 | max=43.669
+  v4_pk: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.840 us | p25=6.434 | p75=6.906 | min=5.867 | max=11.715
+    Host + sync: median=42.346 us | p25=42.023 | p75=42.493 | min=41.487 | max=42.756
+  v2: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.517 us | p25=6.306 | p75=6.789 | min=6.183 | max=7.421
+    Host + sync: median=43.132 us | p25=43.027 | p75=43.272 | min=42.618 | max=43.493
+  v4_fr: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.508 us | p25=6.400 | p75=7.085 | min=6.308 | max=11.393
+    Host + sync: median=42.373 us | p25=41.970 | p75=42.799 | min=41.842 | max=47.735
+  v4_fk: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.983 us | p25=6.786 | p75=7.675 | min=6.405 | max=11.515
+    Host + sync: median=44.720 us | p25=42.660 | p75=45.406 | min=41.477 | max=48.060
+  v3: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.513 us | p25=6.219 | p75=6.673 | min=6.190 | max=43.278
+    Host + sync: median=62.557 us | p25=62.314 | p75=62.856 | min=62.261 | max=63.667
+  v4_sr_u1: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.226 us | p25=6.194 | p75=6.264 | min=5.896 | max=6.452
+    Host + sync: median=43.469 us | p25=43.353 | p75=43.735 | min=42.702 | max=44.156
+  v3b256u1: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.308 us | p25=6.276 | p75=6.347 | min=6.144 | max=6.554
+    Host + sync: median=39.842 us | p25=39.661 | p75=41.444 | min=39.491 | max=43.281
+  v3b512: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=6.253 us | p25=6.215 | p75=6.346 | min=6.107 | max=6.554
+    Host + sync: median=43.776 us | p25=43.358 | p75=44.683 | min=40.679 | max=44.973
+  v1: PASS | checked=128 | failures=0 | max_abs_error=2.806e-07 | max_tolerance_ratio=1.372e-03
+    GPU event: median=13.375 us | p25=12.452 | p75=15.233 | min=12.379 | max=24.858
+    Host + sync: median=44.876 us | p25=44.577 | p75=46.216 | min=43.887 | max=49.573
+
+Case 2/42 | N=1 H=256 | pattern=random
+  CPU reference generated: 256 values in 0.010 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.634 us | p25=6.472 | p75=7.426 | min=5.820 | max=11.578
+    Host + sync: median=44.046 us | p25=43.382 | p75=44.377 | min=43.313 | max=47.925
+  v4_sk: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.301 us | p25=6.212 | p75=6.445 | min=5.932 | max=9.000
+    Host + sync: median=43.449 us | p25=43.231 | p75=43.978 | min=42.919 | max=45.869
+  v3b256: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=47.269 us | p25=46.189 | p75=47.445 | min=44.766 | max=48.265
+    Host + sync: median=64.478 us | p25=63.783 | p75=64.829 | min=63.016 | max=69.131
+  v4_pr: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.421 us | p25=6.306 | p75=6.562 | min=6.145 | max=6.620
+    Host + sync: median=43.483 us | p25=43.332 | p75=43.529 | min=42.783 | max=43.796
+  v4_pk: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.428 us | p25=6.223 | p75=6.553 | min=5.981 | max=6.694
+    Host + sync: median=40.553 us | p25=40.423 | p75=40.879 | min=40.311 | max=41.434
+  v2: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.451 us | p25=6.296 | p75=6.591 | min=6.242 | max=6.716
+    Host + sync: median=44.529 us | p25=43.946 | p75=47.570 | min=43.461 | max=53.297
+  v4_fr: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.472 us | p25=6.334 | p75=6.545 | min=5.946 | max=6.569
+    Host + sync: median=43.559 us | p25=43.275 | p75=44.059 | min=42.681 | max=44.557
+  v4_fk: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.300 us | p25=6.131 | p75=6.419 | min=5.959 | max=7.254
+    Host + sync: median=43.009 us | p25=42.859 | p75=44.025 | min=42.533 | max=44.902
+  v3: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.130 us | p25=6.085 | p75=12.139 | min=6.004 | max=15.318
+    Host + sync: median=42.921 us | p25=42.633 | p75=43.949 | min=42.412 | max=44.485
+  v4_sr_u1: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=7.000 us | p25=6.757 | p75=7.201 | min=6.517 | max=7.660
+    Host + sync: median=43.061 us | p25=42.715 | p75=44.029 | min=42.674 | max=45.036
+  v3b256u1: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.287 us | p25=6.195 | p75=6.686 | min=6.119 | max=7.043
+    Host + sync: median=42.541 us | p25=42.471 | p75=42.933 | min=42.195 | max=43.792
+  v3b512: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=6.240 us | p25=6.111 | p75=6.257 | min=6.042 | max=6.410
+    Host + sync: median=42.997 us | p25=42.766 | p75=43.268 | min=42.460 | max=43.661
+  v1: PASS | checked=256 | failures=0 | max_abs_error=1.968e-07 | max_tolerance_ratio=1.084e-03
+    GPU event: median=12.742 us | p25=12.596 | p75=13.820 | min=12.394 | max=14.585
+    Host + sync: median=42.021 us | p25=41.950 | p75=42.659 | min=41.455 | max=44.737
+
+Case 3/42 | N=1 H=768 | pattern=random
+  CPU reference generated: 768 values in 0.003 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=6.842 us | p25=6.345 | p75=7.011 | min=6.093 | max=11.756
+    Host + sync: median=42.899 us | p25=42.461 | p75=43.420 | min=42.168 | max=44.854
+  v4_sk: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=6.370 us | p25=6.311 | p75=6.450 | min=6.267 | max=6.688
+    Host + sync: median=43.420 us | p25=43.321 | p75=43.762 | min=42.810 | max=46.167
+  v3b256: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=7.004 us | p25=6.625 | p75=7.259 | min=6.550 | max=11.858
+    Host + sync: median=43.341 us | p25=42.972 | p75=44.169 | min=42.655 | max=49.276
+  v4_pr: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=7.373 us | p25=6.868 | p75=11.530 | min=6.513 | max=11.979
+    Host + sync: median=42.814 us | p25=42.560 | p75=44.006 | min=42.184 | max=47.076
+  v4_pk: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=6.717 us | p25=6.660 | p75=6.900 | min=5.965 | max=6.920
+    Host + sync: median=42.145 us | p25=42.084 | p75=42.476 | min=41.780 | max=43.085
+  v2: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=11.636 us | p25=7.513 | p75=11.901 | min=7.229 | max=12.329
+    Host + sync: median=43.928 us | p25=43.677 | p75=44.079 | min=43.260 | max=44.213
+  v4_fr: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=6.162 us | p25=6.076 | p75=6.746 | min=5.869 | max=7.088
+    Host + sync: median=43.817 us | p25=42.496 | p75=45.121 | min=42.149 | max=45.875
+  v4_fk: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=6.349 us | p25=6.100 | p75=8.963 | min=5.868 | max=11.625
+    Host + sync: median=42.589 us | p25=42.199 | p75=42.984 | min=41.950 | max=43.872
+  v3: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=6.781 us | p25=6.588 | p75=9.291 | min=6.513 | max=12.394
+    Host + sync: median=43.004 us | p25=42.461 | p75=43.620 | min=41.870 | max=44.946
+  v4_sr_u1: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=7.310 us | p25=6.713 | p75=9.859 | min=6.411 | max=12.543
+    Host + sync: median=61.263 us | p25=47.476 | p75=63.526 | min=42.289 | max=67.388
+  v3b256u1: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=7.045 us | p25=6.877 | p75=9.497 | min=6.738 | max=11.963
+    Host + sync: median=42.978 us | p25=42.759 | p75=43.350 | min=42.440 | max=44.901
+  v3b512: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=7.226 us | p25=6.773 | p75=11.479 | min=6.717 | max=11.901
+    Host + sync: median=42.737 us | p25=42.446 | p75=42.930 | min=42.128 | max=43.365
+  v1: PASS | checked=768 | failures=0 | max_abs_error=4.159e-07 | max_tolerance_ratio=1.469e-03
+    GPU event: median=13.069 us | p25=12.769 | p75=13.382 | min=12.268 | max=25.518
+    Host + sync: median=43.620 us | p25=43.037 | p75=43.727 | min=41.221 | max=45.051
+
+Case 4/42 | N=1 H=1024 | pattern=random
+  CPU reference generated: 1024 values in 0.009 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=11.550 us | p25=6.646 | p75=12.327 | min=6.461 | max=14.309
+    Host + sync: median=62.020 us | p25=61.385 | p75=63.543 | min=59.295 | max=65.774
+  v4_sk: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=6.707 us | p25=6.583 | p75=6.920 | min=6.319 | max=6.999
+    Host + sync: median=43.171 us | p25=42.893 | p75=43.350 | min=42.049 | max=44.443
+  v3b256: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=7.028 us | p25=6.899 | p75=7.347 | min=6.533 | max=7.933
+    Host + sync: median=43.394 us | p25=43.195 | p75=43.795 | min=43.080 | max=44.543
+  v4_pr: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=6.515 us | p25=6.403 | p75=6.636 | min=6.254 | max=6.670
+    Host + sync: median=43.125 us | p25=42.980 | p75=43.279 | min=42.755 | max=43.718
+  v4_pk: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=6.339 us | p25=6.279 | p75=6.639 | min=6.226 | max=6.860
+    Host + sync: median=42.875 us | p25=42.507 | p75=43.526 | min=41.833 | max=44.321
+  v2: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=7.451 us | p25=7.140 | p75=7.676 | min=6.984 | max=8.066
+    Host + sync: median=43.985 us | p25=43.759 | p75=44.243 | min=43.643 | max=44.877
+  v4_fr: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=6.451 us | p25=6.361 | p75=6.792 | min=6.224 | max=6.984
+    Host + sync: median=43.002 us | p25=42.599 | p75=45.243 | min=41.749 | max=50.462
+  v4_fk: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=11.373 us | p25=6.627 | p75=11.572 | min=6.257 | max=11.773
+    Host + sync: median=42.903 us | p25=42.814 | p75=43.286 | min=42.383 | max=102.212
+  v3: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=6.656 us | p25=6.605 | p75=6.797 | min=6.478 | max=7.065
+    Host + sync: median=43.705 us | p25=43.457 | p75=44.208 | min=43.213 | max=45.679
+  v4_sr_u1: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=7.652 us | p25=7.309 | p75=7.895 | min=7.066 | max=11.816
+    Host + sync: median=43.742 us | p25=43.631 | p75=44.036 | min=43.177 | max=47.393
+  v3b256u1: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=7.250 us | p25=7.075 | p75=7.380 | min=6.786 | max=7.475
+    Host + sync: median=43.632 us | p25=43.133 | p75=43.766 | min=42.595 | max=45.831
+  v3b512: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=6.844 us | p25=6.771 | p75=9.721 | min=6.480 | max=13.407
+    Host + sync: median=43.210 us | p25=43.108 | p75=43.347 | min=42.990 | max=43.496
+  v1: PASS | checked=1024 | failures=0 | max_abs_error=3.297e-07 | max_tolerance_ratio=1.134e-03
+    GPU event: median=13.310 us | p25=13.048 | p75=13.351 | min=12.237 | max=13.396
+    Host + sync: median=43.095 us | p25=42.531 | p75=43.923 | min=41.867 | max=45.253
+
+Case 5/42 | N=1 H=4096 | pattern=random
+  CPU reference generated: 4096 values in 0.016 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=9.095 us | p25=8.997 | p75=9.722 | min=8.847 | max=13.257
+    Host + sync: median=51.139 us | p25=50.857 | p75=51.276 | min=46.904 | max=51.359
+  v4_sk: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=8.059 us | p25=8.009 | p75=8.506 | min=7.948 | max=8.984
+    Host + sync: median=46.236 us | p25=46.189 | p75=46.450 | min=45.008 | max=46.619
+  v3b256: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=9.048 us | p25=8.849 | p75=9.344 | min=8.827 | max=13.121
+    Host + sync: median=46.777 us | p25=46.235 | p75=46.832 | min=45.609 | max=48.416
+  v4_pr: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=8.279 us | p25=7.947 | p75=8.388 | min=7.414 | max=8.950
+    Host + sync: median=44.429 us | p25=44.383 | p75=44.684 | min=44.212 | max=45.038
+  v4_pk: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=7.413 us | p25=7.342 | p75=7.713 | min=7.184 | max=8.053
+    Host + sync: median=45.333 us | p25=44.595 | p75=46.130 | min=43.857 | max=48.050
+  v2: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=9.504 us | p25=9.456 | p75=9.685 | min=9.343 | max=14.544
+    Host + sync: median=49.132 us | p25=48.400 | p75=49.751 | min=48.226 | max=53.165
+  v4_fr: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=7.346 us | p25=7.280 | p75=7.471 | min=6.996 | max=7.596
+    Host + sync: median=44.201 us | p25=43.933 | p75=44.432 | min=43.555 | max=44.452
+  v4_fk: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=7.258 us | p25=7.002 | p75=7.402 | min=6.814 | max=7.612
+    Host + sync: median=43.684 us | p25=43.268 | p75=43.807 | min=42.755 | max=44.176
+  v3: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=8.382 us | p25=8.001 | p75=8.407 | min=7.622 | max=8.984
+    Host + sync: median=59.432 us | p25=45.759 | p75=63.234 | min=44.351 | max=63.361
+  v4_sr_u1: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=9.658 us | p25=9.624 | p75=9.860 | min=9.526 | max=10.340
+    Host + sync: median=48.399 us | p25=48.241 | p75=49.173 | min=47.660 | max=57.928
+  v3b256u1: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=9.912 us | p25=9.845 | p75=9.957 | min=9.414 | max=10.077
+    Host + sync: median=48.012 us | p25=47.736 | p75=48.130 | min=47.176 | max=48.272
+  v3b512: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=8.124 us | p25=7.963 | p75=8.606 | min=7.901 | max=9.911
+    Host + sync: median=45.165 us | p25=45.001 | p75=45.407 | min=44.764 | max=46.837
+  v1: PASS | checked=4096 | failures=0 | max_abs_error=3.564e-07 | max_tolerance_ratio=1.183e-03
+    GPU event: median=15.013 us | p25=14.918 | p75=15.142 | min=14.719 | max=17.024
+    Host + sync: median=102.486 us | p25=61.491 | p75=104.078 | min=42.714 | max=105.785
+
+Case 6/42 | N=1 H=8192 | pattern=random
+  CPU reference generated: 8192 values in 0.046 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=11.518 us | p25=11.173 | p75=15.576 | min=10.935 | max=16.030
+    Host + sync: median=52.722 us | p25=51.151 | p75=54.827 | min=50.760 | max=60.461
+  v4_sk: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=9.770 us | p25=9.719 | p75=12.476 | min=9.710 | max=15.945
+    Host + sync: median=49.071 us | p25=48.920 | p75=49.458 | min=48.251 | max=50.413
+  v3b256: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=11.201 us | p25=10.929 | p75=13.285 | min=10.892 | max=15.688
+    Host + sync: median=50.397 us | p25=50.062 | p75=50.767 | min=49.562 | max=52.134
+  v4_pr: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=9.888 us | p25=9.680 | p75=10.184 | min=9.257 | max=14.604
+    Host + sync: median=47.825 us | p25=47.638 | p75=48.667 | min=47.091 | max=51.289
+  v4_pk: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=9.052 us | p25=8.845 | p75=9.226 | min=8.562 | max=10.301
+    Host + sync: median=46.670 us | p25=46.337 | p75=47.437 | min=46.154 | max=48.002
+  v2: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=35.983 us | p25=34.426 | p75=36.508 | min=33.772 | max=39.548
+    Host + sync: median=72.666 us | p25=72.472 | p75=73.379 | min=72.169 | max=81.808
+  v4_fr: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=9.400 us | p25=9.142 | p75=10.506 | min=8.619 | max=12.846
+    Host + sync: median=47.504 us | p25=46.538 | p75=48.954 | min=45.861 | max=53.153
+  v4_fk: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=8.522 us | p25=8.165 | p75=10.848 | min=7.762 | max=13.213
+    Host + sync: median=45.532 us | p25=45.486 | p75=45.749 | min=45.429 | max=46.202
+  v3: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=9.790 us | p25=9.398 | p75=12.061 | min=9.155 | max=13.417
+    Host + sync: median=47.496 us | p25=46.930 | p75=48.117 | min=46.361 | max=49.951
+  v4_sr_u1: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=16.794 us | p25=16.500 | p75=17.014 | min=16.032 | max=17.390
+    Host + sync: median=55.436 us | p25=55.332 | p75=55.815 | min=54.880 | max=56.547
+  v3b256u1: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=16.668 us | p25=16.330 | p75=16.808 | min=16.227 | max=19.538
+    Host + sync: median=54.932 us | p25=53.995 | p75=55.236 | min=53.334 | max=56.894
+  v3b512: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=9.868 us | p25=9.588 | p75=10.005 | min=9.523 | max=13.542
+    Host + sync: median=47.680 us | p25=47.430 | p75=47.702 | min=46.891 | max=53.447
+  v1: PASS | checked=8192 | failures=0 | max_abs_error=3.444e-07 | max_tolerance_ratio=1.373e-03
+    GPU event: median=19.844 us | p25=19.664 | p75=20.265 | min=19.463 | max=34.998
+    Host + sync: median=47.571 us | p25=44.910 | p75=48.752 | min=43.044 | max=49.991
+
+Case 7/42 | N=1 H=16384 | pattern=random
+  CPU reference generated: 16384 values in 0.083 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+    GPU event: median=18.242 us | p25=18.218 | p75=20.203 | min=18.184 | max=22.159
+    Host + sync: median=58.866 us | p25=58.140 | p75=59.274 | min=57.371 | max=61.205
+  v4_sk: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+    GPU event: median=18.452 us | p25=18.426 | p75=20.366 | min=18.394 | max=22.303
+    Host + sync: median=57.147 us | p25=56.577 | p75=58.005 | min=55.927 | max=60.273
+  v3b256: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+    GPU event: median=17.698 us | p25=17.520 | p75=19.473 | min=17.326 | max=22.878
+    Host + sync: median=56.768 us | p25=56.432 | p75=57.424 | min=55.948 | max=63.198
+  v4_pr: PASS | checked=16384 | failures=0 | max_abs_error=4.021e-07 | max_tolerance_ratio=1.463e-03
+    GPU event: median=15.647 us | p25=15.422 | p75=15.880 | min=15.311 | max=19.093
+    Host + sync: median=53.094 us | p25=52.840 | p75=54.405 | min=51.921 | max=56.793
+  v4_pk: PASS | checked=16384 | failures=0 | max_abs_error=4.021e-07 | max_tolerance_ratio=1.463e-03
+    GPU event: median=11.447 us | p25=11.189 | p75=12.069 | min=11.027 | max=15.359
+    Host + sync: median=49.883 us | p25=49.855 | p75=49.949 | min=49.473 | max=50.089
+  v2: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+    GPU event: median=25.005 us | p25=24.915 | p75=25.229 | min=24.860 | max=25.623
+    Host + sync: median=61.682 us | p25=61.546 | p75=63.191 | min=61.452 | max=66.733
+  v4_fr: PASS | checked=16384 | failures=0 | max_abs_error=4.021e-07 | max_tolerance_ratio=1.463e-03
+    GPU event: median=9.994 us | p25=9.800 | p75=10.093 | min=9.766 | max=15.340
+    Host + sync: median=49.060 us | p25=48.815 | p75=50.027 | min=48.593 | max=51.842
+  v4_fk: PASS | checked=16384 | failures=0 | max_abs_error=4.021e-07 | max_tolerance_ratio=1.463e-03
+    GPU event: median=9.564 us | p25=9.429 | p75=9.846 | min=9.263 | max=10.604
+    Host + sync: median=47.037 us | p25=46.615 | p75=47.299 | min=46.236 | max=48.085
+  v3: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+    GPU event: median=10.246 us | p25=10.238 | p75=10.328 | min=10.220 | max=15.548
+    Host + sync: median=50.619 us | p25=49.848 | p75=50.718 | min=49.222 | max=51.975
+  v4_sr_u1: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+    GPU event: median=23.919 us | p25=23.880 | p75=24.267 | min=23.876 | max=24.678
+    Host + sync: median=63.437 us | p25=63.266 | p75=64.181 | min=63.102 | max=66.190
+  v3b256u1: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+    GPU event: median=22.691 us | p25=22.632 | p75=22.705 | min=22.603 | max=22.711
+    Host + sync: median=62.249 us | p25=61.827 | p75=62.536 | min=60.992 | max=63.412
+  v3b512: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+    GPU event: median=10.283 us | p25=10.255 | p75=10.432 | min=10.219 | max=10.608
+    Host + sync: median=50.070 us | p25=49.078 | p75=50.542 | min=47.916 | max=98.430
+  v1: PASS | checked=16384 | failures=0 | max_abs_error=3.782e-07 | max_tolerance_ratio=1.374e-03
+    GPU event: median=24.030 us | p25=23.906 | p75=24.059 | min=23.883 | max=25.025
+    Host + sync: median=58.738 us | p25=58.632 | p75=59.853 | min=57.508 | max=61.261
+
+Case 8/42 | N=8 H=128 | pattern=random
+  CPU reference generated: 1024 values in 0.002 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=6.049 us | p25=5.836 | p75=6.192 | min=5.754 | max=7.538
+    Host + sync: median=41.605 us | p25=41.212 | p75=41.765 | min=40.931 | max=41.935
+  v4_sk: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=5.860 us | p25=5.689 | p75=5.919 | min=5.227 | max=10.221
+    Host + sync: median=41.443 us | p25=41.118 | p75=41.867 | min=40.841 | max=43.713
+  v3b256: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=5.913 us | p25=5.798 | p75=5.976 | min=5.544 | max=6.142
+    Host + sync: median=61.667 us | p25=53.652 | p75=64.165 | min=41.811 | max=66.966
+  v4_pr: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=5.892 us | p25=5.779 | p75=6.341 | min=5.660 | max=10.370
+    Host + sync: median=41.613 us | p25=41.539 | p75=41.739 | min=40.388 | max=41.913
+  v4_pk: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=5.756 us | p25=5.604 | p75=5.895 | min=5.417 | max=10.365
+    Host + sync: median=45.587 us | p25=45.396 | p75=46.327 | min=43.196 | max=47.512
+  v2: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=6.538 us | p25=6.365 | p75=6.724 | min=5.800 | max=6.779
+    Host + sync: median=41.951 us | p25=41.193 | p75=42.176 | min=40.677 | max=44.037
+  v4_fr: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=5.996 us | p25=5.542 | p75=6.135 | min=5.365 | max=6.349
+    Host + sync: median=41.318 us | p25=41.226 | p75=41.668 | min=40.899 | max=42.345
+  v4_fk: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=6.103 us | p25=5.871 | p75=6.195 | min=5.692 | max=6.308
+    Host + sync: median=41.270 us | p25=41.166 | p75=41.582 | min=40.418 | max=41.709
+  v3: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=6.408 us | p25=6.220 | p75=6.480 | min=5.468 | max=6.533
+    Host + sync: median=41.544 us | p25=41.115 | p75=42.649 | min=40.938 | max=44.042
+  v4_sr_u1: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=6.046 us | p25=5.857 | p75=6.065 | min=5.714 | max=6.589
+    Host + sync: median=41.880 us | p25=41.728 | p75=42.287 | min=41.238 | max=45.377
+  v3b256u1: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=5.819 us | p25=5.752 | p75=5.964 | min=5.607 | max=6.057
+    Host + sync: median=42.164 us | p25=42.090 | p75=42.282 | min=42.033 | max=42.388
+  v3b512: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=6.059 us | p25=5.919 | p75=6.084 | min=5.835 | max=6.240
+    Host + sync: median=42.000 us | p25=40.575 | p75=44.068 | min=38.544 | max=47.643
+  v1: PASS | checked=1024 | failures=0 | max_abs_error=4.400e-07 | max_tolerance_ratio=1.493e-03
+    GPU event: median=11.528 us | p25=11.380 | p75=11.623 | min=11.077 | max=12.291
+    Host + sync: median=42.125 us | p25=42.021 | p75=42.763 | min=41.585 | max=43.895
+
+Case 9/42 | N=8 H=256 | pattern=random
+  CPU reference generated: 2048 values in 0.004 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.837 us | p25=5.672 | p75=5.882 | min=5.642 | max=6.595
+    Host + sync: median=38.922 us | p25=38.864 | p75=39.273 | min=38.282 | max=42.560
+  v4_sk: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.587 us | p25=5.519 | p75=5.683 | min=5.448 | max=6.021
+    Host + sync: median=42.339 us | p25=41.965 | p75=42.928 | min=41.435 | max=44.846
+  v3b256: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.959 us | p25=5.817 | p75=6.015 | min=5.778 | max=6.035
+    Host + sync: median=42.403 us | p25=42.296 | p75=42.527 | min=42.054 | max=43.086
+  v4_pr: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.898 us | p25=5.734 | p75=5.925 | min=5.445 | max=5.984
+    Host + sync: median=42.499 us | p25=41.959 | p75=42.646 | min=41.774 | max=44.768
+  v4_pk: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.673 us | p25=5.613 | p75=5.869 | min=5.530 | max=6.104
+    Host + sync: median=43.068 us | p25=42.607 | p75=45.769 | min=42.008 | max=51.095
+  v2: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=6.128 us | p25=6.015 | p75=6.258 | min=5.927 | max=6.382
+    Host + sync: median=42.644 us | p25=42.400 | p75=42.733 | min=41.735 | max=43.135
+  v4_fr: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.791 us | p25=5.658 | p75=6.895 | min=5.340 | max=7.005
+    Host + sync: median=48.145 us | p25=47.923 | p75=49.108 | min=47.773 | max=52.502
+  v4_fk: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.626 us | p25=5.610 | p75=5.749 | min=5.530 | max=6.051
+    Host + sync: median=42.122 us | p25=42.056 | p75=42.824 | min=41.186 | max=43.439
+  v3: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=6.020 us | p25=5.942 | p75=6.052 | min=5.823 | max=6.143
+    Host + sync: median=43.030 us | p25=42.478 | p75=43.625 | min=41.635 | max=49.639
+  v4_sr_u1: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.959 us | p25=5.827 | p75=6.168 | min=5.781 | max=14.416
+    Host + sync: median=43.392 us | p25=43.230 | p75=43.973 | min=41.959 | max=46.111
+  v3b256u1: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.889 us | p25=5.836 | p75=6.095 | min=5.406 | max=6.320
+    Host + sync: median=44.552 us | p25=43.481 | p75=44.842 | min=42.866 | max=51.585
+  v3b512: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=5.999 us | p25=5.870 | p75=6.355 | min=5.687 | max=11.531
+    Host + sync: median=42.593 us | p25=42.555 | p75=42.994 | min=42.499 | max=43.329
+  v1: PASS | checked=2048 | failures=0 | max_abs_error=4.566e-07 | max_tolerance_ratio=1.985e-03
+    GPU event: median=11.437 us | p25=11.203 | p75=11.661 | min=11.104 | max=12.175
+    Host + sync: median=42.727 us | p25=41.292 | p75=43.432 | min=39.831 | max=46.826
+
+Case 10/42 | N=8 H=768 | pattern=random
+  CPU reference generated: 6144 values in 0.010 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.083 us | p25=5.960 | p75=6.168 | min=5.898 | max=6.234
+    Host + sync: median=43.059 us | p25=42.688 | p75=43.414 | min=42.446 | max=43.860
+  v4_sk: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.143 us | p25=5.886 | p75=6.204 | min=5.757 | max=6.676
+    Host + sync: median=43.274 us | p25=42.844 | p75=45.395 | min=42.498 | max=50.454
+  v3b256: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.185 us | p25=5.954 | p75=6.197 | min=5.816 | max=6.434
+    Host + sync: median=43.680 us | p25=43.249 | p75=44.112 | min=42.499 | max=44.453
+  v4_pr: PASS | checked=6144 | failures=0 | max_abs_error=4.312e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=5.921 us | p25=5.897 | p75=6.034 | min=5.793 | max=6.293
+    Host + sync: median=48.654 us | p25=47.597 | p75=49.529 | min=45.976 | max=50.542
+  v4_pk: PASS | checked=6144 | failures=0 | max_abs_error=4.312e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.220 us | p25=5.824 | p75=6.250 | min=5.530 | max=6.349
+    Host + sync: median=41.307 us | p25=40.997 | p75=41.620 | min=40.672 | max=42.047
+  v2: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.365e-03
+    GPU event: median=6.982 us | p25=6.780 | p75=7.129 | min=6.421 | max=7.290
+    Host + sync: median=42.705 us | p25=42.253 | p75=45.268 | min=41.689 | max=46.787
+  v4_fr: PASS | checked=6144 | failures=0 | max_abs_error=4.312e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.492 us | p25=6.370 | p75=6.723 | min=6.266 | max=11.565
+    Host + sync: median=41.829 us | p25=41.307 | p75=42.078 | min=41.166 | max=42.680
+  v4_fk: PASS | checked=6144 | failures=0 | max_abs_error=4.312e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.276 us | p25=6.076 | p75=6.574 | min=5.835 | max=6.825
+    Host + sync: median=41.242 us | p25=41.199 | p75=41.407 | min=40.830 | max=41.578
+  v3: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.380 us | p25=6.184 | p75=6.734 | min=6.018 | max=7.098
+    Host + sync: median=42.234 us | p25=41.301 | p75=42.388 | min=40.115 | max=42.580
+  v4_sr_u1: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.569 us | p25=6.416 | p75=6.666 | min=6.103 | max=6.890
+    Host + sync: median=42.148 us | p25=41.979 | p75=42.705 | min=40.959 | max=43.305
+  v3b256u1: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.279 us | p25=6.018 | p75=6.491 | min=5.993 | max=6.735
+    Host + sync: median=42.494 us | p25=41.974 | p75=42.741 | min=41.495 | max=44.108
+  v3b512: PASS | checked=6144 | failures=0 | max_abs_error=4.312e-07 | max_tolerance_ratio=1.569e-03
+    GPU event: median=6.327 us | p25=6.087 | p75=6.798 | min=5.551 | max=6.944
+    Host + sync: median=41.930 us | p25=41.630 | p75=42.238 | min=41.467 | max=42.399
+  v1: PASS | checked=6144 | failures=0 | max_abs_error=3.901e-07 | max_tolerance_ratio=1.365e-03
+    GPU event: median=11.812 us | p25=11.385 | p75=11.916 | min=11.124 | max=12.133
+    Host + sync: median=41.674 us | p25=41.503 | p75=42.085 | min=40.341 | max=42.233
+
+Case 11/42 | N=8 H=1024 | pattern=random
+  CPU reference generated: 8192 values in 0.012 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+    GPU event: median=6.447 us | p25=6.229 | p75=6.827 | min=5.898 | max=6.899
+    Host + sync: median=42.154 us | p25=42.059 | p75=42.642 | min=41.021 | max=44.733
+  v4_sk: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+    GPU event: median=6.514 us | p25=6.049 | p75=6.596 | min=5.632 | max=6.639
+    Host + sync: median=41.625 us | p25=41.525 | p75=41.795 | min=40.962 | max=42.159
+  v3b256: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+    GPU event: median=6.252 us | p25=5.856 | p75=6.360 | min=5.632 | max=6.432
+    Host + sync: median=42.571 us | p25=41.943 | p75=42.635 | min=40.725 | max=43.176
+  v4_pr: PASS | checked=8192 | failures=0 | max_abs_error=3.299e-07 | max_tolerance_ratio=1.579e-03
+    GPU event: median=6.758 us | p25=6.278 | p75=6.993 | min=5.489 | max=9.544
+    Host + sync: median=42.033 us | p25=41.845 | p75=42.419 | min=41.605 | max=43.974
+  v4_pk: PASS | checked=8192 | failures=0 | max_abs_error=3.299e-07 | max_tolerance_ratio=1.579e-03
+    GPU event: median=6.521 us | p25=6.354 | p75=6.643 | min=6.295 | max=6.963
+    Host + sync: median=41.863 us | p25=41.704 | p75=41.943 | min=40.934 | max=42.572
+  v2: PASS | checked=8192 | failures=0 | max_abs_error=4.255e-07 | max_tolerance_ratio=1.753e-03
+    GPU event: median=6.803 us | p25=6.621 | p75=6.891 | min=6.491 | max=6.932
+    Host + sync: median=43.105 us | p25=42.910 | p75=43.177 | min=42.151 | max=45.111
+  v4_fr: PASS | checked=8192 | failures=0 | max_abs_error=3.299e-07 | max_tolerance_ratio=1.579e-03
+    GPU event: median=5.938 us | p25=5.786 | p75=6.098 | min=5.652 | max=6.205
+    Host + sync: median=42.048 us | p25=41.410 | p75=42.164 | min=40.736 | max=43.120
+  v4_fk: PASS | checked=8192 | failures=0 | max_abs_error=3.299e-07 | max_tolerance_ratio=1.579e-03
+    GPU event: median=5.960 us | p25=5.898 | p75=6.066 | min=5.589 | max=6.084
+    Host + sync: median=41.707 us | p25=41.274 | p75=41.873 | min=40.328 | max=42.142
+  v3: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+    GPU event: median=6.332 us | p25=5.908 | p75=6.543 | min=5.597 | max=6.597
+    Host + sync: median=42.204 us | p25=42.054 | p75=42.298 | min=41.664 | max=42.446
+  v4_sr_u1: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+    GPU event: median=6.955 us | p25=6.728 | p75=7.064 | min=6.636 | max=7.127
+    Host + sync: median=42.824 us | p25=42.428 | p75=42.892 | min=41.853 | max=46.235
+  v3b256u1: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+    GPU event: median=35.279 us | p25=7.168 | p75=43.039 | min=6.885 | max=47.288
+    Host + sync: median=62.898 us | p25=61.979 | p75=63.684 | min=61.497 | max=65.060
+  v3b512: PASS | checked=8192 | failures=0 | max_abs_error=3.993e-07 | max_tolerance_ratio=1.780e-03
+    GPU event: median=7.124 us | p25=6.799 | p75=7.266 | min=6.615 | max=13.372
+    Host + sync: median=44.047 us | p25=44.007 | p75=44.236 | min=43.919 | max=45.220
+  v1: PASS | checked=8192 | failures=0 | max_abs_error=4.255e-07 | max_tolerance_ratio=1.753e-03
+    GPU event: median=12.983 us | p25=12.458 | p75=13.273 | min=12.188 | max=26.848
+    Host + sync: median=93.999 us | p25=44.677 | p75=98.480 | min=43.967 | max=112.736
+
+Case 12/42 | N=8 H=4096 | pattern=random
+  CPU reference generated: 32768 values in 0.139 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=9.241 us | p25=8.924 | p75=9.608 | min=8.602 | max=13.134
+    Host + sync: median=47.038 us | p25=46.399 | p75=49.018 | min=46.001 | max=53.589
+  v4_sk: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=8.663 us | p25=8.563 | p75=8.728 | min=8.499 | max=8.767
+    Host + sync: median=46.027 us | p25=45.838 | p75=46.251 | min=44.924 | max=47.572
+  v3b256: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=9.162 us | p25=8.863 | p75=11.335 | min=8.806 | max=15.258
+    Host + sync: median=47.601 us | p25=46.498 | p75=57.510 | min=46.071 | max=74.918
+  v4_pr: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=8.240 us | p25=8.078 | p75=8.289 | min=7.726 | max=8.529
+    Host + sync: median=45.615 us | p25=45.039 | p75=45.746 | min=44.700 | max=46.477
+  v4_pk: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=7.611 us | p25=7.333 | p75=7.686 | min=6.908 | max=7.944
+    Host + sync: median=45.122 us | p25=44.718 | p75=45.207 | min=44.230 | max=45.720
+  v2: PASS | checked=32768 | failures=0 | max_abs_error=5.047e-07 | max_tolerance_ratio=1.648e-03
+    GPU event: median=9.951 us | p25=9.795 | p75=10.020 | min=9.344 | max=10.117
+    Host + sync: median=48.887 us | p25=48.561 | p75=49.238 | min=48.072 | max=49.518
+  v4_fr: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=7.279 us | p25=7.161 | p75=7.430 | min=6.928 | max=7.634
+    Host + sync: median=44.182 us | p25=43.802 | p75=45.845 | min=43.449 | max=46.183
+  v4_fk: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=7.803 us | p25=7.360 | p75=9.840 | min=7.181 | max=11.919
+    Host + sync: median=62.837 us | p25=62.107 | p75=65.218 | min=48.423 | max=70.364
+  v3: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=8.294 us | p25=7.936 | p75=8.404 | min=7.715 | max=8.699
+    Host + sync: median=45.429 us | p25=45.110 | p75=46.750 | min=43.944 | max=48.274
+  v4_sr_u1: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=9.588 us | p25=9.530 | p75=9.812 | min=9.404 | max=9.892
+    Host + sync: median=49.175 us | p25=48.814 | p75=49.715 | min=48.513 | max=50.930
+  v3b256u1: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=10.014 us | p25=9.865 | p75=10.179 | min=9.777 | max=10.650
+    Host + sync: median=48.109 us | p25=47.666 | p75=48.750 | min=47.298 | max=50.231
+  v3b512: PASS | checked=32768 | failures=0 | max_abs_error=5.928e-07 | max_tolerance_ratio=1.937e-03
+    GPU event: median=8.134 us | p25=8.028 | p75=8.257 | min=7.795 | max=8.645
+    Host + sync: median=45.450 us | p25=45.098 | p75=48.046 | min=44.840 | max=52.595
+  v1: PASS | checked=32768 | failures=0 | max_abs_error=5.047e-07 | max_tolerance_ratio=1.648e-03
+    GPU event: median=15.999 us | p25=15.874 | p75=16.049 | min=15.585 | max=16.444
+    Host + sync: median=43.036 us | p25=43.017 | p75=43.122 | min=42.914 | max=43.621
+
+Case 13/42 | N=8 H=8192 | pattern=random
+  CPU reference generated: 65536 values in 0.211 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=11.216 us | p25=11.092 | p75=11.356 | min=11.054 | max=12.320
+    Host + sync: median=50.500 us | p25=50.089 | p75=50.641 | min=49.981 | max=50.974
+  v4_sk: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=9.996 us | p25=9.781 | p75=10.108 | min=9.730 | max=10.444
+    Host + sync: median=49.343 us | p25=48.843 | p75=49.951 | min=47.958 | max=50.952
+  v3b256: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=11.601 us | p25=11.491 | p75=11.658 | min=11.368 | max=16.304
+    Host + sync: median=50.528 us | p25=50.331 | p75=51.088 | min=50.194 | max=51.445
+  v4_pr: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=10.198 us | p25=9.614 | p75=10.492 | min=9.443 | max=11.084
+    Host + sync: median=51.386 us | p25=51.190 | p75=51.845 | min=50.793 | max=53.287
+  v4_pk: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=37.875 us | p25=26.017 | p75=37.929 | min=9.501 | max=41.389
+    Host + sync: median=68.908 us | p25=68.491 | p75=68.970 | min=68.072 | max=69.997
+  v2: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=18.705 us | p25=18.616 | p75=20.615 | min=18.420 | max=23.554
+    Host + sync: median=59.793 us | p25=59.441 | p75=60.349 | min=58.814 | max=60.727
+  v4_fr: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=9.830 us | p25=9.756 | p75=9.932 | min=9.744 | max=10.768
+    Host + sync: median=66.306 us | p25=63.773 | p75=70.842 | min=55.207 | max=78.382
+  v4_fk: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=9.851 us | p25=9.771 | p75=9.907 | min=9.687 | max=10.035
+    Host + sync: median=48.450 us | p25=48.352 | p75=48.898 | min=48.094 | max=49.696
+  v3: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=10.342 us | p25=10.132 | p75=12.416 | min=9.862 | max=14.152
+    Host + sync: median=52.295 us | p25=51.003 | p75=52.801 | min=50.547 | max=53.636
+  v4_sr_u1: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=23.143 us | p25=20.029 | p75=23.792 | min=19.824 | max=28.484
+    Host + sync: median=62.409 us | p25=62.013 | p75=65.433 | min=61.553 | max=66.422
+  v3b256u1: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=19.145 us | p25=19.104 | p75=22.442 | min=19.086 | max=23.715
+    Host + sync: median=70.702 us | p25=56.441 | p75=81.032 | min=54.809 | max=82.150
+  v3b512: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=10.141 us | p25=10.087 | p75=10.557 | min=9.988 | max=14.068
+    Host + sync: median=51.505 us | p25=51.371 | p75=51.561 | min=50.929 | max=51.621
+  v1: PASS | checked=65536 | failures=0 | max_abs_error=5.338e-07 | max_tolerance_ratio=1.798e-03
+    GPU event: median=22.816 us | p25=22.806 | p75=23.194 | min=22.796 | max=23.597
+    Host + sync: median=62.285 us | p25=61.925 | p75=62.556 | min=61.217 | max=64.025
+
+Case 14/42 | N=8 H=16384 | pattern=random
+  CPU reference generated: 131072 values in 0.371 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=27.708 us | p25=27.608 | p75=27.995 | min=27.550 | max=28.748
+    Host + sync: median=68.978 us | p25=68.392 | p75=70.302 | min=68.022 | max=71.713
+  v4_sk: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=30.805 us | p25=30.494 | p75=30.844 | min=30.274 | max=30.966
+    Host + sync: median=72.130 us | p25=70.727 | p75=72.852 | min=70.343 | max=72.900
+  v3b256: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=28.611 us | p25=28.305 | p75=28.818 | min=28.266 | max=30.065
+    Host + sync: median=67.035 us | p25=62.438 | p75=68.531 | min=61.121 | max=69.639
+  v4_pr: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=16.672 us | p25=16.374 | p75=16.750 | min=15.727 | max=19.331
+    Host + sync: median=55.338 us | p25=54.831 | p75=55.965 | min=53.624 | max=57.179
+  v4_pk: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=13.332 us | p25=13.331 | p75=13.414 | min=13.298 | max=13.924
+    Host + sync: median=52.234 us | p25=51.654 | p75=52.307 | min=51.326 | max=52.471
+  v2: PASS | checked=131072 | failures=0 | max_abs_error=4.362e-07 | max_tolerance_ratio=1.460e-03
+    GPU event: median=28.854 us | p25=28.795 | p75=28.936 | min=28.754 | max=29.430
+    Host + sync: median=67.232 us | p25=66.889 | p75=68.706 | min=66.561 | max=70.133
+  v4_fr: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=12.534 us | p25=12.522 | p75=12.689 | min=12.496 | max=17.905
+    Host + sync: median=51.520 us | p25=51.146 | p75=51.842 | min=50.828 | max=52.509
+  v4_fk: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=10.629 us | p25=10.414 | p75=10.906 | min=10.201 | max=14.657
+    Host + sync: median=49.016 us | p25=48.896 | p75=49.331 | min=48.376 | max=50.011
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=16.319 us | p25=16.148 | p75=18.074 | min=15.913 | max=20.965
+    Host + sync: median=71.616 us | p25=70.690 | p75=73.316 | min=65.345 | max=78.682
+  v4_sr_u1: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=45.896 us | p25=45.735 | p75=46.441 | min=45.341 | max=46.784
+    Host + sync: median=76.197 us | p25=72.556 | p75=76.932 | min=68.000 | max=82.308
+  v3b256u1: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=28.794 us | p25=28.767 | p75=29.028 | min=28.333 | max=29.900
+    Host + sync: median=67.225 us | p25=66.979 | p75=67.947 | min=66.474 | max=69.253
+  v3b512: PASS | checked=131072 | failures=0 | max_abs_error=5.717e-07 | max_tolerance_ratio=1.989e-03
+    GPU event: median=15.995 us | p25=15.850 | p75=16.136 | min=15.789 | max=19.517
+    Host + sync: median=60.829 us | p25=59.909 | p75=61.449 | min=57.609 | max=62.495
+  v1: PASS | checked=131072 | failures=0 | max_abs_error=4.362e-07 | max_tolerance_ratio=1.460e-03
+    GPU event: median=37.581 us | p25=36.799 | p75=37.959 | min=36.009 | max=38.958
+    Host + sync: median=75.134 us | p25=74.883 | p75=75.780 | min=73.592 | max=76.278
+
+Case 15/42 | N=32 H=128 | pattern=random
+  CPU reference generated: 4096 values in 0.007 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=5.708 us | p25=5.617 | p75=5.799 | min=5.551 | max=6.070
+    Host + sync: median=45.434 us | p25=42.107 | p75=48.920 | min=41.954 | max=54.539
+  v4_sk: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=5.863 us | p25=5.725 | p75=5.913 | min=5.612 | max=6.894
+    Host + sync: median=42.086 us | p25=41.204 | p75=55.955 | min=40.625 | max=60.677
+  v3b256: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=5.850 us | p25=5.827 | p75=6.033 | min=5.696 | max=6.515
+    Host + sync: median=41.575 us | p25=41.453 | p75=43.409 | min=41.067 | max=43.587
+  v4_pr: PASS | checked=4096 | failures=0 | max_abs_error=3.779e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=6.093 us | p25=6.003 | p75=6.548 | min=5.755 | max=7.057
+    Host + sync: median=41.907 us | p25=41.597 | p75=42.338 | min=41.061 | max=43.102
+  v4_pk: PASS | checked=4096 | failures=0 | max_abs_error=3.779e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=6.414 us | p25=6.291 | p75=6.892 | min=5.941 | max=7.161
+    Host + sync: median=41.432 us | p25=40.990 | p75=41.609 | min=40.086 | max=42.923
+  v2: PASS | checked=4096 | failures=0 | max_abs_error=3.779e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=6.291 us | p25=6.203 | p75=6.584 | min=6.134 | max=10.385
+    Host + sync: median=41.895 us | p25=41.713 | p75=42.849 | min=41.317 | max=49.594
+  v4_fr: PASS | checked=4096 | failures=0 | max_abs_error=3.779e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=5.669 us | p25=5.536 | p75=5.848 | min=5.325 | max=6.120
+    Host + sync: median=42.433 us | p25=41.844 | p75=42.806 | min=41.340 | max=43.072
+  v4_fk: PASS | checked=4096 | failures=0 | max_abs_error=3.779e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=5.816 us | p25=5.757 | p75=5.930 | min=5.711 | max=6.172
+    Host + sync: median=60.905 us | p25=60.756 | p75=61.605 | min=41.768 | max=62.313
+  v3: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=5.816 us | p25=5.739 | p75=5.916 | min=5.672 | max=5.978
+    Host + sync: median=42.517 us | p25=42.367 | p75=43.059 | min=42.200 | max=43.579
+  v4_sr_u1: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=5.695 us | p25=5.611 | p75=5.832 | min=5.316 | max=5.939
+    Host + sync: median=42.135 us | p25=41.760 | p75=42.188 | min=41.441 | max=42.583
+  v3b256u1: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=5.959 us | p25=5.912 | p75=6.329 | min=5.900 | max=11.334
+    Host + sync: median=42.312 us | p25=42.193 | p75=42.554 | min=41.811 | max=42.696
+  v3b512: PASS | checked=4096 | failures=0 | max_abs_error=4.265e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=5.891 us | p25=5.757 | p75=6.234 | min=5.672 | max=6.612
+    Host + sync: median=42.487 us | p25=41.381 | p75=43.591 | min=38.842 | max=44.455
+  v1: PASS | checked=4096 | failures=0 | max_abs_error=3.779e-07 | max_tolerance_ratio=1.602e-03
+    GPU event: median=11.674 us | p25=11.359 | p75=11.864 | min=11.184 | max=13.050
+    Host + sync: median=39.742 us | p25=39.432 | p75=39.984 | min=39.357 | max=43.831
+
+Case 16/42 | N=32 H=256 | pattern=random
+  CPU reference generated: 8192 values in 0.013 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=5.775 us | p25=5.744 | p75=5.940 | min=5.711 | max=6.043
+    Host + sync: median=39.647 us | p25=38.902 | p75=41.793 | min=38.680 | max=42.604
+  v4_sk: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=7.038 us | p25=6.951 | p75=7.208 | min=5.857 | max=7.393
+    Host + sync: median=46.543 us | p25=43.224 | p75=47.783 | min=41.988 | max=48.642
+  v3b256: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=6.368 us | p25=6.208 | p75=6.717 | min=6.045 | max=50.746
+    Host + sync: median=46.243 us | p25=45.393 | p75=46.447 | min=44.996 | max=47.809
+  v4_pr: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=6.238 us | p25=5.984 | p75=6.521 | min=5.726 | max=11.732
+    Host + sync: median=43.150 us | p25=42.924 | p75=43.246 | min=42.580 | max=44.584
+  v4_pk: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=6.841 us | p25=6.531 | p75=7.528 | min=6.369 | max=7.842
+    Host + sync: median=43.992 us | p25=43.815 | p75=44.904 | min=43.050 | max=56.371
+  v2: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=6.208 us | p25=6.032 | p75=6.561 | min=5.927 | max=6.833
+    Host + sync: median=43.551 us | p25=43.132 | p75=44.718 | min=42.328 | max=48.480
+  v4_fr: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=5.984 us | p25=5.922 | p75=6.266 | min=5.569 | max=6.308
+    Host + sync: median=42.612 us | p25=42.195 | p75=43.985 | min=42.098 | max=45.363
+  v4_fk: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=6.234 us | p25=6.082 | p75=6.329 | min=5.867 | max=6.896
+    Host + sync: median=43.606 us | p25=42.677 | p75=44.222 | min=41.254 | max=44.644
+  v3: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=5.960 us | p25=5.852 | p75=6.230 | min=5.753 | max=6.493
+    Host + sync: median=41.631 us | p25=41.416 | p75=42.045 | min=40.964 | max=43.179
+  v4_sr_u1: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=6.318 us | p25=6.215 | p75=6.381 | min=5.986 | max=10.013
+    Host + sync: median=42.079 us | p25=41.562 | p75=44.375 | min=40.511 | max=44.918
+  v3b256u1: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=5.943 us | p25=5.692 | p75=8.185 | min=5.477 | max=13.311
+    Host + sync: median=41.711 us | p25=41.431 | p75=41.823 | min=41.140 | max=42.544
+  v3b512: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=6.103 us | p25=5.929 | p75=6.717 | min=5.567 | max=7.186
+    Host + sync: median=41.787 us | p25=41.574 | p75=42.247 | min=40.477 | max=42.792
+  v1: PASS | checked=8192 | failures=0 | max_abs_error=6.611e-07 | max_tolerance_ratio=2.130e-03
+    GPU event: median=11.996 us | p25=11.899 | p75=12.029 | min=11.565 | max=13.345
+    Host + sync: median=40.917 us | p25=40.802 | p75=41.456 | min=39.952 | max=41.765
+
+Case 17/42 | N=32 H=768 | pattern=random
+  CPU reference generated: 24576 values in 0.037 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.877 us | p25=6.635 | p75=6.936 | min=6.537 | max=7.066
+    Host + sync: median=41.495 us | p25=41.418 | p75=42.452 | min=40.997 | max=48.609
+  v4_sk: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.656 us | p25=6.324 | p75=6.734 | min=6.157 | max=6.962
+    Host + sync: median=42.866 us | p25=41.548 | p75=43.207 | min=41.161 | max=44.880
+  v3b256: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.386 us | p25=6.240 | p75=6.524 | min=6.171 | max=6.691
+    Host + sync: median=43.759 us | p25=42.825 | p75=44.531 | min=42.658 | max=44.953
+  v4_pr: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.598 us | p25=6.525 | p75=6.796 | min=6.335 | max=7.111
+    Host + sync: median=43.986 us | p25=43.648 | p75=44.792 | min=43.030 | max=46.989
+  v4_pk: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.508 us | p25=6.059 | p75=6.638 | min=5.675 | max=11.274
+    Host + sync: median=42.316 us | p25=42.184 | p75=42.645 | min=41.677 | max=43.840
+  v2: PASS | checked=24576 | failures=0 | max_abs_error=4.601e-07 | max_tolerance_ratio=1.868e-03
+    GPU event: median=6.731 us | p25=6.489 | p75=6.842 | min=6.252 | max=7.112
+    Host + sync: median=43.288 us | p25=42.919 | p75=44.292 | min=42.476 | max=45.168
+  v4_fr: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=5.798 us | p25=5.742 | p75=6.117 | min=5.628 | max=6.783
+    Host + sync: median=42.338 us | p25=41.882 | p75=42.540 | min=41.546 | max=42.762
+  v4_fk: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.450 us | p25=6.010 | p75=6.605 | min=5.833 | max=7.229
+    Host + sync: median=42.125 us | p25=41.876 | p75=42.620 | min=41.150 | max=44.444
+  v3: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.808 us | p25=6.658 | p75=7.515 | min=6.513 | max=8.520
+    Host + sync: median=42.374 us | p25=42.308 | p75=42.586 | min=41.674 | max=49.927
+  v4_sr_u1: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.366 us | p25=6.299 | p75=6.389 | min=6.103 | max=17.530
+    Host + sync: median=42.146 us | p25=41.941 | p75=42.826 | min=41.659 | max=43.051
+  v3b256u1: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.981 us | p25=6.596 | p75=7.107 | min=6.349 | max=10.814
+    Host + sync: median=41.891 us | p25=41.541 | p75=42.365 | min=40.954 | max=43.054
+  v3b512: PASS | checked=24576 | failures=0 | max_abs_error=4.104e-07 | max_tolerance_ratio=1.628e-03
+    GPU event: median=6.908 us | p25=6.746 | p75=7.148 | min=6.205 | max=7.779
+    Host + sync: median=41.817 us | p25=41.784 | p75=41.996 | min=41.582 | max=42.552
+  v1: PASS | checked=24576 | failures=0 | max_abs_error=4.601e-07 | max_tolerance_ratio=1.868e-03
+    GPU event: median=13.173 us | p25=12.650 | p75=13.337 | min=12.366 | max=13.951
+    Host + sync: median=41.718 us | p25=41.392 | p75=41.838 | min=40.865 | max=42.256
+
+Case 18/42 | N=32 H=1024 | pattern=random
+  CPU reference generated: 32768 values in 0.057 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=6.705 us | p25=6.576 | p75=6.919 | min=6.517 | max=7.322
+    Host + sync: median=42.065 us | p25=41.494 | p75=42.401 | min=41.062 | max=43.103
+  v4_sk: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=6.540 us | p25=6.477 | p75=7.068 | min=6.389 | max=11.162
+    Host + sync: median=42.155 us | p25=41.795 | p75=42.297 | min=41.305 | max=42.722
+  v3b256: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=6.716 us | p25=6.542 | p75=6.912 | min=6.356 | max=7.079
+    Host + sync: median=42.169 us | p25=41.863 | p75=42.347 | min=41.511 | max=42.707
+  v4_pr: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=7.164 us | p25=6.750 | p75=9.777 | min=6.428 | max=13.112
+    Host + sync: median=43.086 us | p25=42.948 | p75=43.214 | min=42.567 | max=44.751
+  v4_pk: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=6.670 us | p25=6.573 | p75=6.933 | min=6.573 | max=7.768
+    Host + sync: median=43.137 us | p25=42.934 | p75=55.546 | min=42.341 | max=69.478
+  v2: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=7.475 us | p25=6.955 | p75=11.820 | min=6.620 | max=15.498
+    Host + sync: median=43.510 us | p25=43.334 | p75=43.914 | min=42.894 | max=44.179
+  v4_fr: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=6.181 us | p25=6.018 | p75=6.367 | min=5.856 | max=10.117
+    Host + sync: median=43.182 us | p25=42.794 | p75=43.938 | min=41.990 | max=49.344
+  v4_fk: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=6.205 us | p25=5.958 | p75=6.495 | min=5.672 | max=7.244
+    Host + sync: median=47.647 us | p25=45.389 | p75=48.875 | min=41.947 | max=50.027
+  v3: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=9.076 us | p25=8.874 | p75=9.408 | min=8.438 | max=9.539
+    Host + sync: median=49.109 us | p25=48.873 | p75=49.404 | min=48.253 | max=50.424
+  v4_sr_u1: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=8.813 us | p25=8.679 | p75=9.026 | min=8.649 | max=12.499
+    Host + sync: median=49.415 us | p25=49.269 | p75=49.581 | min=48.705 | max=49.803
+  v3b256u1: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=8.623 us | p25=8.308 | p75=8.655 | min=8.253 | max=8.932
+    Host + sync: median=66.354 us | p25=49.773 | p75=68.617 | min=48.579 | max=69.105
+  v3b512: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=8.397 us | p25=8.329 | p75=8.515 | min=8.276 | max=8.625
+    Host + sync: median=48.449 us | p25=48.096 | p75=48.604 | min=47.569 | max=48.902
+  v1: PASS | checked=32768 | failures=0 | max_abs_error=5.276e-07 | max_tolerance_ratio=1.816e-03
+    GPU event: median=17.256 us | p25=16.960 | p75=18.901 | min=16.669 | max=27.285
+    Host + sync: median=48.268 us | p25=48.223 | p75=48.427 | min=47.935 | max=49.506
+
+Case 19/42 | N=32 H=4096 | pattern=random
+  CPU reference generated: 131072 values in 0.235 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=1.901e-03
+    GPU event: median=13.873 us | p25=13.865 | p75=13.878 | min=13.853 | max=14.170
+    Host + sync: median=57.625 us | p25=57.290 | p75=58.355 | min=56.545 | max=59.881
+  v4_sk: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=1.901e-03
+    GPU event: median=12.282 us | p25=12.162 | p75=15.851 | min=12.141 | max=17.031
+    Host + sync: median=55.338 us | p25=54.867 | p75=55.675 | min=54.547 | max=56.497
+  v3b256: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=1.901e-03
+    GPU event: median=15.278 us | p25=15.151 | p75=15.529 | min=15.028 | max=15.732
+    Host + sync: median=58.476 us | p25=57.644 | p75=58.765 | min=56.559 | max=59.129
+  v4_pr: PASS | checked=131072 | failures=0 | max_abs_error=5.870e-07 | max_tolerance_ratio=1.964e-03
+    GPU event: median=17.313 us | p25=16.887 | p75=17.365 | min=16.574 | max=17.405
+    Host + sync: median=60.589 us | p25=59.169 | p75=61.905 | min=58.956 | max=68.984
+  v4_pk: PASS | checked=131072 | failures=0 | max_abs_error=5.870e-07 | max_tolerance_ratio=1.964e-03
+    GPU event: median=11.853 us | p25=11.827 | p75=14.037 | min=11.801 | max=17.274
+    Host + sync: median=54.749 us | p25=54.441 | p75=55.884 | min=53.501 | max=57.332
+  v2: PASS | checked=131072 | failures=0 | max_abs_error=5.255e-07 | max_tolerance_ratio=1.674e-03
+    GPU event: median=17.894 us | p25=17.887 | p75=18.094 | min=17.879 | max=18.599
+    Host + sync: median=60.453 us | p25=60.094 | p75=60.953 | min=60.030 | max=61.757
+  v4_fr: PASS | checked=131072 | failures=0 | max_abs_error=5.870e-07 | max_tolerance_ratio=1.964e-03
+    GPU event: median=11.223 us | p25=11.211 | p75=11.443 | min=11.203 | max=15.136
+    Host + sync: median=53.466 us | p25=53.104 | p75=54.579 | min=53.028 | max=60.920
+  v4_fk: PASS | checked=131072 | failures=0 | max_abs_error=5.870e-07 | max_tolerance_ratio=1.964e-03
+    GPU event: median=9.913 us | p25=9.756 | p75=10.051 | min=9.547 | max=10.548
+    Host + sync: median=52.076 us | p25=51.739 | p75=52.536 | min=51.449 | max=53.627
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=6.071e-07 | max_tolerance_ratio=1.984e-03
+    GPU event: median=12.636 us | p25=12.617 | p75=12.820 | min=12.615 | max=16.855
+    Host + sync: median=54.911 us | p25=54.845 | p75=55.270 | min=54.078 | max=55.373
+  v4_sr_u1: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=1.901e-03
+    GPU event: median=17.862 us | p25=17.378 | p75=21.073 | min=17.332 | max=21.176
+    Host + sync: median=61.452 us | p25=59.538 | p75=77.817 | min=59.027 | max=83.574
+  v3b256u1: PASS | checked=131072 | failures=0 | max_abs_error=5.511e-07 | max_tolerance_ratio=1.901e-03
+    GPU event: median=16.384 us | p25=16.284 | p75=16.881 | min=16.179 | max=17.278
+    Host + sync: median=59.275 us | p25=59.070 | p75=59.803 | min=59.030 | max=59.966
+  v3b512: PASS | checked=131072 | failures=0 | max_abs_error=6.071e-07 | max_tolerance_ratio=1.984e-03
+    GPU event: median=13.024 us | p25=13.003 | p75=13.135 | min=12.986 | max=14.158
+    Host + sync: median=56.106 us | p25=55.561 | p75=56.878 | min=55.380 | max=59.325
+  v1: PASS | checked=131072 | failures=0 | max_abs_error=5.255e-07 | max_tolerance_ratio=1.674e-03
+    GPU event: median=28.285 us | p25=28.129 | p75=28.352 | min=28.039 | max=28.714
+    Host + sync: median=75.689 us | p25=75.008 | p75=76.613 | min=71.865 | max=81.326
+
+Case 20/42 | N=32 H=8192 | pattern=random
+  CPU reference generated: 262144 values in 0.748 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=37.847 us | p25=36.508 | p75=37.863 | min=30.861 | max=37.881
+    Host + sync: median=75.366 us | p25=73.679 | p75=83.402 | min=72.508 | max=91.182
+  v4_sk: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=44.152 us | p25=43.998 | p75=44.216 | min=43.766 | max=44.315
+    Host + sync: median=66.812 us | p25=66.599 | p75=84.974 | min=66.343 | max=86.175
+  v3b256: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=30.409 us | p25=30.335 | p75=30.499 | min=30.163 | max=30.679
+    Host + sync: median=71.814 us | p25=69.402 | p75=72.101 | min=68.496 | max=77.306
+  v4_pr: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=23.497 us | p25=23.399 | p75=24.164 | min=23.310 | max=24.299
+    Host + sync: median=63.817 us | p25=63.366 | p75=64.074 | min=63.017 | max=68.631
+  v4_pk: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=17.624 us | p25=17.572 | p75=17.654 | min=17.265 | max=17.937
+    Host + sync: median=57.995 us | p25=57.796 | p75=58.881 | min=57.686 | max=59.460
+  v2: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=33.749 us | p25=33.736 | p75=33.804 | min=33.665 | max=33.833
+    Host + sync: median=70.661 us | p25=69.194 | p75=73.460 | min=69.020 | max=74.903
+  v4_fr: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=19.801 us | p25=19.790 | p75=19.813 | min=19.772 | max=19.845
+    Host + sync: median=58.910 us | p25=58.180 | p75=59.538 | min=58.109 | max=60.438
+  v4_fk: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=16.270 us | p25=16.231 | p75=16.343 | min=15.882 | max=16.574
+    Host + sync: median=53.821 us | p25=53.542 | p75=54.097 | min=52.845 | max=54.443
+  v3: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=21.632 us | p25=21.590 | p75=21.649 | min=21.563 | max=21.705
+    Host + sync: median=61.124 us | p25=60.650 | p75=61.732 | min=60.515 | max=67.893
+  v4_sr_u1: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=30.292 us | p25=30.278 | p75=30.444 | min=30.126 | max=30.717
+    Host + sync: median=69.083 us | p25=68.451 | p75=70.119 | min=68.123 | max=72.162
+  v3b256u1: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=29.134 us | p25=28.877 | p75=29.983 | min=28.836 | max=30.062
+    Host + sync: median=67.523 us | p25=67.124 | p75=68.416 | min=66.782 | max=69.225
+  v3b512: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=21.981 us | p25=21.885 | p75=22.455 | min=21.860 | max=22.980
+    Host + sync: median=60.895 us | p25=60.496 | p75=61.515 | min=59.768 | max=61.796
+  v1: PASS | checked=262144 | failures=0 | max_abs_error=5.602e-07 | max_tolerance_ratio=1.771e-03
+    GPU event: median=35.103 us | p25=34.931 | p75=35.425 | min=34.909 | max=49.412
+    Host + sync: median=71.202 us | p25=70.536 | p75=72.274 | min=69.788 | max=75.606
+
+Case 21/42 | N=32 H=16384 | pattern=random
+  CPU reference generated: 524288 values in 2.053 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=46.831 us | p25=46.784 | p75=47.042 | min=46.739 | max=47.141
+    Host + sync: median=85.252 us | p25=85.076 | p75=85.558 | min=84.612 | max=87.065
+  v4_sk: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=38.517 us | p25=38.427 | p75=38.630 | min=38.381 | max=38.953
+    Host + sync: median=77.672 us | p25=77.562 | p75=77.802 | min=77.360 | max=78.303
+  v3b256: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=46.029 us | p25=46.008 | p75=46.179 | min=45.977 | max=46.834
+    Host + sync: median=84.557 us | p25=84.341 | p75=85.474 | min=84.109 | max=89.406
+  v4_pr: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=38.646 us | p25=38.582 | p75=38.770 | min=38.565 | max=38.925
+    Host + sync: median=78.867 us | p25=77.777 | p75=85.398 | min=76.942 | max=87.634
+  v4_pk: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=27.937 us | p25=27.901 | p75=28.131 | min=27.876 | max=28.727
+    Host + sync: median=67.450 us | p25=66.496 | p75=68.602 | min=65.952 | max=70.336
+  v2: PASS | checked=524288 | failures=0 | max_abs_error=4.989e-07 | max_tolerance_ratio=1.724e-03
+    GPU event: median=54.744 us | p25=54.692 | p75=54.804 | min=54.626 | max=55.087
+    Host + sync: median=99.661 us | p25=99.335 | p75=100.126 | min=99.170 | max=102.842
+  v4_fr: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=38.010 us | p25=37.953 | p75=38.215 | min=37.912 | max=38.432
+    Host + sync: median=77.596 us | p25=77.114 | p75=78.286 | min=76.950 | max=79.374
+  v4_fk: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=45.978 us | p25=44.812 | p75=46.040 | min=44.222 | max=46.202
+    Host + sync: median=84.007 us | p25=83.090 | p75=84.827 | min=82.007 | max=85.750
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=39.447 us | p25=39.434 | p75=39.610 | min=39.423 | max=39.812
+    Host + sync: median=78.278 us | p25=77.709 | p75=78.956 | min=77.346 | max=79.642
+  v4_sr_u1: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=55.658 us | p25=55.639 | p75=55.708 | min=55.562 | max=55.841
+    Host + sync: median=112.287 us | p25=98.381 | p75=112.998 | min=94.570 | max=113.199
+  v3b256u1: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=53.187 us | p25=52.997 | p75=53.198 | min=52.943 | max=53.328
+    Host + sync: median=92.835 us | p25=92.340 | p75=94.017 | min=91.958 | max=95.629
+  v3b512: PASS | checked=524288 | failures=0 | max_abs_error=5.900e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=47.657 us | p25=47.475 | p75=48.240 | min=47.002 | max=49.562
+    Host + sync: median=96.391 us | p25=95.793 | p75=97.943 | min=77.527 | max=103.100
+  v1: PASS | checked=524288 | failures=0 | max_abs_error=4.989e-07 | max_tolerance_ratio=1.724e-03
+    GPU event: median=73.675 us | p25=73.514 | p75=73.804 | min=73.339 | max=74.034
+    Host + sync: median=112.052 us | p25=111.380 | p75=112.438 | min=111.142 | max=113.735
+
+Case 22/42 | N=128 H=128 | pattern=random
+  CPU reference generated: 16384 values in 0.027 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=6.472 us | p25=6.207 | p75=6.746 | min=5.987 | max=8.116
+    Host + sync: median=42.658 us | p25=42.372 | p75=43.555 | min=41.547 | max=44.725
+  v4_sk: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=6.085 us | p25=6.076 | p75=6.275 | min=6.062 | max=6.476
+    Host + sync: median=43.331 us | p25=42.725 | p75=43.408 | min=42.331 | max=43.476
+  v3b256: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=6.676 us | p25=6.624 | p75=6.805 | min=6.456 | max=6.941
+    Host + sync: median=43.035 us | p25=42.394 | p75=43.117 | min=41.807 | max=43.292
+  v4_pr: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=6.818 us | p25=6.511 | p75=6.840 | min=6.226 | max=7.907
+    Host + sync: median=42.435 us | p25=42.314 | p75=42.539 | min=41.841 | max=42.893
+  v4_pk: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=7.237 us | p25=7.022 | p75=7.285 | min=6.779 | max=7.435
+    Host + sync: median=42.587 us | p25=34.598 | p75=42.685 | min=25.572 | max=43.039
+  v2: PASS | checked=16384 | failures=0 | max_abs_error=4.177e-07 | max_tolerance_ratio=2.001e-03
+    GPU event: median=8.591 us | p25=8.496 | p75=8.685 | min=8.417 | max=8.968
+    Host + sync: median=67.534 us | p25=66.702 | p75=67.766 | min=40.217 | max=68.548
+  v4_fr: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=7.987 us | p25=7.882 | p75=8.344 | min=7.745 | max=12.778
+    Host + sync: median=25.894 us | p25=25.649 | p75=26.421 | min=24.761 | max=26.875
+  v4_fk: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=8.418 us | p25=8.198 | p75=8.902 | min=8.108 | max=9.259
+    Host + sync: median=25.239 us | p25=24.266 | p75=26.147 | min=23.578 | max=26.311
+  v3: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=20.997 us | p25=20.767 | p75=21.535 | min=20.175 | max=24.091
+    Host + sync: median=29.769 us | p25=29.229 | p75=30.814 | min=28.365 | max=32.545
+  v4_sr_u1: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=7.885 us | p25=7.823 | p75=8.022 | min=7.702 | max=8.194
+    Host + sync: median=26.021 us | p25=25.557 | p75=26.833 | min=25.222 | max=26.942
+  v3b256u1: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=20.733 us | p25=20.187 | p75=20.857 | min=18.106 | max=22.043
+    Host + sync: median=31.246 us | p25=30.062 | p75=31.645 | min=29.619 | max=32.957
+  v3b512: PASS | checked=16384 | failures=0 | max_abs_error=5.087e-07 | max_tolerance_ratio=1.709e-03
+    GPU event: median=9.536 us | p25=9.404 | p75=10.148 | min=8.040 | max=10.547
+    Host + sync: median=27.185 us | p25=27.067 | p75=27.993 | min=26.539 | max=32.034
+  v1: PASS | checked=16384 | failures=0 | max_abs_error=4.177e-07 | max_tolerance_ratio=2.001e-03
+    GPU event: median=16.527 us | p25=16.298 | p75=16.858 | min=13.175 | max=17.577
+    Host + sync: median=27.644 us | p25=27.513 | p75=27.884 | min=27.370 | max=28.202
+
+Case 23/42 | N=128 H=256 | pattern=random
+  CPU reference generated: 32768 values in 0.050 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=8.192 us | p25=8.102 | p75=8.268 | min=8.068 | max=8.758
+    Host + sync: median=25.969 us | p25=24.655 | p75=26.403 | min=24.102 | max=26.655
+  v4_sk: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=7.993 us | p25=7.879 | p75=8.140 | min=7.870 | max=8.345
+    Host + sync: median=25.557 us | p25=25.359 | p75=25.973 | min=24.666 | max=26.223
+  v3b256: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=8.499 us | p25=8.439 | p75=8.691 | min=8.316 | max=9.015
+    Host + sync: median=25.533 us | p25=25.238 | p75=26.072 | min=24.993 | max=28.108
+  v4_pr: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=8.784 us | p25=8.718 | p75=8.806 | min=8.346 | max=9.955
+    Host + sync: median=24.704 us | p25=24.550 | p75=25.016 | min=23.319 | max=33.064
+  v4_pk: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=8.122 us | p25=7.905 | p75=8.590 | min=6.969 | max=9.420
+    Host + sync: median=25.448 us | p25=25.191 | p75=26.161 | min=24.519 | max=29.064
+  v2: PASS | checked=32768 | failures=0 | max_abs_error=4.953e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=8.805 us | p25=8.780 | p75=8.843 | min=8.741 | max=9.431
+    Host + sync: median=25.997 us | p25=25.726 | p75=26.192 | min=25.354 | max=26.638
+  v4_fr: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=7.885 us | p25=7.829 | p75=7.987 | min=7.654 | max=8.020
+    Host + sync: median=25.943 us | p25=25.810 | p75=26.481 | min=24.994 | max=27.089
+  v4_fk: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=8.089 us | p25=8.028 | p75=8.133 | min=7.912 | max=8.887
+    Host + sync: median=25.326 us | p25=25.097 | p75=25.454 | min=24.890 | max=25.694
+  v3: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=1.812e-03
+    GPU event: median=8.059 us | p25=7.669 | p75=14.660 | min=7.436 | max=22.080
+    Host + sync: median=23.635 us | p25=23.589 | p75=25.331 | min=23.375 | max=26.570
+  v4_sr_u1: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=7.905 us | p25=7.830 | p75=8.139 | min=7.760 | max=9.830
+    Host + sync: median=25.240 us | p25=24.951 | p75=25.735 | min=24.426 | max=25.990
+  v3b256u1: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=8.049 us | p25=7.872 | p75=8.109 | min=7.757 | max=8.170
+    Host + sync: median=25.809 us | p25=25.563 | p75=26.414 | min=25.145 | max=30.988
+  v3b512: PASS | checked=32768 | failures=0 | max_abs_error=5.295e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=8.946 us | p25=8.831 | p75=9.344 | min=8.637 | max=10.361
+    Host + sync: median=26.819 us | p25=26.426 | p75=26.869 | min=26.040 | max=27.703
+  v1: PASS | checked=32768 | failures=0 | max_abs_error=4.953e-07 | max_tolerance_ratio=2.024e-03
+    GPU event: median=16.486 us | p25=16.271 | p75=16.548 | min=15.802 | max=17.080
+    Host + sync: median=27.551 us | p25=27.271 | p75=27.729 | min=26.945 | max=28.017
+
+Case 24/42 | N=128 H=768 | pattern=random
+  CPU reference generated: 98304 values in 0.151 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=98304 | failures=0 | max_abs_error=5.269e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=9.072 us | p25=8.864 | p75=9.089 | min=8.602 | max=9.216
+    Host + sync: median=26.866 us | p25=26.382 | p75=27.106 | min=25.968 | max=36.273
+  v4_sk: PASS | checked=98304 | failures=0 | max_abs_error=5.269e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=9.060 us | p25=8.876 | p75=9.216 | min=8.765 | max=9.523
+    Host + sync: median=26.350 us | p25=26.092 | p75=27.474 | min=25.816 | max=29.320
+  v3b256: PASS | checked=98304 | failures=0 | max_abs_error=5.269e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=9.200 us | p25=9.089 | p75=9.417 | min=8.847 | max=9.840
+    Host + sync: median=27.075 us | p25=26.970 | p75=27.453 | min=26.616 | max=27.773
+  v4_pr: PASS | checked=98304 | failures=0 | max_abs_error=5.197e-07 | max_tolerance_ratio=1.804e-03
+    GPU event: median=9.952 us | p25=9.690 | p75=10.370 | min=9.642 | max=10.543
+    Host + sync: median=27.387 us | p25=26.993 | p75=28.062 | min=25.839 | max=28.381
+  v4_pk: PASS | checked=98304 | failures=0 | max_abs_error=5.197e-07 | max_tolerance_ratio=1.804e-03
+    GPU event: median=20.335 us | p25=20.302 | p75=21.127 | min=20.214 | max=21.490
+    Host + sync: median=32.307 us | p25=32.038 | p75=33.039 | min=31.686 | max=33.324
+  v2: PASS | checked=98304 | failures=0 | max_abs_error=5.682e-07 | max_tolerance_ratio=2.035e-03
+    GPU event: median=10.155 us | p25=10.146 | p75=10.406 | min=9.574 | max=10.756
+    Host + sync: median=27.124 us | p25=26.910 | p75=27.715 | min=26.166 | max=28.215
+  v4_fr: PASS | checked=98304 | failures=0 | max_abs_error=5.197e-07 | max_tolerance_ratio=1.804e-03
+    GPU event: median=20.873 us | p25=16.275 | p75=21.213 | min=9.132 | max=21.832
+    Host + sync: median=26.102 us | p25=25.648 | p75=26.272 | min=25.413 | max=27.279
+  v4_fk: PASS | checked=98304 | failures=0 | max_abs_error=5.197e-07 | max_tolerance_ratio=1.804e-03
+    GPU event: median=8.806 us | p25=8.713 | p75=8.980 | min=8.686 | max=9.017
+    Host + sync: median=25.930 us | p25=25.761 | p75=26.176 | min=25.583 | max=27.026
+  v3: PASS | checked=98304 | failures=0 | max_abs_error=5.197e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=8.963 us | p25=8.905 | p75=9.096 | min=8.806 | max=9.421
+    Host + sync: median=26.179 us | p25=25.974 | p75=26.806 | min=25.783 | max=27.606
+  v4_sr_u1: PASS | checked=98304 | failures=0 | max_abs_error=5.269e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=9.153 us | p25=9.113 | p75=9.617 | min=8.892 | max=10.080
+    Host + sync: median=26.936 us | p25=26.812 | p75=27.637 | min=26.402 | max=27.782
+  v3b256u1: PASS | checked=98304 | failures=0 | max_abs_error=5.269e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=20.304 us | p25=20.218 | p75=20.888 | min=20.153 | max=22.247
+    Host + sync: median=32.741 us | p25=32.327 | p75=32.886 | min=31.868 | max=33.719
+  v3b512: PASS | checked=98304 | failures=0 | max_abs_error=5.197e-07 | max_tolerance_ratio=1.804e-03
+    GPU event: median=10.058 us | p25=9.892 | p75=10.072 | min=9.614 | max=10.359
+    Host + sync: median=27.612 us | p25=26.426 | p75=27.961 | min=25.417 | max=32.642
+  v1: PASS | checked=98304 | failures=0 | max_abs_error=5.682e-07 | max_tolerance_ratio=2.035e-03
+    GPU event: median=18.428 us | p25=18.183 | p75=18.960 | min=15.544 | max=19.415
+    Host + sync: median=31.785 us | p25=31.454 | p75=33.738 | min=31.066 | max=35.195
+
+Case 25/42 | N=128 H=1024 | pattern=random
+  CPU reference generated: 131072 values in 0.201 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=131072 | failures=0 | max_abs_error=5.792e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=9.832 us | p25=9.670 | p75=10.212 | min=9.390 | max=10.404
+    Host + sync: median=27.345 us | p25=26.288 | p75=27.934 | min=25.319 | max=28.207
+  v4_sk: PASS | checked=131072 | failures=0 | max_abs_error=5.792e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=9.687 us | p25=9.537 | p75=9.730 | min=9.401 | max=9.880
+    Host + sync: median=26.416 us | p25=26.372 | p75=26.986 | min=26.318 | max=27.985
+  v3b256: PASS | checked=131072 | failures=0 | max_abs_error=5.792e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=10.006 us | p25=9.914 | p75=10.084 | min=9.892 | max=10.442
+    Host + sync: median=27.177 us | p25=26.267 | p75=27.553 | min=26.103 | max=30.743
+  v4_pr: PASS | checked=131072 | failures=0 | max_abs_error=6.059e-07 | max_tolerance_ratio=1.924e-03
+    GPU event: median=11.121 us | p25=11.017 | p75=11.289 | min=10.857 | max=11.387
+    Host + sync: median=28.998 us | p25=28.866 | p75=29.087 | min=28.621 | max=29.537
+  v4_pk: PASS | checked=131072 | failures=0 | max_abs_error=6.059e-07 | max_tolerance_ratio=1.924e-03
+    GPU event: median=10.301 us | p25=10.173 | p75=10.639 | min=9.976 | max=11.225
+    Host + sync: median=27.066 us | p25=26.877 | p75=28.935 | min=26.387 | max=29.560
+  v2: PASS | checked=131072 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=11.137 us | p25=10.926 | p75=11.225 | min=10.833 | max=11.325
+    Host + sync: median=28.310 us | p25=28.155 | p75=28.904 | min=27.918 | max=29.654
+  v4_fr: PASS | checked=131072 | failures=0 | max_abs_error=6.059e-07 | max_tolerance_ratio=1.924e-03
+    GPU event: median=9.454 us | p25=9.253 | p75=9.653 | min=9.047 | max=10.036
+    Host + sync: median=26.551 us | p25=26.416 | p75=26.872 | min=26.196 | max=27.330
+  v4_fk: PASS | checked=131072 | failures=0 | max_abs_error=6.059e-07 | max_tolerance_ratio=1.924e-03
+    GPU event: median=9.020 us | p25=8.978 | p75=9.133 | min=8.846 | max=9.257
+    Host + sync: median=26.688 us | p25=26.245 | p75=26.727 | min=25.939 | max=28.737
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=1.924e-03
+    GPU event: median=9.949 us | p25=9.844 | p75=10.075 | min=9.569 | max=10.360
+    Host + sync: median=27.260 us | p25=26.974 | p75=27.776 | min=26.342 | max=29.807
+  v4_sr_u1: PASS | checked=131072 | failures=0 | max_abs_error=5.792e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=21.160 us | p25=21.123 | p75=22.126 | min=20.872 | max=29.900
+    Host + sync: median=35.757 us | p25=35.110 | p75=36.292 | min=34.842 | max=36.751
+  v3b256u1: PASS | checked=131072 | failures=0 | max_abs_error=5.792e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=10.568 us | p25=10.548 | p75=11.065 | min=10.360 | max=11.142
+    Host + sync: median=70.022 us | p25=68.622 | p75=70.332 | min=47.870 | max=74.579
+  v3b512: PASS | checked=131072 | failures=0 | max_abs_error=6.059e-07 | max_tolerance_ratio=1.907e-03
+    GPU event: median=11.205 us | p25=10.874 | p75=11.479 | min=10.730 | max=12.472
+    Host + sync: median=30.073 us | p25=29.821 | p75=30.325 | min=29.624 | max=30.512
+  v1: PASS | checked=131072 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=1.865e-03
+    GPU event: median=21.778 us | p25=21.584 | p75=22.445 | min=20.616 | max=22.938
+    Host + sync: median=36.666 us | p25=36.375 | p75=38.239 | min=35.747 | max=39.977
+
+Case 26/42 | N=128 H=4096 | pattern=random
+  CPU reference generated: 524288 values in 1.983 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+    GPU event: median=42.865 us | p25=42.789 | p75=43.020 | min=42.179 | max=43.377
+    Host + sync: median=104.990 us | p25=104.582 | p75=106.135 | min=104.452 | max=106.661
+  v4_sk: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+    GPU event: median=27.218 us | p25=27.206 | p75=27.300 | min=27.167 | max=27.471
+    Host + sync: median=47.194 us | p25=46.958 | p75=55.393 | min=46.594 | max=66.291
+  v3b256: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+    GPU event: median=39.424 us | p25=39.396 | p75=39.547 | min=39.367 | max=40.020
+    Host + sync: median=79.371 us | p25=78.269 | p75=79.838 | min=77.716 | max=80.324
+  v4_pr: PASS | checked=524288 | failures=0 | max_abs_error=5.358e-07 | max_tolerance_ratio=2.114e-03
+    GPU event: median=38.007 us | p25=37.782 | p75=38.070 | min=37.604 | max=38.187
+    Host + sync: median=76.860 us | p25=76.487 | p75=77.001 | min=75.951 | max=77.300
+  v4_pk: PASS | checked=524288 | failures=0 | max_abs_error=5.358e-07 | max_tolerance_ratio=2.114e-03
+    GPU event: median=29.188 us | p25=29.106 | p75=29.201 | min=28.753 | max=29.281
+    Host + sync: median=71.930 us | p25=70.057 | p75=72.671 | min=67.629 | max=73.346
+  v2: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+    GPU event: median=41.964 us | p25=41.778 | p75=42.095 | min=41.706 | max=42.268
+    Host + sync: median=81.097 us | p25=80.926 | p75=81.993 | min=80.831 | max=82.585
+  v4_fr: PASS | checked=524288 | failures=0 | max_abs_error=5.358e-07 | max_tolerance_ratio=2.114e-03
+    GPU event: median=35.724 us | p25=35.543 | p75=35.739 | min=35.366 | max=36.212
+    Host + sync: median=74.967 us | p25=74.802 | p75=75.136 | min=74.119 | max=75.345
+  v4_fk: PASS | checked=524288 | failures=0 | max_abs_error=5.358e-07 | max_tolerance_ratio=2.114e-03
+    GPU event: median=25.887 us | p25=25.678 | p75=26.025 | min=25.391 | max=26.177
+    Host + sync: median=64.451 us | p25=64.268 | p75=64.656 | min=64.050 | max=64.906
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.683e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=34.254 us | p25=34.207 | p75=34.286 | min=34.163 | max=34.758
+    Host + sync: median=72.931 us | p25=72.393 | p75=73.279 | min=71.802 | max=73.591
+  v4_sr_u1: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+    GPU event: median=41.454 us | p25=41.425 | p75=41.594 | min=41.366 | max=41.774
+    Host + sync: median=80.096 us | p25=80.039 | p75=80.903 | min=79.673 | max=81.063
+  v3b256u1: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+    GPU event: median=40.737 us | p25=40.717 | p75=41.088 | min=40.700 | max=41.145
+    Host + sync: median=82.711 us | p25=81.838 | p75=85.442 | min=80.804 | max=87.396
+  v3b512: PASS | checked=524288 | failures=0 | max_abs_error=5.683e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=34.207 us | p25=34.188 | p75=34.552 | min=34.137 | max=34.943
+    Host + sync: median=73.853 us | p25=73.277 | p75=76.010 | min=72.475 | max=76.868
+  v1: PASS | checked=524288 | failures=0 | max_abs_error=5.687e-07 | max_tolerance_ratio=2.003e-03
+    GPU event: median=54.174 us | p25=52.578 | p75=55.436 | min=52.108 | max=56.553
+    Host + sync: median=96.052 us | p25=95.275 | p75=108.836 | min=89.504 | max=116.700
+
+Case 27/42 | N=128 H=8192 | pattern=random
+  CPU reference generated: 1048576 values in 4.808 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=1048576 | failures=0 | max_abs_error=5.547e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=76.358 us | p25=76.346 | p75=76.479 | min=76.314 | max=76.533
+    Host + sync: median=115.217 us | p25=114.898 | p75=116.250 | min=112.108 | max=117.575
+  v4_sk: PASS | checked=1048576 | failures=0 | max_abs_error=5.547e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=55.451 us | p25=55.426 | p75=55.489 | min=55.404 | max=55.587
+    Host + sync: median=94.368 us | p25=94.149 | p75=95.733 | min=93.402 | max=97.973
+  v3b256: PASS | checked=1048576 | failures=0 | max_abs_error=5.547e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=77.118 us | p25=77.060 | p75=77.350 | min=77.027 | max=77.455
+    Host + sync: median=138.709 us | p25=134.160 | p75=141.970 | min=124.415 | max=147.036
+  v4_pr: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=74.626 us | p25=74.585 | p75=74.635 | min=74.527 | max=74.966
+    Host + sync: median=113.086 us | p25=112.754 | p75=114.118 | min=112.370 | max=119.396
+  v4_pk: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=50.053 us | p25=49.963 | p75=50.284 | min=49.469 | max=50.850
+    Host + sync: median=106.731 us | p25=106.006 | p75=107.450 | min=105.449 | max=112.957
+  v2: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=80.654 us | p25=80.365 | p75=80.818 | min=80.305 | max=81.052
+    Host + sync: median=120.900 us | p25=120.269 | p75=122.314 | min=119.719 | max=128.096
+  v4_fr: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=73.729 us | p25=73.699 | p75=73.808 | min=73.665 | max=73.971
+    Host + sync: median=112.357 us | p25=111.967 | p75=113.251 | min=111.537 | max=114.400
+  v4_fk: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=46.008 us | p25=45.828 | p75=46.061 | min=45.769 | max=46.369
+    Host + sync: median=84.222 us | p25=84.094 | p75=85.016 | min=83.948 | max=87.036
+  v3: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=74.977 us | p25=74.967 | p75=75.090 | min=74.951 | max=75.407
+    Host + sync: median=114.822 us | p25=114.213 | p75=116.193 | min=113.816 | max=116.490
+  v4_sr_u1: PASS | checked=1048576 | failures=0 | max_abs_error=5.547e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=81.071 us | p25=80.868 | p75=81.109 | min=80.713 | max=81.560
+    Host + sync: median=119.432 us | p25=119.232 | p75=119.828 | min=119.227 | max=120.271
+  v3b256u1: PASS | checked=1048576 | failures=0 | max_abs_error=5.547e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=79.394 us | p25=79.376 | p75=79.632 | min=79.366 | max=79.953
+    Host + sync: median=117.952 us | p25=117.755 | p75=118.259 | min=117.423 | max=119.769
+  v3b512: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=74.854 us | p25=74.783 | p75=74.867 | min=74.772 | max=74.894
+    Host + sync: median=131.252 us | p25=123.046 | p75=132.118 | min=113.138 | max=132.880
+  v1: PASS | checked=1048576 | failures=0 | max_abs_error=5.451e-07 | max_tolerance_ratio=1.961e-03
+    GPU event: median=105.655 us | p25=105.446 | p75=105.940 | min=105.266 | max=106.107
+    Host + sync: median=143.357 us | p25=143.025 | p75=150.225 | min=142.923 | max=150.555
+
+Case 28/42 | N=128 H=16384 | pattern=random
+  CPU reference generated: 2097152 values in 9.096 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=149.291 us | p25=149.232 | p75=149.441 | min=149.200 | max=149.936
+    Host + sync: median=188.757 us | p25=188.279 | p75=189.005 | min=187.891 | max=189.334
+  v4_sk: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=108.432 us | p25=108.391 | p75=108.719 | min=108.338 | max=108.916
+    Host + sync: median=148.238 us | p25=147.126 | p75=149.074 | min=146.666 | max=162.501
+  v3b256: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=150.608 us | p25=150.548 | p75=150.878 | min=150.501 | max=151.012
+    Host + sync: median=189.646 us | p25=189.462 | p75=190.150 | min=189.240 | max=192.281
+  v4_pr: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=145.954 us | p25=145.826 | p75=146.100 | min=145.749 | max=146.441
+    Host + sync: median=195.895 us | p25=189.694 | p75=196.270 | min=185.397 | max=210.056
+  v4_pk: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=94.971 us | p25=94.874 | p75=95.006 | min=94.565 | max=95.130
+    Host + sync: median=134.082 us | p25=133.805 | p75=136.123 | min=133.373 | max=139.171
+  v2: PASS | checked=2097152 | failures=0 | max_abs_error=5.286e-07 | max_tolerance_ratio=1.854e-03
+    GPU event: median=157.614 us | p25=157.466 | p75=157.932 | min=157.348 | max=158.147
+    Host + sync: median=196.580 us | p25=196.417 | p75=197.445 | min=196.116 | max=203.441
+  v4_fr: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=142.658 us | p25=142.564 | p75=142.796 | min=142.475 | max=143.340
+    Host + sync: median=181.224 us | p25=180.986 | p75=182.073 | min=180.479 | max=182.505
+  v4_fk: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=91.095 us | p25=91.068 | p75=91.216 | min=90.993 | max=91.494
+    Host + sync: median=130.014 us | p25=129.996 | p75=130.716 | min=129.834 | max=132.822
+  v3: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=145.869 us | p25=145.775 | p75=146.025 | min=145.285 | max=146.216
+    Host + sync: median=184.922 us | p25=184.770 | p75=185.276 | min=184.642 | max=187.825
+  v4_sr_u1: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=159.186 us | p25=158.978 | p75=159.218 | min=158.869 | max=159.321
+    Host + sync: median=202.770 us | p25=197.832 | p75=211.907 | min=197.034 | max=216.040
+  v3b256u1: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=156.364 us | p25=156.292 | p75=156.750 | min=156.134 | max=156.832
+    Host + sync: median=195.486 us | p25=195.216 | p75=196.410 | min=194.875 | max=197.256
+  v3b512: PASS | checked=2097152 | failures=0 | max_abs_error=5.706e-07 | max_tolerance_ratio=2.015e-03
+    GPU event: median=145.592 us | p25=145.423 | p75=145.806 | min=145.393 | max=145.859
+    Host + sync: median=193.392 us | p25=187.548 | p75=193.620 | min=185.977 | max=197.056
+  v1: PASS | checked=2097152 | failures=0 | max_abs_error=5.286e-07 | max_tolerance_ratio=1.854e-03
+    GPU event: median=204.234 us | p25=204.180 | p75=204.605 | min=204.071 | max=204.868
+    Host + sync: median=243.753 us | p25=242.677 | p75=250.274 | min=241.385 | max=274.245
+
+Case 29/42 | N=512 H=128 | pattern=random
+  CPU reference generated: 65536 values in 0.107 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+    GPU event: median=9.011 us | p25=8.938 | p75=9.341 | min=8.826 | max=10.097
+    Host + sync: median=45.855 us | p25=45.195 | p75=46.160 | min=44.757 | max=48.363
+  v4_sk: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+    GPU event: median=9.047 us | p25=8.857 | p75=9.206 | min=8.687 | max=13.804
+    Host + sync: median=44.933 us | p25=44.868 | p75=44.982 | min=44.638 | max=48.076
+  v3b256: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+    GPU event: median=9.907 us | p25=9.842 | p75=11.743 | min=9.795 | max=13.333
+    Host + sync: median=47.082 us | p25=47.062 | p75=47.246 | min=46.689 | max=48.508
+  v4_pr: PASS | checked=65536 | failures=0 | max_abs_error=6.244e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=10.075 us | p25=9.673 | p75=13.404 | min=9.411 | max=14.541
+    Host + sync: median=46.825 us | p25=46.754 | p75=47.090 | min=46.643 | max=47.368
+  v4_pk: PASS | checked=65536 | failures=0 | max_abs_error=6.244e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=9.503 us | p25=9.364 | p75=9.600 | min=9.216 | max=9.729
+    Host + sync: median=46.506 us | p25=46.152 | p75=46.815 | min=45.584 | max=47.462
+  v2: PASS | checked=65536 | failures=0 | max_abs_error=6.356e-07 | max_tolerance_ratio=1.983e-03
+    GPU event: median=10.538 us | p25=10.477 | p75=10.623 | min=10.447 | max=10.854
+    Host + sync: median=49.331 us | p25=49.263 | p75=49.496 | min=48.173 | max=50.118
+  v4_fr: PASS | checked=65536 | failures=0 | max_abs_error=6.244e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=9.329 us | p25=9.170 | p75=10.201 | min=8.801 | max=13.835
+    Host + sync: median=46.262 us | p25=45.914 | p75=47.838 | min=45.563 | max=48.733
+  v4_fk: PASS | checked=65536 | failures=0 | max_abs_error=6.244e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=9.029 us | p25=8.976 | p75=9.078 | min=8.830 | max=9.108
+    Host + sync: median=45.568 us | p25=45.194 | p75=46.379 | min=44.850 | max=51.174
+  v3: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+    GPU event: median=7.062 us | p25=6.723 | p75=8.072 | min=6.550 | max=13.677
+    Host + sync: median=43.403 us | p25=43.058 | p75=45.222 | min=42.543 | max=46.966
+  v4_sr_u1: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+    GPU event: median=9.050 us | p25=8.860 | p75=9.365 | min=8.765 | max=12.962
+    Host + sync: median=45.406 us | p25=45.154 | p75=46.056 | min=44.430 | max=46.966
+  v3b256u1: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+    GPU event: median=8.794 us | p25=8.702 | p75=9.156 | min=8.538 | max=13.070
+    Host + sync: median=45.481 us | p25=45.142 | p75=45.682 | min=44.661 | max=46.882
+  v3b512: PASS | checked=65536 | failures=0 | max_abs_error=4.908e-07 | max_tolerance_ratio=1.880e-03
+    GPU event: median=14.069 us | p25=13.943 | p75=15.883 | min=13.840 | max=18.711
+    Host + sync: median=58.298 us | p25=57.572 | p75=60.090 | min=54.288 | max=60.313
+  v1: PASS | checked=65536 | failures=0 | max_abs_error=6.356e-07 | max_tolerance_ratio=1.983e-03
+    GPU event: median=17.579 us | p25=17.349 | p75=17.996 | min=17.260 | max=27.238
+    Host + sync: median=42.244 us | p25=42.131 | p75=42.801 | min=40.972 | max=43.157
+
+Case 30/42 | N=512 H=256 | pattern=random
+  CPU reference generated: 131072 values in 0.202 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=131072 | failures=0 | max_abs_error=5.023e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=9.503 us | p25=9.341 | p75=9.586 | min=9.189 | max=13.245
+    Host + sync: median=47.417 us | p25=46.928 | p75=48.180 | min=46.802 | max=51.075
+  v4_sk: PASS | checked=131072 | failures=0 | max_abs_error=5.023e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=9.543 us | p25=9.331 | p75=9.647 | min=8.940 | max=9.789
+    Host + sync: median=47.525 us | p25=47.236 | p75=48.286 | min=46.544 | max=49.514
+  v3b256: PASS | checked=131072 | failures=0 | max_abs_error=5.023e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=11.147 us | p25=10.928 | p75=15.138 | min=10.888 | max=15.682
+    Host + sync: median=49.928 us | p25=49.748 | p75=51.294 | min=48.604 | max=52.493
+  v4_pr: PASS | checked=131072 | failures=0 | max_abs_error=4.972e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=11.062 us | p25=10.830 | p75=15.471 | min=10.627 | max=15.830
+    Host + sync: median=55.297 us | p25=51.895 | p75=57.218 | min=49.882 | max=61.751
+  v4_pk: PASS | checked=131072 | failures=0 | max_abs_error=4.972e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=9.379 us | p25=9.334 | p75=9.410 | min=9.285 | max=9.681
+    Host + sync: median=48.130 us | p25=47.614 | p75=48.363 | min=47.308 | max=48.518
+  v2: PASS | checked=131072 | failures=0 | max_abs_error=5.059e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=12.353 us | p25=12.309 | p75=12.774 | min=12.293 | max=15.565
+    Host + sync: median=51.444 us | p25=51.138 | p75=52.005 | min=51.044 | max=53.004
+  v4_fr: PASS | checked=131072 | failures=0 | max_abs_error=4.972e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=9.595 us | p25=9.529 | p75=9.719 | min=9.300 | max=14.875
+    Host + sync: median=47.434 us | p25=46.857 | p75=48.019 | min=46.702 | max=51.911
+  v4_fk: PASS | checked=131072 | failures=0 | max_abs_error=4.972e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=10.056 us | p25=9.845 | p75=10.230 | min=9.504 | max=14.744
+    Host + sync: median=46.507 us | p25=46.305 | p75=46.547 | min=46.248 | max=46.562
+  v3: PASS | checked=131072 | failures=0 | max_abs_error=5.248e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=8.726 us | p25=8.491 | p75=11.459 | min=8.309 | max=14.150
+    Host + sync: median=44.543 us | p25=44.501 | p75=45.532 | min=43.900 | max=45.959
+  v4_sr_u1: PASS | checked=131072 | failures=0 | max_abs_error=5.023e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=9.498 us | p25=9.330 | p75=11.577 | min=9.049 | max=13.676
+    Host + sync: median=47.052 us | p25=46.993 | p75=47.410 | min=46.853 | max=64.376
+  v3b256u1: PASS | checked=131072 | failures=0 | max_abs_error=5.023e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=9.706 us | p25=9.379 | p75=9.866 | min=8.964 | max=10.088
+    Host + sync: median=47.131 us | p25=46.765 | p75=47.345 | min=45.733 | max=48.391
+  v3b512: PASS | checked=131072 | failures=0 | max_abs_error=5.023e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=16.138 us | p25=16.116 | p75=16.189 | min=16.084 | max=16.203
+    Host + sync: median=54.342 us | p25=54.235 | p75=54.990 | min=54.144 | max=56.089
+  v1: PASS | checked=131072 | failures=0 | max_abs_error=5.059e-07 | max_tolerance_ratio=2.042e-03
+    GPU event: median=19.023 us | p25=18.933 | p75=19.126 | min=18.866 | max=19.933
+    Host + sync: median=47.779 us | p25=47.105 | p75=48.293 | min=45.885 | max=50.686
+
+Case 31/42 | N=512 H=768 | pattern=random
+  CPU reference generated: 393216 values in 0.679 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.070e-03
+    GPU event: median=19.793 us | p25=19.781 | p75=19.818 | min=19.760 | max=19.886
+    Host + sync: median=60.813 us | p25=58.997 | p75=61.730 | min=58.659 | max=69.373
+  v4_sk: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.070e-03
+    GPU event: median=20.001 us | p25=19.833 | p75=21.478 | min=19.792 | max=24.081
+    Host + sync: median=58.879 us | p25=58.340 | p75=62.613 | min=58.025 | max=64.632
+  v3b256: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.070e-03
+    GPU event: median=20.421 us | p25=20.323 | p75=20.449 | min=20.244 | max=20.767
+    Host + sync: median=59.588 us | p25=58.794 | p75=60.473 | min=58.566 | max=63.472
+  v4_pr: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=40.100 us | p25=39.741 | p75=40.846 | min=39.404 | max=42.392
+    Host + sync: median=79.039 us | p25=78.240 | p75=83.976 | min=78.098 | max=87.934
+  v4_pk: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=20.193 us | p25=20.077 | p75=20.425 | min=19.976 | max=22.344
+    Host + sync: median=58.575 us | p25=58.274 | p75=58.716 | min=57.995 | max=59.727
+  v2: PASS | checked=393216 | failures=0 | max_abs_error=5.370e-07 | max_tolerance_ratio=2.004e-03
+    GPU event: median=23.409 us | p25=23.378 | p75=23.524 | min=23.343 | max=23.794
+    Host + sync: median=62.580 us | p25=61.546 | p75=62.659 | min=61.430 | max=66.231
+  v4_fr: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=19.374 us | p25=19.333 | p75=19.414 | min=19.275 | max=20.032
+    Host + sync: median=58.277 us | p25=58.258 | p75=60.922 | min=58.033 | max=66.377
+  v4_fk: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=19.383 us | p25=19.336 | p75=19.481 | min=19.296 | max=19.576
+    Host + sync: median=58.394 us | p25=58.325 | p75=59.142 | min=58.045 | max=59.296
+  v3: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.070e-03
+    GPU event: median=20.541 us | p25=20.228 | p75=21.490 | min=20.212 | max=23.657
+    Host + sync: median=59.755 us | p25=58.400 | p75=61.050 | min=57.658 | max=61.829
+  v4_sr_u1: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.070e-03
+    GPU event: median=21.515 us | p25=21.504 | p75=21.526 | min=21.460 | max=21.592
+    Host + sync: median=60.128 us | p25=59.909 | p75=61.776 | min=59.639 | max=63.271
+  v3b256u1: PASS | checked=393216 | failures=0 | max_abs_error=6.095e-07 | max_tolerance_ratio=2.070e-03
+    GPU event: median=21.750 us | p25=21.433 | p75=22.976 | min=21.155 | max=26.852
+    Host + sync: median=62.074 us | p25=61.419 | p75=63.426 | min=60.891 | max=68.399
+  v3b512: PASS | checked=393216 | failures=0 | max_abs_error=6.091e-07 | max_tolerance_ratio=1.944e-03
+    GPU event: median=25.054 us | p25=24.864 | p75=25.084 | min=24.364 | max=25.373
+    Host + sync: median=63.532 us | p25=63.013 | p75=64.183 | min=61.983 | max=64.326
+  v1: PASS | checked=393216 | failures=0 | max_abs_error=5.370e-07 | max_tolerance_ratio=2.004e-03
+    GPU event: median=38.031 us | p25=38.004 | p75=38.077 | min=37.983 | max=38.273
+    Host + sync: median=80.494 us | p25=78.613 | p75=85.127 | min=77.022 | max=96.596
+
+Case 32/42 | N=512 H=1024 | pattern=random
+  CPU reference generated: 524288 values in 1.278 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.026e-03
+    GPU event: median=26.727 us | p25=26.655 | p75=26.758 | min=26.629 | max=27.358
+    Host + sync: median=66.424 us | p25=66.128 | p75=67.897 | min=65.614 | max=68.823
+  v4_sk: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.026e-03
+    GPU event: median=44.195 us | p25=43.798 | p75=44.389 | min=43.252 | max=44.913
+    Host + sync: median=83.014 us | p25=82.890 | p75=83.331 | min=82.542 | max=84.628
+  v3b256: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.026e-03
+    GPU event: median=27.417 us | p25=27.250 | p75=27.514 | min=26.938 | max=28.426
+    Host + sync: median=66.507 us | p25=65.451 | p75=67.497 | min=65.129 | max=69.412
+  v4_pr: PASS | checked=524288 | failures=0 | max_abs_error=5.379e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=28.195 us | p25=28.086 | p75=28.245 | min=27.792 | max=28.472
+    Host + sync: median=67.542 us | p25=67.039 | p75=68.375 | min=66.215 | max=83.688
+  v4_pk: PASS | checked=524288 | failures=0 | max_abs_error=5.379e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=25.813 us | p25=25.688 | p75=25.853 | min=25.563 | max=25.948
+    Host + sync: median=64.446 us | p25=64.166 | p75=65.187 | min=63.511 | max=67.603
+  v2: PASS | checked=524288 | failures=0 | max_abs_error=5.415e-07 | max_tolerance_ratio=1.974e-03
+    GPU event: median=29.553 us | p25=29.552 | p75=29.575 | min=29.550 | max=29.635
+    Host + sync: median=69.476 us | p25=67.875 | p75=69.680 | min=67.458 | max=69.970
+  v4_fr: PASS | checked=524288 | failures=0 | max_abs_error=5.379e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=25.599 us | p25=25.566 | p75=25.632 | min=25.539 | max=25.646
+    Host + sync: median=64.363 us | p25=63.923 | p75=64.760 | min=63.466 | max=65.611
+  v4_fk: PASS | checked=524288 | failures=0 | max_abs_error=5.379e-07 | max_tolerance_ratio=2.044e-03
+    GPU event: median=43.512 us | p25=43.353 | p75=43.883 | min=43.028 | max=45.568
+    Host + sync: median=81.258 us | p25=75.674 | p75=81.943 | min=69.304 | max=91.242
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.026e-03
+    GPU event: median=27.270 us | p25=27.151 | p75=27.355 | min=26.747 | max=27.737
+    Host + sync: median=69.115 us | p25=66.881 | p75=80.734 | min=65.803 | max=90.452
+  v4_sr_u1: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.026e-03
+    GPU event: median=28.426 us | p25=28.333 | p75=28.565 | min=28.276 | max=28.689
+    Host + sync: median=67.344 us | p25=66.892 | p75=69.324 | min=65.644 | max=72.666
+  v3b256u1: PASS | checked=524288 | failures=0 | max_abs_error=5.864e-07 | max_tolerance_ratio=2.026e-03
+    GPU event: median=28.120 us | p25=28.079 | p75=28.290 | min=28.068 | max=28.525
+    Host + sync: median=72.108 us | p25=69.811 | p75=75.541 | min=67.225 | max=80.425
+  v3b512: PASS | checked=524288 | failures=0 | max_abs_error=5.415e-07 | max_tolerance_ratio=2.026e-03
+    GPU event: median=27.402 us | p25=27.285 | p75=27.507 | min=27.205 | max=27.646
+    Host + sync: median=66.054 us | p25=65.373 | p75=66.936 | min=65.229 | max=67.975
+  v1: PASS | checked=524288 | failures=0 | max_abs_error=5.415e-07 | max_tolerance_ratio=1.974e-03
+    GPU event: median=47.732 us | p25=47.698 | p75=48.158 | min=47.661 | max=48.742
+    Host + sync: median=85.781 us | p25=85.402 | p75=86.114 | min=85.170 | max=87.570
+
+Case 33/42 | N=512 H=4096 | pattern=random
+  CPU reference generated: 2097152 values in 8.802 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+    GPU event: median=142.205 us | p25=142.196 | p75=142.229 | min=142.084 | max=142.517
+    Host + sync: median=182.190 us | p25=181.961 | p75=183.165 | min=181.166 | max=184.958
+  v4_sk: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+    GPU event: median=90.144 us | p25=90.107 | p75=90.345 | min=90.071 | max=90.690
+    Host + sync: median=129.123 us | p25=128.861 | p75=129.555 | min=128.676 | max=142.924
+  v3b256: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+    GPU event: median=145.756 us | p25=145.690 | p75=146.095 | min=145.647 | max=146.184
+    Host + sync: median=186.748 us | p25=185.638 | p75=191.997 | min=185.057 | max=194.545
+  v4_pr: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+    GPU event: median=143.547 us | p25=143.506 | p75=143.747 | min=143.360 | max=144.007
+    Host + sync: median=184.896 us | p25=182.291 | p75=188.699 | min=181.853 | max=191.816
+  v4_pk: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+    GPU event: median=93.124 us | p25=93.066 | p75=93.549 | min=93.020 | max=93.645
+    Host + sync: median=132.278 us | p25=131.928 | p75=132.718 | min=131.295 | max=134.979
+  v2: PASS | checked=2097152 | failures=0 | max_abs_error=5.736e-07 | max_tolerance_ratio=2.018e-03
+    GPU event: median=148.660 us | p25=148.582 | p75=148.686 | min=148.570 | max=148.887
+    Host + sync: median=198.673 us | p25=194.437 | p75=202.214 | min=188.984 | max=206.980
+  v4_fr: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+    GPU event: median=139.962 us | p25=139.804 | p75=140.144 | min=139.754 | max=140.431
+    Host + sync: median=178.895 us | p25=178.856 | p75=179.262 | min=178.355 | max=179.813
+  v4_fk: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+    GPU event: median=88.192 us | p25=88.164 | p75=88.250 | min=88.136 | max=88.277
+    Host + sync: median=135.097 us | p25=128.100 | p75=135.906 | min=126.205 | max=136.452
+  v3: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.166e-03
+    GPU event: median=122.716 us | p25=122.375 | p75=122.748 | min=122.045 | max=122.839
+    Host + sync: median=161.527 us | p25=160.984 | p75=161.863 | min=160.366 | max=161.903
+  v4_sr_u1: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+    GPU event: median=148.505 us | p25=148.473 | p75=148.745 | min=148.378 | max=148.972
+    Host + sync: median=189.707 us | p25=188.879 | p75=189.780 | min=188.559 | max=191.809
+  v3b256u1: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.099e-03
+    GPU event: median=147.912 us | p25=147.503 | p75=148.013 | min=147.491 | max=148.074
+    Host + sync: median=186.921 us | p25=186.873 | p75=189.003 | min=186.516 | max=191.418
+  v3b512: PASS | checked=2097152 | failures=0 | max_abs_error=6.149e-07 | max_tolerance_ratio=2.166e-03
+    GPU event: median=122.445 us | p25=122.129 | p75=122.466 | min=121.995 | max=122.552
+    Host + sync: median=162.734 us | p25=161.464 | p75=186.861 | min=160.951 | max=189.558
+  v1: PASS | checked=2097152 | failures=0 | max_abs_error=5.736e-07 | max_tolerance_ratio=2.018e-03
+    GPU event: median=186.500 us | p25=186.337 | p75=186.800 | min=186.140 | max=187.187
+    Host + sync: median=223.465 us | p25=223.304 | p75=227.650 | min=223.148 | max=232.093
+
+Case 34/42 | N=512 H=8192 | pattern=random
+  CPU reference generated: 4194304 values in 18.028 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=4194304 | failures=0 | max_abs_error=5.639e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=293.376 us | p25=293.214 | p75=293.650 | min=293.111 | max=293.958
+    Host + sync: median=353.292 us | p25=349.237 | p75=361.852 | min=344.912 | max=381.951
+  v4_sk: PASS | checked=4194304 | failures=0 | max_abs_error=5.639e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=193.851 us | p25=193.530 | p75=194.051 | min=193.352 | max=194.302
+    Host + sync: median=248.644 us | p25=244.161 | p75=265.099 | min=240.906 | max=266.275
+  v3b256: PASS | checked=4194304 | failures=0 | max_abs_error=5.639e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=291.798 us | p25=291.746 | p75=291.892 | min=291.347 | max=291.980
+    Host + sync: median=351.207 us | p25=350.909 | p75=351.605 | min=344.282 | max=351.878
+  v4_pr: PASS | checked=4194304 | failures=0 | max_abs_error=5.486e-07 | max_tolerance_ratio=1.934e-03
+    GPU event: median=289.327 us | p25=289.210 | p75=289.413 | min=289.034 | max=290.038
+    Host + sync: median=348.242 us | p25=347.383 | p75=353.615 | min=347.256 | max=373.476
+  v4_pk: PASS | checked=4194304 | failures=0 | max_abs_error=5.486e-07 | max_tolerance_ratio=1.934e-03
+    GPU event: median=178.094 us | p25=178.019 | p75=178.175 | min=177.974 | max=178.278
+    Host + sync: median=216.378 us | p25=216.218 | p75=216.966 | min=215.745 | max=217.882
+  v2: PASS | checked=4194304 | failures=0 | max_abs_error=5.486e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=290.605 us | p25=290.509 | p75=290.900 | min=290.402 | max=291.513
+    Host + sync: median=349.002 us | p25=348.529 | p75=349.327 | min=338.418 | max=351.944
+  v4_fr: PASS | checked=4194304 | failures=0 | max_abs_error=5.486e-07 | max_tolerance_ratio=1.934e-03
+    GPU event: median=286.589 us | p25=286.327 | p75=286.805 | min=286.246 | max=287.498
+    Host + sync: median=346.078 us | p25=341.505 | p75=361.074 | min=340.570 | max=372.748
+  v4_fk: PASS | checked=4194304 | failures=0 | max_abs_error=5.486e-07 | max_tolerance_ratio=1.934e-03
+    GPU event: median=174.865 us | p25=174.744 | p75=175.226 | min=174.633 | max=175.352
+    Host + sync: median=221.725 us | p25=219.532 | p75=221.965 | min=218.875 | max=223.689
+  v3: PASS | checked=4194304 | failures=0 | max_abs_error=5.639e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=291.553 us | p25=291.432 | p75=291.775 | min=291.350 | max=291.803
+    Host + sync: median=361.603 us | p25=348.596 | p75=372.807 | min=339.834 | max=379.576
+  v4_sr_u1: PASS | checked=4194304 | failures=0 | max_abs_error=5.639e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=290.877 us | p25=290.843 | p75=290.952 | min=290.786 | max=291.080
+    Host + sync: median=349.515 us | p25=349.375 | p75=349.562 | min=348.425 | max=369.994
+  v3b256u1: PASS | checked=4194304 | failures=0 | max_abs_error=5.639e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=289.362 us | p25=289.214 | p75=289.620 | min=289.066 | max=289.717
+    Host + sync: median=351.775 us | p25=350.771 | p75=359.172 | min=347.931 | max=362.540
+  v3b512: PASS | checked=4194304 | failures=0 | max_abs_error=5.874e-07 | max_tolerance_ratio=1.996e-03
+    GPU event: median=287.597 us | p25=287.555 | p75=287.921 | min=287.505 | max=288.423
+    Host + sync: median=345.672 us | p25=337.872 | p75=348.175 | min=334.876 | max=355.153
+  v1: PASS | checked=4194304 | failures=0 | max_abs_error=5.486e-07 | max_tolerance_ratio=2.058e-03
+    GPU event: median=367.852 us | p25=367.823 | p75=368.000 | min=367.803 | max=368.374
+    Host + sync: median=408.558 us | p25=408.424 | p75=410.049 | min=407.885 | max=415.030
+
+Case 35/42 | N=512 H=16384 | pattern=random
+  CPU reference generated: 8388608 values in 34.476 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=593.264 us | p25=593.070 | p75=593.862 | min=593.034 | max=594.308
+    Host + sync: median=688.557 us | p25=675.906 | p75=689.648 | min=646.065 | max=690.255
+  v4_sk: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=429.451 us | p25=429.439 | p75=429.877 | min=429.355 | max=430.091
+    Host + sync: median=515.433 us | p25=508.929 | p75=517.297 | min=481.181 | max=525.038
+  v3b256: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=582.982 us | p25=582.756 | p75=583.093 | min=582.492 | max=583.230
+    Host + sync: median=677.186 us | p25=664.926 | p75=681.023 | min=643.275 | max=681.278
+  v4_pr: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=572.150 us | p25=572.049 | p75=572.564 | min=571.988 | max=572.619
+    Host + sync: median=667.495 us | p25=663.224 | p75=668.133 | min=659.720 | max=669.798
+  v4_pk: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=361.670 us | p25=361.655 | p75=361.884 | min=361.411 | max=361.921
+    Host + sync: median=436.114 us | p25=423.920 | p75=439.444 | min=407.183 | max=445.696
+  v2: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.067e-03
+    GPU event: median=582.341 us | p25=582.039 | p75=582.577 | min=581.794 | max=583.045
+    Host + sync: median=676.260 us | p25=668.594 | p75=677.473 | min=648.085 | max=678.576
+  v4_fr: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=570.412 us | p25=570.143 | p75=570.531 | min=569.889 | max=570.688
+    Host + sync: median=636.915 us | p25=624.799 | p75=647.757 | min=622.362 | max=656.680
+  v4_fk: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=359.662 us | p25=359.553 | p75=359.772 | min=359.465 | max=359.994
+    Host + sync: median=430.919 us | p25=428.457 | p75=439.455 | min=408.868 | max=441.933
+  v3: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=583.086 us | p25=583.014 | p75=583.293 | min=582.964 | max=583.345
+    Host + sync: median=680.406 us | p25=680.002 | p75=680.525 | min=643.633 | max=680.774
+  v4_sr_u1: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=585.821 us | p25=585.738 | p75=585.924 | min=585.393 | max=585.990
+    Host + sync: median=662.780 us | p25=651.807 | p75=669.712 | min=635.693 | max=679.221
+  v3b256u1: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=576.209 us | p25=576.066 | p75=576.260 | min=575.846 | max=576.368
+    Host + sync: median=667.774 us | p25=657.313 | p75=670.919 | min=630.557 | max=673.386
+  v3b512: PASS | checked=8388608 | failures=0 | max_abs_error=5.999e-07 | max_tolerance_ratio=2.088e-03
+    GPU event: median=584.294 us | p25=584.260 | p75=584.749 | min=584.152 | max=585.175
+    Host + sync: median=682.136 us | p25=676.528 | p75=705.331 | min=642.842 | max=759.843
+  v1: PASS | checked=8388608 | failures=0 | max_abs_error=6.333e-07 | max_tolerance_ratio=2.067e-03
+    GPU event: median=735.250 us | p25=735.149 | p75=735.662 | min=734.985 | max=735.955
+    Host + sync: median=828.319 us | p25=820.259 | p75=830.238 | min=802.830 | max=838.773
+
+Case 36/42 | N=2048 H=128 | pattern=random
+  CPU reference generated: 262144 values in 1.144 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=24.842 us | p25=24.771 | p75=24.917 | min=24.692 | max=25.006
+    Host + sync: median=69.793 us | p25=69.361 | p75=70.551 | min=68.714 | max=79.921
+  v4_sk: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=24.758 us | p25=24.671 | p75=25.141 | min=24.542 | max=25.419
+    Host + sync: median=64.107 us | p25=63.405 | p75=67.532 | min=62.836 | max=70.490
+  v3b256: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=30.536 us | p25=30.504 | p75=30.543 | min=30.472 | max=30.596
+    Host + sync: median=69.357 us | p25=68.973 | p75=70.399 | min=68.366 | max=71.626
+  v4_pr: PASS | checked=262144 | failures=0 | max_abs_error=5.775e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=27.352 us | p25=27.340 | p75=27.362 | min=27.293 | max=27.377
+    Host + sync: median=66.051 us | p25=65.703 | p75=66.513 | min=65.033 | max=67.164
+  v4_pk: PASS | checked=262144 | failures=0 | max_abs_error=5.775e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=26.030 us | p25=26.028 | p75=26.083 | min=25.986 | max=26.115
+    Host + sync: median=66.566 us | p25=65.482 | p75=69.052 | min=64.847 | max=71.861
+  v2: PASS | checked=262144 | failures=0 | max_abs_error=5.728e-07 | max_tolerance_ratio=1.986e-03
+    GPU event: median=37.660 us | p25=37.623 | p75=37.796 | min=37.596 | max=37.980
+    Host + sync: median=75.990 us | p25=75.700 | p75=76.527 | min=75.408 | max=77.745
+  v4_fr: PASS | checked=262144 | failures=0 | max_abs_error=5.775e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=24.881 us | p25=24.802 | p75=25.034 | min=24.748 | max=28.326
+    Host + sync: median=64.187 us | p25=63.678 | p75=65.943 | min=63.079 | max=69.574
+  v4_fk: PASS | checked=262144 | failures=0 | max_abs_error=5.775e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=24.717 us | p25=24.699 | p75=24.721 | min=24.677 | max=24.740
+    Host + sync: median=63.496 us | p25=63.424 | p75=65.282 | min=62.900 | max=66.324
+  v3: PASS | checked=262144 | failures=0 | max_abs_error=5.427e-07 | max_tolerance_ratio=2.161e-03
+    GPU event: median=15.549 us | p25=15.490 | p75=15.678 | min=15.253 | max=16.264
+    Host + sync: median=53.511 us | p25=53.257 | p75=54.096 | min=52.767 | max=55.959
+  v4_sr_u1: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=25.375 us | p25=25.200 | p75=25.678 | min=25.129 | max=26.049
+    Host + sync: median=63.179 us | p25=63.082 | p75=63.427 | min=62.905 | max=64.510
+  v3b256u1: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=25.846 us | p25=25.661 | p75=25.965 | min=25.601 | max=26.153
+    Host + sync: median=65.207 us | p25=64.424 | p75=65.669 | min=63.507 | max=66.240
+  v3b512: PASS | checked=262144 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.006e-03
+    GPU event: median=55.726 us | p25=55.541 | p75=55.800 | min=55.482 | max=56.244
+    Host + sync: median=95.299 us | p25=95.181 | p75=96.923 | min=95.112 | max=98.576
+  v1: PASS | checked=262144 | failures=0 | max_abs_error=5.728e-07 | max_tolerance_ratio=1.986e-03
+    GPU event: median=48.911 us | p25=48.814 | p75=48.998 | min=48.724 | max=49.152
+    Host + sync: median=86.812 us | p25=86.611 | p75=87.368 | min=86.032 | max=100.956
+
+Case 37/42 | N=2048 H=256 | pattern=random
+  CPU reference generated: 524288 values in 1.569 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=524288 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=28.839 us | p25=28.836 | p75=28.946 | min=28.834 | max=29.017
+    Host + sync: median=67.425 us | p25=67.176 | p75=67.729 | min=67.048 | max=70.665
+  v4_sk: PASS | checked=524288 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=28.130 us | p25=27.997 | p75=28.296 | min=27.646 | max=28.457
+    Host + sync: median=66.548 us | p25=65.935 | p75=67.236 | min=65.586 | max=68.368
+  v3b256: PASS | checked=524288 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=46.988 us | p25=46.843 | p75=47.622 | min=46.369 | max=49.751
+    Host + sync: median=84.358 us | p25=80.984 | p75=92.845 | min=79.402 | max=102.135
+  v4_pr: PASS | checked=524288 | failures=0 | max_abs_error=5.921e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=34.844 us | p25=34.665 | p75=34.986 | min=34.652 | max=35.210
+    Host + sync: median=74.183 us | p25=73.634 | p75=75.641 | min=73.116 | max=79.422
+  v4_pk: PASS | checked=524288 | failures=0 | max_abs_error=5.921e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=30.167 us | p25=30.144 | p75=30.613 | min=30.102 | max=31.437
+    Host + sync: median=68.955 us | p25=68.795 | p75=69.882 | min=68.690 | max=70.920
+  v2: PASS | checked=524288 | failures=0 | max_abs_error=5.658e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=47.696 us | p25=47.300 | p75=48.183 | min=46.748 | max=48.323
+    Host + sync: median=100.270 us | p25=99.035 | p75=103.895 | min=98.314 | max=107.045
+  v4_fr: PASS | checked=524288 | failures=0 | max_abs_error=5.921e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=28.091 us | p25=28.084 | p75=28.448 | min=28.078 | max=29.006
+    Host + sync: median=67.499 us | p25=66.890 | p75=68.188 | min=66.389 | max=68.391
+  v4_fk: PASS | checked=524288 | failures=0 | max_abs_error=5.921e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=27.133 us | p25=27.083 | p75=27.187 | min=27.052 | max=27.225
+    Host + sync: median=65.577 us | p25=65.278 | p75=67.266 | min=65.047 | max=68.182
+  v3: PASS | checked=524288 | failures=0 | max_abs_error=5.921e-07 | max_tolerance_ratio=2.112e-03
+    GPU event: median=24.990 us | p25=24.958 | p75=25.714 | min=24.931 | max=25.785
+    Host + sync: median=63.832 us | p25=63.504 | p75=65.402 | min=63.056 | max=69.025
+  v4_sr_u1: PASS | checked=524288 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=28.916 us | p25=28.865 | p75=28.996 | min=28.853 | max=29.225
+    Host + sync: median=67.586 us | p25=67.055 | p75=68.061 | min=66.662 | max=68.981
+  v3b256u1: PASS | checked=524288 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=30.065 us | p25=30.021 | p75=30.196 | min=30.011 | max=30.578
+    Host + sync: median=76.269 us | p25=73.622 | p75=77.865 | min=68.686 | max=79.081
+  v3b512: PASS | checked=524288 | failures=0 | max_abs_error=5.559e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=61.788 us | p25=61.568 | p75=61.820 | min=61.340 | max=61.897
+    Host + sync: median=101.100 us | p25=100.811 | p75=118.904 | min=99.249 | max=129.460
+  v1: PASS | checked=524288 | failures=0 | max_abs_error=5.658e-07 | max_tolerance_ratio=2.072e-03
+    GPU event: median=62.792 us | p25=62.729 | p75=63.007 | min=62.689 | max=63.611
+    Host + sync: median=100.675 us | p25=100.240 | p75=101.068 | min=99.484 | max=101.659
+
+Case 38/42 | N=2048 H=768 | pattern=random
+  CPU reference generated: 1572864 values in 6.322 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=1572864 | failures=0 | max_abs_error=5.617e-07 | max_tolerance_ratio=2.233e-03
+    GPU event: median=68.383 us | p25=68.348 | p75=68.664 | min=68.342 | max=68.828
+    Host + sync: median=107.529 us | p25=107.359 | p75=107.650 | min=107.218 | max=108.150
+  v4_sk: PASS | checked=1572864 | failures=0 | max_abs_error=5.617e-07 | max_tolerance_ratio=2.233e-03
+    GPU event: median=67.696 us | p25=67.586 | p75=67.873 | min=67.503 | max=67.937
+    Host + sync: median=114.972 us | p25=114.684 | p75=115.421 | min=113.882 | max=116.239
+  v3b256: PASS | checked=1572864 | failures=0 | max_abs_error=5.617e-07 | max_tolerance_ratio=2.233e-03
+    GPU event: median=69.020 us | p25=68.773 | p75=69.350 | min=68.451 | max=69.448
+    Host + sync: median=125.575 us | p25=125.095 | p75=127.848 | min=124.813 | max=133.193
+  v4_pr: PASS | checked=1572864 | failures=0 | max_abs_error=5.703e-07 | max_tolerance_ratio=2.242e-03
+    GPU event: median=74.503 us | p25=74.334 | p75=74.610 | min=74.287 | max=74.715
+    Host + sync: median=112.893 us | p25=112.672 | p75=113.608 | min=112.591 | max=115.782
+  v4_pk: PASS | checked=1572864 | failures=0 | max_abs_error=5.703e-07 | max_tolerance_ratio=2.242e-03
+    GPU event: median=67.447 us | p25=67.362 | p75=67.582 | min=67.333 | max=67.764
+    Host + sync: median=105.819 us | p25=105.748 | p75=106.395 | min=105.405 | max=108.043
+  v2: PASS | checked=1572864 | failures=0 | max_abs_error=5.703e-07 | max_tolerance_ratio=2.233e-03
+    GPU event: median=81.879 us | p25=81.561 | p75=81.910 | min=81.324 | max=81.967
+    Host + sync: median=121.344 us | p25=121.206 | p75=122.715 | min=120.167 | max=124.982
+  v4_fr: PASS | checked=1572864 | failures=0 | max_abs_error=5.703e-07 | max_tolerance_ratio=2.242e-03
+    GPU event: median=67.825 us | p25=67.807 | p75=68.000 | min=67.751 | max=68.181
+    Host + sync: median=106.266 us | p25=106.016 | p75=106.548 | min=105.840 | max=108.242
+  v4_fk: PASS | checked=1572864 | failures=0 | max_abs_error=5.703e-07 | max_tolerance_ratio=2.242e-03
+    GPU event: median=66.687 us | p25=66.682 | p75=66.703 | min=66.641 | max=66.821
+    Host + sync: median=114.554 us | p25=113.931 | p75=115.318 | min=105.424 | max=121.878
+  v3: PASS | checked=1572864 | failures=0 | max_abs_error=5.617e-07 | max_tolerance_ratio=2.233e-03
+    GPU event: median=68.547 us | p25=68.442 | p75=68.716 | min=68.393 | max=68.818
+    Host + sync: median=107.159 us | p25=106.774 | p75=108.426 | min=106.295 | max=110.454
+  v4_sr_u1: PASS | checked=1572864 | failures=0 | max_abs_error=5.617e-07 | max_tolerance_ratio=2.233e-03
+    GPU event: median=73.980 us | p25=73.942 | p75=74.058 | min=73.844 | max=74.189
+    Host + sync: median=111.949 us | p25=111.839 | p75=112.211 | min=111.717 | max=114.698
+  v3b256u1: PASS | checked=1572864 | failures=0 | max_abs_error=5.617e-07 | max_tolerance_ratio=2.233e-03
+    GPU event: median=72.249 us | p25=72.193 | p75=72.490 | min=72.129 | max=72.694
+    Host + sync: median=128.178 us | p25=111.909 | p75=129.701 | min=110.707 | max=130.739
+  v3b512: PASS | checked=1572864 | failures=0 | max_abs_error=5.603e-07 | max_tolerance_ratio=2.233e-03
+    GPU event: median=86.993 us | p25=86.954 | p75=87.092 | min=86.938 | max=87.346
+    Host + sync: median=127.320 us | p25=126.825 | p75=128.282 | min=126.335 | max=153.961
+  v1: PASS | checked=1572864 | failures=0 | max_abs_error=5.703e-07 | max_tolerance_ratio=2.233e-03
+    GPU event: median=133.102 us | p25=133.050 | p75=133.338 | min=132.976 | max=133.980
+    Host + sync: median=178.882 us | p25=176.086 | p75=180.222 | min=175.132 | max=184.945
+
+Case 39/42 | N=2048 H=1024 | pattern=random
+  CPU reference generated: 2097152 values in 8.469 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+    GPU event: median=96.620 us | p25=96.568 | p75=96.782 | min=96.485 | max=96.973
+    Host + sync: median=137.885 us | p25=137.275 | p75=138.984 | min=134.403 | max=142.189
+  v4_sk: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+    GPU event: median=88.356 us | p25=88.340 | p75=88.603 | min=88.276 | max=88.684
+    Host + sync: median=126.720 us | p25=126.659 | p75=127.298 | min=126.214 | max=130.134
+  v3b256: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+    GPU event: median=97.770 us | p25=97.566 | p75=97.802 | min=97.330 | max=97.874
+    Host + sync: median=152.975 us | p25=144.865 | p75=159.439 | min=136.557 | max=164.191
+  v4_pr: PASS | checked=2097152 | failures=0 | max_abs_error=6.110e-07 | max_tolerance_ratio=2.045e-03
+    GPU event: median=95.885 us | p25=95.700 | p75=95.959 | min=95.636 | max=96.072
+    Host + sync: median=137.582 us | p25=136.045 | p75=138.141 | min=134.182 | max=144.876
+  v4_pk: PASS | checked=2097152 | failures=0 | max_abs_error=6.110e-07 | max_tolerance_ratio=2.045e-03
+    GPU event: median=88.779 us | p25=88.654 | p75=88.876 | min=88.549 | max=89.012
+    Host + sync: median=129.169 us | p25=128.597 | p75=131.595 | min=127.736 | max=137.150
+  v2: PASS | checked=2097152 | failures=0 | max_abs_error=5.922e-07 | max_tolerance_ratio=2.067e-03
+    GPU event: median=103.939 us | p25=103.934 | p75=103.950 | min=103.892 | max=103.977
+    Host + sync: median=142.948 us | p25=142.607 | p75=144.040 | min=142.295 | max=144.358
+  v4_fr: PASS | checked=2097152 | failures=0 | max_abs_error=6.110e-07 | max_tolerance_ratio=2.045e-03
+    GPU event: median=94.727 us | p25=94.709 | p75=94.840 | min=94.682 | max=95.070
+    Host + sync: median=133.289 us | p25=132.972 | p75=134.488 | min=132.827 | max=135.150
+  v4_fk: PASS | checked=2097152 | failures=0 | max_abs_error=6.110e-07 | max_tolerance_ratio=2.045e-03
+    GPU event: median=87.798 us | p25=87.742 | p75=88.040 | min=87.695 | max=88.123
+    Host + sync: median=126.521 us | p25=126.474 | p75=126.947 | min=125.622 | max=127.219
+  v3: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+    GPU event: median=97.506 us | p25=97.432 | p75=97.602 | min=97.215 | max=97.814
+    Host + sync: median=136.446 us | p25=135.810 | p75=142.689 | min=135.531 | max=154.244
+  v4_sr_u1: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+    GPU event: median=98.077 us | p25=98.062 | p75=98.121 | min=98.038 | max=98.172
+    Host + sync: median=138.689 us | p25=138.264 | p75=139.073 | min=137.464 | max=172.771
+  v3b256u1: PASS | checked=2097152 | failures=0 | max_abs_error=6.708e-07 | max_tolerance_ratio=2.271e-03
+    GPU event: median=96.106 us | p25=96.031 | p75=96.555 | min=95.964 | max=97.198
+    Host + sync: median=135.879 us | p25=134.984 | p75=137.946 | min=134.467 | max=157.474
+  v3b512: PASS | checked=2097152 | failures=0 | max_abs_error=6.078e-07 | max_tolerance_ratio=2.213e-03
+    GPU event: median=97.670 us | p25=97.558 | p75=97.724 | min=97.420 | max=97.795
+    Host + sync: median=137.019 us | p25=136.285 | p75=137.924 | min=135.721 | max=139.079
+  v1: PASS | checked=2097152 | failures=0 | max_abs_error=5.922e-07 | max_tolerance_ratio=2.067e-03
+    GPU event: median=171.971 us | p25=171.958 | p75=172.071 | min=171.909 | max=172.714
+    Host + sync: median=216.228 us | p25=210.740 | p75=222.552 | min=209.997 | max=228.364
+
+Case 40/42 | N=2048 H=4096 | pattern=random
+  CPU reference generated: 8388608 values in 33.268 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=542.702 us | p25=542.462 | p75=542.974 | min=542.243 | max=543.027
+    Host + sync: median=625.984 us | p25=622.660 | p75=634.810 | min=613.248 | max=640.757
+  v4_sk: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=345.468 us | p25=345.266 | p75=345.670 | min=345.174 | max=345.756
+    Host + sync: median=405.195 us | p25=404.762 | p75=411.445 | min=403.755 | max=422.908
+  v3b256: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=563.878 us | p25=563.793 | p75=564.192 | min=563.755 | max=564.221
+    Host + sync: median=629.709 us | p25=620.097 | p75=636.020 | min=611.966 | max=659.512
+  v4_pr: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=559.116 us | p25=559.068 | p75=559.280 | min=558.955 | max=559.355
+    Host + sync: median=646.126 us | p25=639.948 | p75=647.350 | min=610.462 | max=653.914
+  v4_pk: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=346.546 us | p25=346.456 | p75=346.613 | min=346.401 | max=346.993
+    Host + sync: median=415.565 us | p25=402.556 | p75=441.624 | min=390.146 | max=442.018
+  v2: PASS | checked=8388608 | failures=0 | max_abs_error=6.345e-07 | max_tolerance_ratio=2.216e-03
+    GPU event: median=578.972 us | p25=578.612 | p75=579.363 | min=578.574 | max=579.588
+    Host + sync: median=671.846 us | p25=663.198 | p75=674.967 | min=639.769 | max=675.743
+  v4_fr: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=549.723 us | p25=549.295 | p75=549.879 | min=549.120 | max=550.129
+    Host + sync: median=636.381 us | p25=634.630 | p75=642.192 | min=597.099 | max=646.037
+  v4_fk: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=342.286 us | p25=342.195 | p75=342.610 | min=342.153 | max=342.867
+    Host + sync: median=407.185 us | p25=402.551 | p75=419.442 | min=397.629 | max=438.393
+  v3: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=480.060 us | p25=479.909 | p75=480.129 | min=479.730 | max=480.374
+    Host + sync: median=576.174 us | p25=571.221 | p75=576.573 | min=567.306 | max=576.846
+  v4_sr_u1: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=579.822 us | p25=579.690 | p75=579.837 | min=579.454 | max=579.894
+    Host + sync: median=674.399 us | p25=661.069 | p75=675.960 | min=631.427 | max=676.659
+  v3b256u1: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=577.147 us | p25=577.115 | p75=577.340 | min=577.071 | max=577.777
+    Host + sync: median=653.138 us | p25=642.649 | p75=669.065 | min=625.127 | max=674.786
+  v3b512: PASS | checked=8388608 | failures=0 | max_abs_error=6.644e-07 | max_tolerance_ratio=2.157e-03
+    GPU event: median=480.488 us | p25=480.385 | p75=480.528 | min=480.019 | max=480.740
+    Host + sync: median=572.796 us | p25=560.726 | p75=574.501 | min=541.702 | max=575.051
+  v1: PASS | checked=8388608 | failures=0 | max_abs_error=6.345e-07 | max_tolerance_ratio=2.216e-03
+    GPU event: median=715.209 us | p25=715.080 | p75=715.397 | min=714.577 | max=715.429
+    Host + sync: median=785.451 us | p25=784.575 | p75=791.054 | min=766.972 | max=798.194
+
+Case 41/42 | N=2048 H=8192 | pattern=random
+  CPU reference generated: 16777216 values in 80.977 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=16777216 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=1140.235 us | p25=1140.041 | p75=1140.286 | min=1139.908 | max=1140.644
+    Host + sync: median=1231.135 us | p25=1218.390 | p75=1236.446 | min=1204.104 | max=1236.812
+  v4_sk: PASS | checked=16777216 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=776.500 us | p25=776.067 | p75=776.526 | min=775.965 | max=776.774
+    Host + sync: median=872.232 us | p25=854.906 | p75=875.070 | min=837.602 | max=876.312
+  v3b256: PASS | checked=16777216 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=1146.356 us | p25=1146.065 | p75=1146.588 | min=1145.897 | max=1146.675
+    Host + sync: median=1238.948 us | p25=1233.960 | p75=1241.538 | min=1212.503 | max=1284.754
+  v4_pr: PASS | checked=16777216 | failures=0 | max_abs_error=6.838e-07 | max_tolerance_ratio=2.203e-03
+    GPU event: median=1142.353 us | p25=1142.234 | p75=1142.648 | min=1142.119 | max=1143.108
+    Host + sync: median=1234.658 us | p25=1219.274 | p75=1239.558 | min=1196.571 | max=1267.693
+  v4_pk: PASS | checked=16777216 | failures=0 | max_abs_error=6.838e-07 | max_tolerance_ratio=2.203e-03
+    GPU event: median=686.879 us | p25=686.771 | p75=687.226 | min=686.663 | max=687.355
+    Host + sync: median=774.926 us | p25=762.791 | p75=782.471 | min=734.978 | max=783.340
+  v2: PASS | checked=16777216 | failures=0 | max_abs_error=6.574e-07 | max_tolerance_ratio=2.261e-03
+    GPU event: median=1155.602 us | p25=1155.197 | p75=1155.687 | min=1155.092 | max=1155.912
+    Host + sync: median=1236.422 us | p25=1225.080 | p75=1245.041 | min=1207.956 | max=1252.368
+  v4_fr: PASS | checked=16777216 | failures=0 | max_abs_error=6.838e-07 | max_tolerance_ratio=2.203e-03
+    GPU event: median=1132.694 us | p25=1132.517 | p75=1132.897 | min=1132.345 | max=1133.012
+    Host + sync: median=1226.701 us | p25=1219.877 | p75=1231.850 | min=1200.893 | max=1234.347
+  v4_fk: PASS | checked=16777216 | failures=0 | max_abs_error=6.838e-07 | max_tolerance_ratio=2.203e-03
+    GPU event: median=688.933 us | p25=688.785 | p75=689.004 | min=688.173 | max=689.098
+    Host + sync: median=759.916 us | p25=750.448 | p75=772.020 | min=747.308 | max=783.342
+  v3: PASS | checked=16777216 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=1145.897 us | p25=1145.835 | p75=1146.360 | min=1145.754 | max=1146.532
+    Host + sync: median=1237.660 us | p25=1231.026 | p75=1241.016 | min=1223.125 | max=1242.556
+  v4_sr_u1: PASS | checked=16777216 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=1157.590 us | p25=1157.276 | p75=1157.684 | min=1157.029 | max=1157.733
+    Host + sync: median=1232.279 us | p25=1226.788 | p75=1239.702 | min=1217.149 | max=1254.459
+  v3b256u1: PASS | checked=16777216 | failures=0 | max_abs_error=6.125e-07 | max_tolerance_ratio=2.029e-03
+    GPU event: median=1152.464 us | p25=1152.365 | p75=1152.670 | min=1152.025 | max=1153.004
+    Host + sync: median=1249.123 us | p25=1231.806 | p75=1249.577 | min=1222.235 | max=1252.313
+  v3b512: PASS | checked=16777216 | failures=0 | max_abs_error=6.253e-07 | max_tolerance_ratio=2.146e-03
+    GPU event: median=1128.243 us | p25=1127.744 | p75=1128.276 | min=1127.424 | max=1128.298
+    Host + sync: median=1219.967 us | p25=1217.732 | p75=1223.279 | min=1191.262 | max=1225.220
+  v1: PASS | checked=16777216 | failures=0 | max_abs_error=6.574e-07 | max_tolerance_ratio=2.261e-03
+    GPU event: median=1430.405 us | p25=1430.369 | p75=1430.518 | min=1429.903 | max=1430.635
+    Host + sync: median=1507.412 us | p25=1494.158 | p75=1512.769 | min=1487.000 | max=1520.098
+
+Case 42/42 | N=2048 H=16384 | pattern=random
+  CPU reference generated: 33554432 values in 157.193 ms (oracle preparation, not a GPU timing)
+  v4_sr: PASS | checked=33554432 | failures=0 | max_abs_error=6.511e-07 | max_tolerance_ratio=2.202e-03
+    GPU event: median=2338.977 us | p25=2338.858 | p75=2339.279 | min=2338.508 | max=2339.635
+    Host + sync: median=2420.524 us | p25=2415.953 | p75=2428.930 | min=2401.203 | max=2436.819
+  v4_sk: PASS | checked=33554432 | failures=0 | max_abs_error=6.511e-07 | max_tolerance_ratio=2.202e-03
+    GPU event: median=1716.918 us | p25=1714.997 | p75=1719.141 | min=1714.707 | max=1720.095
+    Host + sync: median=1813.336 us | p25=1810.754 | p75=1817.105 | min=1778.204 | max=1854.908
+  v3b256: PASS | checked=33554432 | failures=0 | max_abs_error=6.511e-07 | max_tolerance_ratio=2.202e-03
+    GPU event: median=2320.712 us | p25=2320.595 | p75=2321.030 | min=2320.175 | max=2321.377
+    Host + sync: median=2412.700 us | p25=2410.658 | p75=2415.207 | min=2378.199 | max=2453.258
+  v4_pr: PASS | checked=33554432 | failures=0 | max_abs_error=6.723e-07 | max_tolerance_ratio=2.285e-03
+    GPU event: median=2268.962 us | p25=2268.559 | p75=2269.068 | min=2267.959 | max=2269.109
+    Host + sync: median=2352.393 us | p25=2346.374 | p75=2358.609 | min=2343.243 | max=2410.733
+  v4_pk: PASS | checked=33554432 | failures=0 | max_abs_error=6.723e-07 | max_tolerance_ratio=2.285e-03
+    GPU event: median=1390.057 us | p25=1389.782 | p75=1390.289 | min=1389.363 | max=1390.592
+    Host + sync: median=1474.589 us | p25=1461.992 | p75=1483.492 | min=1451.227 | max=1485.871
+  v2: PASS | checked=33554432 | failures=0 | max_abs_error=7.165e-07 | max_tolerance_ratio=2.263e-03
+    GPU event: median=2344.677 us | p25=2344.593 | p75=2344.770 | min=2344.465 | max=2345.230
+    Host + sync: median=2428.667 us | p25=2421.771 | p75=2435.571 | min=2408.453 | max=2476.114
+  v4_fr: PASS | checked=33554432 | failures=0 | max_abs_error=6.723e-07 | max_tolerance_ratio=2.285e-03
+    GPU event: median=2284.483 us | p25=2284.116 | p75=2284.573 | min=2283.699 | max=2284.645
+    Host + sync: median=2378.268 us | p25=2363.754 | p75=2381.410 | min=2348.224 | max=2409.285
+  v4_fk: PASS | checked=33554432 | failures=0 | max_abs_error=6.723e-07 | max_tolerance_ratio=2.285e-03
+    GPU event: median=1430.930 us | p25=1430.549 | p75=1431.347 | min=1429.813 | max=1431.757
+    Host + sync: median=1518.914 us | p25=1515.235 | p75=1525.835 | min=1494.048 | max=1527.712
+  v3: PASS | checked=33554432 | failures=0 | max_abs_error=6.511e-07 | max_tolerance_ratio=2.202e-03
+    GPU event: median=2320.508 us | p25=2320.384 | p75=2320.594 | min=2320.260 | max=2320.732
+    Host + sync: median=2415.491 us | p25=2407.891 | p75=2417.433 | min=2395.909 | max=2419.027
+  v4_sr_u1: PASS | checked=33554432 | failures=0 | max_abs_error=6.511e-07 | max_tolerance_ratio=2.202e-03
+    GPU event: median=2358.989 us | p25=2358.901 | p75=2359.083 | min=2358.597 | max=2359.262
+    Host + sync: median=2441.525 us | p25=2429.751 | p75=2453.533 | min=2428.210 | max=2456.448
+  v3b256u1: PASS | checked=33554432 | failures=0 | max_abs_error=6.511e-07 | max_tolerance_ratio=2.202e-03
+    GPU event: median=2328.933 us | p25=2328.448 | p75=2329.323 | min=2327.866 | max=2329.641
+    Host + sync: median=2424.847 us | p25=2414.463 | p75=2426.392 | min=2401.291 | max=2428.870
+  v3b512: PASS | checked=33554432 | failures=0 | max_abs_error=6.982e-07 | max_tolerance_ratio=2.209e-03
+    GPU event: median=2304.430 us | p25=2304.282 | p75=2304.983 | min=2303.854 | max=2305.473
+    Host + sync: median=2400.671 us | p25=2392.384 | p75=2401.296 | min=2383.401 | max=2402.163
+  v1: PASS | checked=33554432 | failures=0 | max_abs_error=7.165e-07 | max_tolerance_ratio=2.263e-03
+    GPU event: median=2898.203 us | p25=2898.033 | p75=2898.305 | min=2897.436 | max=2898.581
+    Host + sync: median=2993.236 us | p25=2977.144 | p75=2995.860 | min=2961.846 | max=3016.335
+
+Summary | reference cases=42 | GPU PASS=546 | FAIL=0 | ERROR=0
+Reports: results/gtx1660s-02/benchmark/run9.csv | results/gtx1660s-02/benchmark/run9.csv.trials.csv | results/gtx1660s-02/benchmark/run9.csv.meta.txt

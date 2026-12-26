@@ -1,0 +1,14 @@
+# ninja log v7
+1	938	1795525410525598527	CMakeFiles/ppl_core.dir/src/core.cpp.o	7ea8317c8ab93a6c
+938	958	1795525411467209685	libppl_core.a	e8e60d25c2c2ba36
+2	1842	1795525410530906524	CMakeFiles/ppl_bench.dir/examples/v2_adapter.cu.o	7e3dc15c7b9ff720
+1	2529	1795525410530361491	CMakeFiles/ppl_gpu.dir/src/gpu.cu.o	2cbb930a08fb48bf
+2529	2541	1795525413057832590	libppl_gpu.a	40b4a754d2372225
+1842	2583	1795525412370831093	CMakeFiles/ppl_core_tests.dir/tests/core_tests.cpp.o	1acd9339c7464515
+958	2619	1795525411486584096	CMakeFiles/ppl_bench.dir/home/ppl_project/v2/v2.cu.o	89e40745d1653287
+2	2643	1795525410530674255	CMakeFiles/ppl_bench.dir/src/main.cpp.o	a0f021bc30410c70
+2619	2678	1795525413146326787	ppl_core_tests	2d8155713347371c
+2643	2713	1795525413171879746	ppl_bench	3f758f5db3994c0a
+2583	3992	1795525413111022332	CMakeFiles/ppl_fixture_runner.dir/tests/fixture_adapter.cu.o	e4841195775eb9ca
+2541	4433	1795525413069132629	CMakeFiles/ppl_fixture_runner.dir/src/main.cpp.o	4b465b10471c7357
+4433	4480	1795525414960419953	ppl_fixture_runner	5bbbc8e91a2cdc8c

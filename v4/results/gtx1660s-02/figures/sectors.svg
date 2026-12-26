@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="880" viewBox="0 0 950 880" font-family="system-ui, sans-serif"><title>L1/TEX global memory sectors</title><rect x="0" y="0" width="950" height="880" rx="2" fill="#ffffff"><title></title></rect><text x="24" y="33" font-size="18" fill="#172d40" text-anchor="start" font-weight="650">L1/TEX global memory sectors</text><text x="24" y="59" font-size="13" fill="#52657b" text-anchor="start" font-weight="400">N = 2048   ·   sectors / 32 elements</text>
+<rect x="470" y="47" width="15" height="11" rx="2" fill="#126590"><title></title></rect>
+<text x="492" y="58" font-size="13" fill="#172d40" text-anchor="start" font-weight="400">Load</text>
+<rect x="670" y="47" width="15" height="11" rx="2" fill="#bd581c"><title></title></rect>
+<text x="692" y="58" font-size="13" fill="#172d40" text-anchor="start" font-weight="400">Store</text>
+<text x="22" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 128</text>
+<text x="98" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="116" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Load 20</title></rect>
+<rect x="153.625" y="116" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Store 4</title></rect>
+<text x="338" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="98" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="143" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr Load 20</title></rect>
+<rect x="153.625" y="143" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr Store 4</title></rect>
+<text x="338" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="98" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="170" width="27.375" height="16" rx="1" fill="#126590"><title>v4_sk Load 12</title></rect>
+<rect x="135.375" y="170" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sk Store 4</title></rect>
+<text x="338" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="98" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="197" width="182.5" height="16" rx="1" fill="#126590"><title>v4_pr Load 80</title></rect>
+<rect x="290.5" y="197" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pr Store 16</title></rect>
+<text x="338" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">80.00 / 16.00</text>
+<text x="98" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="224" width="109.5" height="16" rx="1" fill="#126590"><title>v4_pk Load 48</title></rect>
+<rect x="217.5" y="224" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pk Store 16</title></rect>
+<text x="338" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">48.00 / 16.00</text>
+<text x="98" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="251" width="45.625" height="16" rx="1" fill="#126590"><title>v4_fr Load 20</title></rect>
+<rect x="153.625" y="251" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fr Store 4</title></rect>
+<text x="338" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="98" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="278" width="27.375" height="16" rx="1" fill="#126590"><title>v4_fk Load 12</title></rect>
+<rect x="135.375" y="278" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fk Store 4</title></rect>
+<text x="338" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="98" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="305" width="45.625" height="16" rx="1" fill="#126590"><title>v3b256 Load 20</title></rect>
+<rect x="153.625" y="305" width="9.125" height="16" rx="1" fill="#bd581c"><title>v3b256 Store 4</title></rect>
+<text x="338" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="487" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 256</text>
+<text x="563" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="116" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Load 20</title></rect>
+<rect x="618.625" y="116" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Store 4</title></rect>
+<text x="803" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="563" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="143" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr Load 20</title></rect>
+<rect x="618.625" y="143" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr Store 4</title></rect>
+<text x="803" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="563" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="170" width="27.375" height="16" rx="1" fill="#126590"><title>v4_sk Load 12</title></rect>
+<rect x="600.375" y="170" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sk Store 4</title></rect>
+<text x="803" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="563" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="197" width="182.5" height="16" rx="1" fill="#126590"><title>v4_pr Load 80</title></rect>
+<rect x="755.5" y="197" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pr Store 16</title></rect>
+<text x="803" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">80.00 / 16.00</text>
+<text x="563" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="224" width="109.5" height="16" rx="1" fill="#126590"><title>v4_pk Load 48</title></rect>
+<rect x="682.5" y="224" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pk Store 16</title></rect>
+<text x="803" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">48.00 / 16.00</text>
+<text x="563" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="251" width="45.625" height="16" rx="1" fill="#126590"><title>v4_fr Load 20</title></rect>
+<rect x="618.625" y="251" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fr Store 4</title></rect>
+<text x="803" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="563" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="278" width="27.375" height="16" rx="1" fill="#126590"><title>v4_fk Load 12</title></rect>
+<rect x="600.375" y="278" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fk Store 4</title></rect>
+<text x="803" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="563" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="305" width="45.625" height="16" rx="1" fill="#126590"><title>v3b256 Load 20</title></rect>
+<rect x="618.625" y="305" width="9.125" height="16" rx="1" fill="#bd581c"><title>v3b256 Store 4</title></rect>
+<text x="803" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="22" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 1024</text>
+<text x="98" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="378" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Load 20</title></rect>
+<rect x="153.625" y="378" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Store 4</title></rect>
+<text x="338" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="98" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="405" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr Load 20</title></rect>
+<rect x="153.625" y="405" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr Store 4</title></rect>
+<text x="338" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="98" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="432" width="27.375" height="16" rx="1" fill="#126590"><title>v4_sk Load 12</title></rect>
+<rect x="135.375" y="432" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sk Store 4</title></rect>
+<text x="338" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="98" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="459" width="182.5" height="16" rx="1" fill="#126590"><title>v4_pr Load 80</title></rect>
+<rect x="290.5" y="459" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pr Store 16</title></rect>
+<text x="338" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">80.00 / 16.00</text>
+<text x="98" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="486" width="109.5" height="16" rx="1" fill="#126590"><title>v4_pk Load 48</title></rect>
+<rect x="217.5" y="486" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pk Store 16</title></rect>
+<text x="338" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">48.00 / 16.00</text>
+<text x="98" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="513" width="45.625" height="16" rx="1" fill="#126590"><title>v4_fr Load 20</title></rect>
+<rect x="153.625" y="513" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fr Store 4</title></rect>
+<text x="338" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="98" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="540" width="27.375" height="16" rx="1" fill="#126590"><title>v4_fk Load 12</title></rect>
+<rect x="135.375" y="540" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fk Store 4</title></rect>
+<text x="338" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="98" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="567" width="45.625" height="16" rx="1" fill="#126590"><title>v3b256 Load 20</title></rect>
+<rect x="153.625" y="567" width="9.125" height="16" rx="1" fill="#bd581c"><title>v3b256 Store 4</title></rect>
+<text x="338" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="487" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 4096</text>
+<text x="563" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="378" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Load 20</title></rect>
+<rect x="618.625" y="378" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Store 4</title></rect>
+<text x="803" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="563" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="405" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr Load 20</title></rect>
+<rect x="618.625" y="405" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr Store 4</title></rect>
+<text x="803" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="563" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="432" width="27.375" height="16" rx="1" fill="#126590"><title>v4_sk Load 12</title></rect>
+<rect x="600.375" y="432" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sk Store 4</title></rect>
+<text x="803" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="563" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="459" width="182.5" height="16" rx="1" fill="#126590"><title>v4_pr Load 80</title></rect>
+<rect x="755.5" y="459" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pr Store 16</title></rect>
+<text x="803" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">80.00 / 16.00</text>
+<text x="563" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="486" width="109.5" height="16" rx="1" fill="#126590"><title>v4_pk Load 48</title></rect>
+<rect x="682.5" y="486" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pk Store 16</title></rect>
+<text x="803" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">48.00 / 16.00</text>
+<text x="563" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="513" width="45.625" height="16" rx="1" fill="#126590"><title>v4_fr Load 20</title></rect>
+<rect x="618.625" y="513" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fr Store 4</title></rect>
+<text x="803" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="563" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="540" width="27.375" height="16" rx="1" fill="#126590"><title>v4_fk Load 12</title></rect>
+<rect x="600.375" y="540" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fk Store 4</title></rect>
+<text x="803" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="563" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="567" width="45.625" height="16" rx="1" fill="#126590"><title>v3b256 Load 20</title></rect>
+<rect x="618.625" y="567" width="9.125" height="16" rx="1" fill="#bd581c"><title>v3b256 Store 4</title></rect>
+<text x="803" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="22" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 8192</text>
+<text x="98" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="640" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Load 20</title></rect>
+<rect x="153.625" y="640" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Store 4</title></rect>
+<text x="338" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="98" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="667" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr Load 20</title></rect>
+<rect x="153.625" y="667" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr Store 4</title></rect>
+<text x="338" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="98" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="694" width="27.375" height="16" rx="1" fill="#126590"><title>v4_sk Load 12</title></rect>
+<rect x="135.375" y="694" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sk Store 4</title></rect>
+<text x="338" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="98" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="721" width="182.5" height="16" rx="1" fill="#126590"><title>v4_pr Load 80</title></rect>
+<rect x="290.5" y="721" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pr Store 16</title></rect>
+<text x="338" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">80.00 / 16.00</text>
+<text x="98" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="748" width="109.5" height="16" rx="1" fill="#126590"><title>v4_pk Load 48</title></rect>
+<rect x="217.5" y="748" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pk Store 16</title></rect>
+<text x="338" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">48.00 / 16.00</text>
+<text x="98" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="775" width="45.625" height="16" rx="1" fill="#126590"><title>v4_fr Load 20</title></rect>
+<rect x="153.625" y="775" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fr Store 4</title></rect>
+<text x="338" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="98" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="802" width="27.375" height="16" rx="1" fill="#126590"><title>v4_fk Load 12</title></rect>
+<rect x="135.375" y="802" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fk Store 4</title></rect>
+<text x="338" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="98" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="829" width="45.625" height="16" rx="1" fill="#126590"><title>v3b256 Load 20</title></rect>
+<rect x="153.625" y="829" width="9.125" height="16" rx="1" fill="#bd581c"><title>v3b256 Store 4</title></rect>
+<text x="338" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="487" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 16384</text>
+<text x="563" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="640" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Load 20</title></rect>
+<rect x="618.625" y="640" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Store 4</title></rect>
+<text x="803" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="563" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="667" width="45.625" height="16" rx="1" fill="#126590"><title>v4_sr Load 20</title></rect>
+<rect x="618.625" y="667" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sr Store 4</title></rect>
+<text x="803" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="563" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="694" width="27.375" height="16" rx="1" fill="#126590"><title>v4_sk Load 12</title></rect>
+<rect x="600.375" y="694" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_sk Store 4</title></rect>
+<text x="803" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="563" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="721" width="182.5" height="16" rx="1" fill="#126590"><title>v4_pr Load 80</title></rect>
+<rect x="755.5" y="721" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pr Store 16</title></rect>
+<text x="803" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">80.00 / 16.00</text>
+<text x="563" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="748" width="109.5" height="16" rx="1" fill="#126590"><title>v4_pk Load 48</title></rect>
+<rect x="682.5" y="748" width="36.5" height="16" rx="1" fill="#bd581c"><title>v4_pk Store 16</title></rect>
+<text x="803" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">48.00 / 16.00</text>
+<text x="563" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="775" width="45.625" height="16" rx="1" fill="#126590"><title>v4_fr Load 20</title></rect>
+<rect x="618.625" y="775" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fr Store 4</title></rect>
+<text x="803" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text>
+<text x="563" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="802" width="27.375" height="16" rx="1" fill="#126590"><title>v4_fk Load 12</title></rect>
+<rect x="600.375" y="802" width="9.125" height="16" rx="1" fill="#bd581c"><title>v4_fk Store 4</title></rect>
+<text x="803" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">12.00 / 4.00</text>
+<text x="563" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="829" width="45.625" height="16" rx="1" fill="#126590"><title>v3b256 Load 20</title></rect>
+<rect x="618.625" y="829" width="9.125" height="16" rx="1" fill="#bd581c"><title>v3b256 Store 4</title></rect>
+<text x="803" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">20.00 / 4.00</text></svg>

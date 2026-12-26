@@ -1,0 +1,872 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1026" height="704" viewBox="0 0 1026 704" font-family="'PingFang TC','Noto Sans CJK TC','Microsoft JhengHei',system-ui,sans-serif">
+<style>.pt:hover > *:last-child{stroke:#191919;stroke-width:2}</style>
+<rect width="1026" height="704" fill="#ffffff"/>
+<text x="70" y="32" font-size="17" font-weight="600" fill="#191919">各設定的 GPU 時間隨 H 的變化（每個 N 一張圖）</text>
+<text x="70" y="54" font-size="12" fill="#666666">兩軸皆為 log 尺度，所有小圖共用縱軸範圍。越低越快。灰色虛線是 V2，供參考。w4 與 w8 的線幾乎完全重疊。</text>
+<line x1="70" x2="92" y1="92" y2="92" stroke="#257de0" stroke-width="2"/>
+<circle cx="81.0" cy="92.0" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="100" y="96" font-size="12" fill="#191919">w4（warp-per-row，4 列／block）</text>
+<line x1="330.15999999999997" x2="352.15999999999997" y1="92" y2="92" stroke="#f47230" stroke-width="2"/>
+<rect x="337.6" y="88.4" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<text x="360.15999999999997" y="96" font-size="12" fill="#191919">w8（warp-per-row，8 列／block）</text>
+<line x1="590.3199999999999" x2="612.3199999999999" y1="92" y2="92" stroke="#00b894" stroke-width="2"/>
+<polygon points="601.3,86.5 606.8,96.4 595.9,96.4" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/>
+<text x="620.3199999999999" y="96" font-size="12" fill="#191919">b128（block-per-row）</text>
+<line x1="786.6399999999999" x2="808.6399999999999" y1="92" y2="92" stroke="#f2a600" stroke-width="2"/>
+<polygon points="797.6,86.3 803.3,92.0 797.6,97.7 792.0,92.0" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/>
+<text x="816.6399999999999" y="96" font-size="12" fill="#191919">b256（block-per-row）</text>
+<line x1="70" x2="92" y1="114" y2="114" stroke="#ee7fac" stroke-width="2"/>
+<polygon points="81.0,119.5 86.5,109.6 75.5,109.6" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/>
+<text x="100" y="118" font-size="12" fill="#191919">b512（block-per-row）</text>
+<line x1="266.32" x2="288.32" y1="114" y2="114" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="296.32" y="118" font-size="12" fill="#191919">V2（參考）</text>
+<text x="70" y="152" font-size="13" font-weight="600" fill="#191919">N = 1</text>
+<line x1="70" x2="338" y1="354.0" y2="354.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="358.0" font-size="11" fill="#666666" text-anchor="end">5</text>
+<line x1="70" x2="338" y1="334.9" y2="334.9" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="338.9" font-size="11" fill="#666666" text-anchor="end">10</text>
+<line x1="70" x2="338" y1="315.9" y2="315.9" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="319.9" font-size="11" fill="#666666" text-anchor="end">20</text>
+<line x1="70" x2="338" y1="290.7" y2="290.7" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="294.7" font-size="11" fill="#666666" text-anchor="end">50</text>
+<line x1="70" x2="338" y1="271.6" y2="271.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="275.6" font-size="11" fill="#666666" text-anchor="end">100</text>
+<line x1="70" x2="338" y1="252.5" y2="252.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="256.5" font-size="11" fill="#666666" text-anchor="end">200</text>
+<line x1="70" x2="338" y1="227.3" y2="227.3" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="231.3" font-size="11" fill="#666666" text-anchor="end">500</text>
+<line x1="70" x2="338" y1="208.3" y2="208.3" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="212.3" font-size="11" fill="#666666" text-anchor="end">1000</text>
+<line x1="70" x2="338" y1="189.2" y2="189.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="193.2" font-size="11" fill="#666666" text-anchor="end">2000</text>
+<line x1="70" x2="338" y1="164.0" y2="164.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="168.0" font-size="11" fill="#666666" text-anchor="end">5000</text>
+<line x1="70" x2="338" y1="354" y2="354" stroke="#b3b3b3" stroke-width="1"/>
+<line x1="70.0" x2="70.0" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="70.0" y="371" font-size="10.5" fill="#666666" text-anchor="middle">128</text>
+<line x1="108.3" x2="108.3" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="108.3" y="371" font-size="10.5" fill="#666666" text-anchor="middle">256</text>
+<line x1="169.0" x2="169.0" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="171.0" y="371" font-size="10.5" fill="#666666" text-anchor="end">768</text>
+<line x1="184.9" x2="184.9" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="182.9" y="371" font-size="10.5" fill="#666666" text-anchor="start">1k</text>
+<line x1="261.4" x2="261.4" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="261.4" y="371" font-size="10.5" fill="#666666" text-anchor="middle">4k</text>
+<line x1="299.7" x2="299.7" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="299.7" y="371" font-size="10.5" fill="#666666" text-anchor="middle">8k</text>
+<line x1="338.0" x2="338.0" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="338.0" y="371" font-size="10.5" fill="#666666" text-anchor="middle">16k</text>
+<text x="22" y="259.0" font-size="11" fill="#666666" text-anchor="middle" transform="rotate(-90 22 259.0)">GPU 時間（µs）</text>
+<polyline points="70.0,348.2 108.3,342.6 169.0,341.9 184.9,341.0 261.4,334.0 299.7,327.7 338.0,313.1" fill="none" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="5 3"/>
+<polyline points="70.0,346.7 108.3,345.5 169.0,335.0 184.9,332.8 261.4,310.7 299.7,292.2 338.0,273.9" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70.0,347.5 108.3,343.9 169.0,335.2 184.9,333.2 261.4,310.7 299.7,292.2 338.0,273.9" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70.0,349.3 108.3,345.0 169.0,341.5 184.9,341.0 261.4,332.1 299.7,321.2 338.0,306.7" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70.0,347.2 108.3,347.3 169.0,342.1 184.9,341.8 261.4,337.4 299.7,331.2 338.0,320.5" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70.0,348.6 108.3,342.9 169.0,342.2 184.9,342.0 261.4,338.7 299.7,337.1 338.0,333.5" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round"/>
+<g class="pt"><title>N=1  H=128
+v3w4: 6.52 µs（最快 v3b128 5.93 µs，慢 1.10 倍）
+V2: 6.18 µs</title><circle cx="70.0" cy="346.7" r="9" fill="transparent"/><circle cx="70.0" cy="346.7" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=256
+v3w4: 6.82 µs（最快 v3b256 6.37 µs，慢 1.07 倍）
+V2: 7.58 µs</title><circle cx="108.3" cy="345.5" r="9" fill="transparent"/><circle cx="108.3" cy="345.5" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=768
+v3w4: 9.99 µs（最快 v3b512 7.68 µs，慢 1.30 倍）
+V2: 7.76 µs</title><circle cx="169.0" cy="335.0" r="9" fill="transparent"/><circle cx="169.0" cy="335.0" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=1024
+v3w4: 10.80 µs（最快 v3b512 7.72 µs，慢 1.40 倍）
+V2: 8.02 µs</title><circle cx="184.9" cy="332.8" r="9" fill="transparent"/><circle cx="184.9" cy="332.8" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=4096
+v3w4: 24.15 µs（最快 v3b512 8.72 µs，慢 2.77 倍）
+V2: 10.34 µs</title><circle cx="261.4" cy="310.7" r="9" fill="transparent"/><circle cx="261.4" cy="310.7" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=8192
+v3w4: 47.37 µs（最快 v3b512 9.26 µs，慢 5.12 倍）
+V2: 13.00 µs</title><circle cx="299.7" cy="292.2" r="9" fill="transparent"/><circle cx="299.7" cy="292.2" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=16384
+v3w4: 92.02 µs（最快 v3b512 10.53 µs，慢 8.74 倍）
+V2: 22.10 µs</title><circle cx="338.0" cy="273.9" r="9" fill="transparent"/><circle cx="338.0" cy="273.9" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=128
+v3w8: 6.33 µs（最快 v3b128 5.93 µs，慢 1.07 倍）
+V2: 6.18 µs</title><circle cx="70.0" cy="347.5" r="9" fill="transparent"/><rect x="66.4" y="344.0" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=256
+v3w8: 7.21 µs（最快 v3b256 6.37 µs，慢 1.13 倍）
+V2: 7.58 µs</title><circle cx="108.3" cy="343.9" r="9" fill="transparent"/><rect x="104.7" y="340.4" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=768
+v3w8: 9.89 µs（最快 v3b512 7.68 µs，慢 1.29 倍）
+V2: 7.76 µs</title><circle cx="169.0" cy="335.2" r="9" fill="transparent"/><rect x="165.4" y="331.7" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=1024
+v3w8: 10.66 µs（最快 v3b512 7.72 µs，慢 1.38 倍）
+V2: 8.02 µs</title><circle cx="184.9" cy="333.2" r="9" fill="transparent"/><rect x="181.3" y="329.6" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=4096
+v3w8: 24.14 µs（最快 v3b512 8.72 µs，慢 2.77 倍）
+V2: 10.34 µs</title><circle cx="261.4" cy="310.7" r="9" fill="transparent"/><rect x="257.9" y="307.1" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=8192
+v3w8: 47.33 µs（最快 v3b512 9.26 µs，慢 5.11 倍）
+V2: 13.00 µs</title><circle cx="299.7" cy="292.2" r="9" fill="transparent"/><rect x="296.1" y="288.6" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=16384
+v3w8: 92.01 µs（最快 v3b512 10.53 µs，慢 8.74 倍）
+V2: 22.10 µs</title><circle cx="338.0" cy="273.9" r="9" fill="transparent"/><rect x="334.4" y="270.3" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=128
+v3b128: 5.93 µs（最快）
+V2: 6.18 µs</title><circle cx="70.0" cy="349.3" r="9" fill="transparent"/><polygon points="70.0,343.8 75.5,353.7 64.5,353.7" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=256
+v3b128: 6.93 µs（最快 v3b256 6.37 µs，慢 1.09 倍）
+V2: 7.58 µs</title><circle cx="108.3" cy="345.0" r="9" fill="transparent"/><polygon points="108.3,339.6 113.7,349.4 102.8,349.4" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=768
+v3b128: 7.86 µs（最快 v3b512 7.68 µs，慢 1.02 倍）
+V2: 7.76 µs</title><circle cx="169.0" cy="341.5" r="9" fill="transparent"/><polygon points="169.0,336.1 174.4,345.9 163.5,345.9" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=1024
+v3b128: 8.01 µs（最快 v3b512 7.72 µs，慢 1.04 倍）
+V2: 8.02 µs</title><circle cx="184.9" cy="341.0" r="9" fill="transparent"/><polygon points="184.9,335.6 190.3,345.4 179.4,345.4" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=4096
+v3b128: 11.08 µs（最快 v3b512 8.72 µs，慢 1.27 倍）
+V2: 10.34 µs</title><circle cx="261.4" cy="332.1" r="9" fill="transparent"/><polygon points="261.4,326.7 266.9,336.5 256.0,336.5" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=8192
+v3b128: 16.45 µs（最快 v3b512 9.26 µs，慢 1.78 倍）
+V2: 13.00 µs</title><circle cx="299.7" cy="321.2" r="9" fill="transparent"/><polygon points="299.7,315.8 305.2,325.6 294.3,325.6" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=16384
+v3b128: 27.88 µs（最快 v3b512 10.53 µs，慢 2.65 倍）
+V2: 22.10 µs</title><circle cx="338.0" cy="306.7" r="9" fill="transparent"/><polygon points="338.0,301.3 343.5,311.1 332.5,311.1" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=128
+v3b256: 6.41 µs（最快 v3b128 5.93 µs，慢 1.08 倍）
+V2: 6.18 µs</title><circle cx="70.0" cy="347.2" r="9" fill="transparent"/><polygon points="70.0,341.5 75.7,347.2 70.0,352.8 64.3,347.2" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=256
+v3b256: 6.37 µs（最快）
+V2: 7.58 µs</title><circle cx="108.3" cy="347.3" r="9" fill="transparent"/><polygon points="108.3,341.7 114.0,347.3 108.3,353.0 102.6,347.3" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=768
+v3b256: 7.70 µs（最快 v3b512 7.68 µs，慢 1.00 倍）
+V2: 7.76 µs</title><circle cx="169.0" cy="342.1" r="9" fill="transparent"/><polygon points="169.0,336.5 174.6,342.1 169.0,347.8 163.3,342.1" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=1024
+v3b256: 7.78 µs（最快 v3b512 7.72 µs，慢 1.01 倍）
+V2: 8.02 µs</title><circle cx="184.9" cy="341.8" r="9" fill="transparent"/><polygon points="184.9,336.2 190.5,341.8 184.9,347.5 179.2,341.8" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=4096
+v3b256: 9.13 µs（最快 v3b512 8.72 µs，慢 1.05 倍）
+V2: 10.34 µs</title><circle cx="261.4" cy="337.4" r="9" fill="transparent"/><polygon points="261.4,331.8 267.1,337.4 261.4,343.1 255.8,337.4" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=8192
+v3b256: 11.44 µs（最快 v3b512 9.26 µs，慢 1.24 倍）
+V2: 13.00 µs</title><circle cx="299.7" cy="331.2" r="9" fill="transparent"/><polygon points="299.7,325.6 305.4,331.2 299.7,336.9 294.0,331.2" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=16384
+v3b256: 16.88 µs（最快 v3b512 10.53 µs，慢 1.60 倍）
+V2: 22.10 µs</title><circle cx="338.0" cy="320.5" r="9" fill="transparent"/><polygon points="338.0,314.9 343.7,320.5 338.0,326.2 332.3,320.5" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=128
+v3b512: 6.08 µs（最快 v3b128 5.93 µs，慢 1.02 倍）
+V2: 6.18 µs</title><circle cx="70.0" cy="348.6" r="9" fill="transparent"/><polygon points="70.0,354.1 75.5,344.3 64.5,344.3" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=256
+v3b512: 7.47 µs（最快 v3b256 6.37 µs，慢 1.17 倍）
+V2: 7.58 µs</title><circle cx="108.3" cy="342.9" r="9" fill="transparent"/><polygon points="108.3,348.4 113.7,338.6 102.8,338.6" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=768
+v3b512: 7.68 µs（最快）
+V2: 7.76 µs</title><circle cx="169.0" cy="342.2" r="9" fill="transparent"/><polygon points="169.0,347.6 174.4,337.8 163.5,337.8" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=1024
+v3b512: 7.72 µs（最快）
+V2: 8.02 µs</title><circle cx="184.9" cy="342.0" r="9" fill="transparent"/><polygon points="184.9,347.5 190.3,337.7 179.4,337.7" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=4096
+v3b512: 8.72 µs（最快）
+V2: 10.34 µs</title><circle cx="261.4" cy="338.7" r="9" fill="transparent"/><polygon points="261.4,344.2 266.9,334.3 256.0,334.3" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=8192
+v3b512: 9.26 µs（最快）
+V2: 13.00 µs</title><circle cx="299.7" cy="337.1" r="9" fill="transparent"/><polygon points="299.7,342.5 305.2,332.7 294.3,332.7" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=1  H=16384
+v3b512: 10.53 µs（最快）
+V2: 22.10 µs</title><circle cx="338.0" cy="333.5" r="9" fill="transparent"/><polygon points="338.0,339.0 343.5,329.2 332.5,329.2" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<text x="400" y="152" font-size="13" font-weight="600" fill="#191919">N = 8</text>
+<line x1="400" x2="668" y1="354.0" y2="354.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="334.9" y2="334.9" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="315.9" y2="315.9" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="290.7" y2="290.7" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="271.6" y2="271.6" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="252.5" y2="252.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="227.3" y2="227.3" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="208.3" y2="208.3" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="189.2" y2="189.2" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="164.0" y2="164.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="354" y2="354" stroke="#b3b3b3" stroke-width="1"/>
+<line x1="400.0" x2="400.0" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="400.0" y="371" font-size="10.5" fill="#666666" text-anchor="middle">128</text>
+<line x1="438.3" x2="438.3" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="438.3" y="371" font-size="10.5" fill="#666666" text-anchor="middle">256</text>
+<line x1="499.0" x2="499.0" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="501.0" y="371" font-size="10.5" fill="#666666" text-anchor="end">768</text>
+<line x1="514.9" x2="514.9" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="512.9" y="371" font-size="10.5" fill="#666666" text-anchor="start">1k</text>
+<line x1="591.4" x2="591.4" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="591.4" y="371" font-size="10.5" fill="#666666" text-anchor="middle">4k</text>
+<line x1="629.7" x2="629.7" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="629.7" y="371" font-size="10.5" fill="#666666" text-anchor="middle">8k</text>
+<line x1="668.0" x2="668.0" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="668.0" y="371" font-size="10.5" fill="#666666" text-anchor="middle">16k</text>
+<polyline points="400.0,347.4 438.3,347.8 499.0,346.7 514.9,345.8 591.4,335.6 629.7,327.9 668.0,304.7" fill="none" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="5 3"/>
+<polyline points="400.0,348.1 438.3,345.6 499.0,337.0 514.9,335.0 591.4,308.0 629.7,290.3 668.0,260.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,347.4 438.3,346.6 499.0,336.5 514.9,335.5 591.4,307.4 629.7,290.5 668.0,258.8" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,349.5 438.3,348.8 499.0,345.2 514.9,344.4 591.4,334.6 629.7,320.6 668.0,297.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,349.0 438.3,348.7 499.0,347.4 514.9,345.8 591.4,340.4 629.7,334.7 668.0,311.3" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,348.6 438.3,348.3 499.0,348.0 514.9,346.6 591.4,343.8 629.7,337.5 668.0,321.7" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round"/>
+<g class="pt"><title>N=8  H=128
+v3w4: 6.21 µs（最快 v3b128 5.90 µs，慢 1.05 倍）
+V2: 6.35 µs</title><circle cx="400.0" cy="348.1" r="9" fill="transparent"/><circle cx="400.0" cy="348.1" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=256
+v3w4: 6.80 µs（最快 v3b128 6.05 µs，慢 1.12 倍）
+V2: 6.27 µs</title><circle cx="438.3" cy="345.6" r="9" fill="transparent"/><circle cx="438.3" cy="345.6" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=768
+v3w4: 9.26 µs（最快 v3b512 6.23 µs，慢 1.49 倍）
+V2: 6.53 µs</title><circle cx="499.0" cy="337.0" r="9" fill="transparent"/><circle cx="499.0" cy="337.0" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=1024
+v3w4: 9.99 µs（最快 v3b512 6.53 µs，慢 1.53 倍）
+V2: 6.73 µs</title><circle cx="514.9" cy="335.0" r="9" fill="transparent"/><circle cx="514.9" cy="335.0" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=4096
+v3w4: 26.61 µs（最快 v3b512 7.25 µs，慢 3.67 倍）
+V2: 9.78 µs</title><circle cx="591.4" cy="308.0" r="9" fill="transparent"/><circle cx="591.4" cy="308.0" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=8192
+v3w4: 50.63 µs（最快 v3b512 9.09 µs，慢 5.57 倍）
+V2: 12.93 µs</title><circle cx="629.7" cy="290.3" r="9" fill="transparent"/><circle cx="629.7" cy="290.3" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=16384
+v3w4: 147.93 µs（最快 v3b512 16.17 µs，慢 9.15 倍）
+V2: 29.99 µs</title><circle cx="668.0" cy="260.8" r="9" fill="transparent"/><circle cx="668.0" cy="260.8" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=128
+v3w8: 6.37 µs（最快 v3b128 5.90 µs，慢 1.08 倍）
+V2: 6.35 µs</title><circle cx="400.0" cy="347.4" r="9" fill="transparent"/><rect x="396.4" y="343.8" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=256
+v3w8: 6.54 µs（最快 v3b128 6.05 µs，慢 1.08 倍）
+V2: 6.27 µs</title><circle cx="438.3" cy="346.6" r="9" fill="transparent"/><rect x="434.7" y="343.0" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=768
+v3w8: 9.45 µs（最快 v3b512 6.23 µs，慢 1.52 倍）
+V2: 6.53 µs</title><circle cx="499.0" cy="336.5" r="9" fill="transparent"/><rect x="495.4" y="332.9" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=1024
+v3w8: 9.80 µs（最快 v3b512 6.53 µs，慢 1.50 倍）
+V2: 6.73 µs</title><circle cx="514.9" cy="335.5" r="9" fill="transparent"/><rect x="511.3" y="331.9" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=4096
+v3w8: 27.20 µs（最快 v3b512 7.25 µs，慢 3.75 倍）
+V2: 9.78 µs</title><circle cx="591.4" cy="307.4" r="9" fill="transparent"/><rect x="587.9" y="303.8" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=8192
+v3w8: 50.25 µs（最快 v3b512 9.09 µs，慢 5.53 倍）
+V2: 12.93 µs</title><circle cx="629.7" cy="290.5" r="9" fill="transparent"/><rect x="626.1" y="287.0" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=16384
+v3w8: 159.46 µs（最快 v3b512 16.17 µs，慢 9.86 倍）
+V2: 29.99 µs</title><circle cx="668.0" cy="258.8" r="9" fill="transparent"/><rect x="664.4" y="255.2" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=128
+v3b128: 5.90 µs（最快）
+V2: 6.35 µs</title><circle cx="400.0" cy="349.5" r="9" fill="transparent"/><polygon points="400.0,344.0 405.5,353.8 394.5,353.8" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=256
+v3b128: 6.05 µs（最快）
+V2: 6.27 µs</title><circle cx="438.3" cy="348.8" r="9" fill="transparent"/><polygon points="438.3,343.3 443.7,353.1 432.8,353.1" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=768
+v3b128: 6.88 µs（最快 v3b512 6.23 µs，慢 1.10 倍）
+V2: 6.53 µs</title><circle cx="499.0" cy="345.2" r="9" fill="transparent"/><polygon points="499.0,339.8 504.4,349.6 493.5,349.6" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=1024
+v3b128: 7.09 µs（最快 v3b512 6.53 µs，慢 1.08 倍）
+V2: 6.73 µs</title><circle cx="514.9" cy="344.4" r="9" fill="transparent"/><polygon points="514.9,338.9 520.3,348.8 509.4,348.8" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=4096
+v3b128: 10.11 µs（最快 v3b512 7.25 µs，慢 1.39 倍）
+V2: 9.78 µs</title><circle cx="591.4" cy="334.6" r="9" fill="transparent"/><polygon points="591.4,329.2 596.9,339.0 586.0,339.0" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=8192
+v3b128: 16.81 µs（最快 v3b512 9.09 µs，慢 1.85 倍）
+V2: 12.93 µs</title><circle cx="629.7" cy="320.6" r="9" fill="transparent"/><polygon points="629.7,315.2 635.2,325.0 624.3,325.0" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=16384
+v3b128: 39.04 µs（最快 v3b512 16.17 µs，慢 2.41 倍）
+V2: 29.99 µs</title><circle cx="668.0" cy="297.5" r="9" fill="transparent"/><polygon points="668.0,292.0 673.5,301.8 662.5,301.8" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=128
+v3b256: 6.00 µs（最快 v3b128 5.90 µs，慢 1.02 倍）
+V2: 6.35 µs</title><circle cx="400.0" cy="349.0" r="9" fill="transparent"/><polygon points="400.0,343.3 405.7,349.0 400.0,354.7 394.3,349.0" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=256
+v3b256: 6.06 µs（最快 v3b128 6.05 µs，慢 1.00 倍）
+V2: 6.27 µs</title><circle cx="438.3" cy="348.7" r="9" fill="transparent"/><polygon points="438.3,343.0 444.0,348.7 438.3,354.4 432.6,348.7" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=768
+v3b256: 6.35 µs（最快 v3b512 6.23 µs，慢 1.02 倍）
+V2: 6.53 µs</title><circle cx="499.0" cy="347.4" r="9" fill="transparent"/><polygon points="499.0,341.8 504.6,347.4 499.0,353.1 493.3,347.4" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=1024
+v3b256: 6.74 µs（最快 v3b512 6.53 µs，慢 1.03 倍）
+V2: 6.73 µs</title><circle cx="514.9" cy="345.8" r="9" fill="transparent"/><polygon points="514.9,340.1 520.5,345.8 514.9,351.5 509.2,345.8" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=4096
+v3b256: 8.21 µs（最快 v3b512 7.25 µs，慢 1.13 倍）
+V2: 9.78 µs</title><circle cx="591.4" cy="340.4" r="9" fill="transparent"/><polygon points="591.4,334.7 597.1,340.4 591.4,346.0 585.8,340.4" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=8192
+v3b256: 10.10 µs（最快 v3b512 9.09 µs，慢 1.11 倍）
+V2: 12.93 µs</title><circle cx="629.7" cy="334.7" r="9" fill="transparent"/><polygon points="629.7,329.0 635.4,334.7 629.7,340.3 624.0,334.7" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=16384
+v3b256: 23.62 µs（最快 v3b512 16.17 µs，慢 1.46 倍）
+V2: 29.99 µs</title><circle cx="668.0" cy="311.3" r="9" fill="transparent"/><polygon points="668.0,305.6 673.7,311.3 668.0,317.0 662.3,311.3" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=128
+v3b512: 6.09 µs（最快 v3b128 5.90 µs，慢 1.03 倍）
+V2: 6.35 µs</title><circle cx="400.0" cy="348.6" r="9" fill="transparent"/><polygon points="400.0,354.0 405.5,344.2 394.5,344.2" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=256
+v3b512: 6.15 µs（最快 v3b128 6.05 µs，慢 1.02 倍）
+V2: 6.27 µs</title><circle cx="438.3" cy="348.3" r="9" fill="transparent"/><polygon points="438.3,353.8 443.7,344.0 432.8,344.0" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=768
+v3b512: 6.23 µs（最快）
+V2: 6.53 µs</title><circle cx="499.0" cy="348.0" r="9" fill="transparent"/><polygon points="499.0,353.4 504.4,343.6 493.5,343.6" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=1024
+v3b512: 6.53 µs（最快）
+V2: 6.73 µs</title><circle cx="514.9" cy="346.6" r="9" fill="transparent"/><polygon points="514.9,352.1 520.3,342.3 509.4,342.3" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=4096
+v3b512: 7.25 µs（最快）
+V2: 9.78 µs</title><circle cx="591.4" cy="343.8" r="9" fill="transparent"/><polygon points="591.4,349.3 596.9,339.4 586.0,339.4" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=8192
+v3b512: 9.09 µs（最快）
+V2: 12.93 µs</title><circle cx="629.7" cy="337.5" r="9" fill="transparent"/><polygon points="629.7,343.0 635.2,333.2 624.3,333.2" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=8  H=16384
+v3b512: 16.17 µs（最快）
+V2: 29.99 µs</title><circle cx="668.0" cy="321.7" r="9" fill="transparent"/><polygon points="668.0,327.2 673.5,317.4 662.5,317.4" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<text x="730" y="152" font-size="13" font-weight="600" fill="#191919">N = 32</text>
+<line x1="730" x2="998" y1="354.0" y2="354.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="334.9" y2="334.9" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="315.9" y2="315.9" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="290.7" y2="290.7" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="271.6" y2="271.6" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="252.5" y2="252.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="227.3" y2="227.3" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="208.3" y2="208.3" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="189.2" y2="189.2" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="164.0" y2="164.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="354" y2="354" stroke="#b3b3b3" stroke-width="1"/>
+<line x1="730.0" x2="730.0" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="730.0" y="371" font-size="10.5" fill="#666666" text-anchor="middle">128</text>
+<line x1="768.3" x2="768.3" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="768.3" y="371" font-size="10.5" fill="#666666" text-anchor="middle">256</text>
+<line x1="829.0" x2="829.0" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="831.0" y="371" font-size="10.5" fill="#666666" text-anchor="end">768</text>
+<line x1="844.9" x2="844.9" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="842.9" y="371" font-size="10.5" fill="#666666" text-anchor="start">1k</text>
+<line x1="921.4" x2="921.4" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="921.4" y="371" font-size="10.5" fill="#666666" text-anchor="middle">4k</text>
+<line x1="959.7" x2="959.7" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="959.7" y="371" font-size="10.5" fill="#666666" text-anchor="middle">8k</text>
+<line x1="998.0" x2="998.0" y1="354" y2="358" stroke="#b3b3b3"/>
+<text x="998.0" y="371" font-size="10.5" fill="#666666" text-anchor="middle">16k</text>
+<polyline points="730.0,347.4 768.3,346.7 829.0,345.6 844.9,345.3 921.4,334.2 959.7,304.8 998.0,287.9" fill="none" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="5 3"/>
+<polyline points="730.0,347.6 768.3,345.4 829.0,337.2 844.9,334.0 921.4,299.7 959.7,270.7 998.0,252.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,348.3 768.3,346.4 829.0,336.4 844.9,335.4 921.4,298.4 959.7,269.9 998.0,252.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,349.0 768.3,348.1 829.0,345.6 844.9,343.8 921.4,334.3 959.7,300.5 998.0,282.7" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,348.6 768.3,347.7 829.0,346.1 844.9,345.3 921.4,336.0 959.7,309.2 998.0,292.7" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,348.5 768.3,347.9 829.0,346.5 844.9,346.1 921.4,336.8 959.7,313.5 998.0,297.0" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round"/>
+<g class="pt"><title>N=32  H=128
+v3w4: 6.32 µs（最快 v3b128 6.00 µs，慢 1.05 倍）
+V2: 6.35 µs</title><circle cx="730.0" cy="347.6" r="9" fill="transparent"/><circle cx="730.0" cy="347.6" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=256
+v3w4: 6.84 µs（最快 v3b128 6.21 µs，慢 1.10 倍）
+V2: 6.51 µs</title><circle cx="768.3" cy="345.4" r="9" fill="transparent"/><circle cx="768.3" cy="345.4" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=768
+v3w4: 9.20 µs（最快 v3b512 6.56 µs，慢 1.40 倍）
+V2: 6.78 µs</title><circle cx="829.0" cy="337.2" r="9" fill="transparent"/><circle cx="829.0" cy="337.2" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=1024
+v3w4: 10.34 µs（最快 v3b512 6.67 µs，慢 1.55 倍）
+V2: 6.86 µs</title><circle cx="844.9" cy="334.0" r="9" fill="transparent"/><circle cx="844.9" cy="334.0" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=4096
+v3w4: 36.02 µs（最快 v3b512 9.34 µs，慢 3.86 倍）
+V2: 10.28 µs</title><circle cx="921.4" cy="299.7" r="9" fill="transparent"/><circle cx="921.4" cy="299.7" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=8192
+v3w4: 103.26 µs（最快 v3b512 21.79 µs，慢 4.74 倍）
+V2: 29.92 µs</title><circle cx="959.7" cy="270.7" r="9" fill="transparent"/><circle cx="959.7" cy="270.7" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=16384
+v3w4: 200.19 µs（最快 v3b512 39.67 µs，慢 5.05 倍）
+V2: 55.25 µs</title><circle cx="998.0" cy="252.5" r="9" fill="transparent"/><circle cx="998.0" cy="252.5" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=128
+v3w8: 6.14 µs（最快 v3b128 6.00 µs，慢 1.02 倍）
+V2: 6.35 µs</title><circle cx="730.0" cy="348.3" r="9" fill="transparent"/><rect x="726.4" y="344.8" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=256
+v3w8: 6.59 µs（最快 v3b128 6.21 µs，慢 1.06 倍）
+V2: 6.51 µs</title><circle cx="768.3" cy="346.4" r="9" fill="transparent"/><rect x="764.7" y="342.8" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=768
+v3w8: 9.48 µs（最快 v3b512 6.56 µs，慢 1.45 倍）
+V2: 6.78 µs</title><circle cx="829.0" cy="336.4" r="9" fill="transparent"/><rect x="825.4" y="332.8" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=1024
+v3w8: 9.82 µs（最快 v3b512 6.67 µs，慢 1.47 倍）
+V2: 6.86 µs</title><circle cx="844.9" cy="335.4" r="9" fill="transparent"/><rect x="841.3" y="331.9" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=4096
+v3w8: 37.73 µs（最快 v3b512 9.34 µs，慢 4.04 倍）
+V2: 10.28 µs</title><circle cx="921.4" cy="298.4" r="9" fill="transparent"/><rect x="917.9" y="294.8" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=8192
+v3w8: 106.38 µs（最快 v3b512 21.79 µs，慢 4.88 倍）
+V2: 29.92 µs</title><circle cx="959.7" cy="269.9" r="9" fill="transparent"/><rect x="956.1" y="266.3" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=16384
+v3w8: 203.72 µs（最快 v3b512 39.67 µs，慢 5.14 倍）
+V2: 55.25 µs</title><circle cx="998.0" cy="252.0" r="9" fill="transparent"/><rect x="994.4" y="248.5" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=128
+v3b128: 6.00 µs（最快）
+V2: 6.35 µs</title><circle cx="730.0" cy="349.0" r="9" fill="transparent"/><polygon points="730.0,343.5 735.5,353.3 724.5,353.3" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=256
+v3b128: 6.21 µs（最快）
+V2: 6.51 µs</title><circle cx="768.3" cy="348.1" r="9" fill="transparent"/><polygon points="768.3,342.6 773.7,352.4 762.8,352.4" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=768
+v3b128: 6.79 µs（最快 v3b512 6.56 µs，慢 1.04 倍）
+V2: 6.78 µs</title><circle cx="829.0" cy="345.6" r="9" fill="transparent"/><polygon points="829.0,340.1 834.4,349.9 823.5,349.9" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=1024
+v3b128: 7.25 µs（最快 v3b512 6.67 µs，慢 1.09 倍）
+V2: 6.86 µs</title><circle cx="844.9" cy="343.8" r="9" fill="transparent"/><polygon points="844.9,338.3 850.3,348.2 839.4,348.2" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=4096
+v3b128: 10.24 µs（最快 v3b512 9.34 µs，慢 1.10 倍）
+V2: 10.28 µs</title><circle cx="921.4" cy="334.3" r="9" fill="transparent"/><polygon points="921.4,328.8 926.9,338.7 916.0,338.7" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=8192
+v3b128: 34.98 µs（最快 v3b512 21.79 µs，慢 1.61 倍）
+V2: 29.92 µs</title><circle cx="959.7" cy="300.5" r="9" fill="transparent"/><polygon points="959.7,295.0 965.2,304.9 954.3,304.9" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=16384
+v3b128: 66.68 µs（最快 v3b512 39.67 µs，慢 1.68 倍）
+V2: 55.25 µs</title><circle cx="998.0" cy="282.7" r="9" fill="transparent"/><polygon points="998.0,277.3 1003.5,287.1 992.5,287.1" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=128
+v3b256: 6.08 µs（最快 v3b128 6.00 µs，慢 1.01 倍）
+V2: 6.35 µs</title><circle cx="730.0" cy="348.6" r="9" fill="transparent"/><polygon points="730.0,343.0 735.7,348.6 730.0,354.3 724.3,348.6" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=256
+v3b256: 6.29 µs（最快 v3b128 6.21 µs，慢 1.01 倍）
+V2: 6.51 µs</title><circle cx="768.3" cy="347.7" r="9" fill="transparent"/><polygon points="768.3,342.0 774.0,347.7 768.3,353.4 762.6,347.7" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=768
+v3b256: 6.67 µs（最快 v3b512 6.56 µs，慢 1.02 倍）
+V2: 6.78 µs</title><circle cx="829.0" cy="346.1" r="9" fill="transparent"/><polygon points="829.0,340.4 834.6,346.1 829.0,351.7 823.3,346.1" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=1024
+v3b256: 6.86 µs（最快 v3b512 6.67 µs，慢 1.03 倍）
+V2: 6.86 µs</title><circle cx="844.9" cy="345.3" r="9" fill="transparent"/><polygon points="844.9,339.6 850.5,345.3 844.9,351.0 839.2,345.3" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=4096
+v3b256: 9.63 µs（最快 v3b512 9.34 µs，慢 1.03 倍）
+V2: 10.28 µs</title><circle cx="921.4" cy="336.0" r="9" fill="transparent"/><polygon points="921.4,330.3 927.1,336.0 921.4,341.6 915.8,336.0" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=8192
+v3b256: 25.49 µs（最快 v3b512 21.79 µs，慢 1.17 倍）
+V2: 29.92 µs</title><circle cx="959.7" cy="309.2" r="9" fill="transparent"/><polygon points="959.7,303.5 965.4,309.2 959.7,314.9 954.0,309.2" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=16384
+v3b256: 46.43 µs（最快 v3b512 39.67 µs，慢 1.17 倍）
+V2: 55.25 µs</title><circle cx="998.0" cy="292.7" r="9" fill="transparent"/><polygon points="998.0,287.0 1003.7,292.7 998.0,298.4 992.3,292.7" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=128
+v3b512: 6.11 µs（最快 v3b128 6.00 µs，慢 1.02 倍）
+V2: 6.35 µs</title><circle cx="730.0" cy="348.5" r="9" fill="transparent"/><polygon points="730.0,353.9 735.5,344.1 724.5,344.1" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=256
+v3b512: 6.25 µs（最快 v3b128 6.21 µs，慢 1.01 倍）
+V2: 6.51 µs</title><circle cx="768.3" cy="347.9" r="9" fill="transparent"/><polygon points="768.3,353.3 773.7,343.5 762.8,343.5" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=768
+v3b512: 6.56 µs（最快）
+V2: 6.78 µs</title><circle cx="829.0" cy="346.5" r="9" fill="transparent"/><polygon points="829.0,352.0 834.4,342.2 823.5,342.2" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=1024
+v3b512: 6.67 µs（最快）
+V2: 6.86 µs</title><circle cx="844.9" cy="346.1" r="9" fill="transparent"/><polygon points="844.9,351.5 850.3,341.7 839.4,341.7" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=4096
+v3b512: 9.34 µs（最快）
+V2: 10.28 µs</title><circle cx="921.4" cy="336.8" r="9" fill="transparent"/><polygon points="921.4,342.3 926.9,332.4 916.0,332.4" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=8192
+v3b512: 21.79 µs（最快）
+V2: 29.92 µs</title><circle cx="959.7" cy="313.5" r="9" fill="transparent"/><polygon points="959.7,319.0 965.2,309.1 954.3,309.1" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=32  H=16384
+v3b512: 39.67 µs（最快）
+V2: 55.25 µs</title><circle cx="998.0" cy="297.0" r="9" fill="transparent"/><polygon points="998.0,302.5 1003.5,292.7 992.5,292.7" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<text x="70" y="406" font-size="13" font-weight="600" fill="#191919">N = 128</text>
+<line x1="70" x2="338" y1="608.0" y2="608.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="612.0" font-size="11" fill="#666666" text-anchor="end">5</text>
+<line x1="70" x2="338" y1="588.9" y2="588.9" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="592.9" font-size="11" fill="#666666" text-anchor="end">10</text>
+<line x1="70" x2="338" y1="569.9" y2="569.9" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="573.9" font-size="11" fill="#666666" text-anchor="end">20</text>
+<line x1="70" x2="338" y1="544.7" y2="544.7" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="548.7" font-size="11" fill="#666666" text-anchor="end">50</text>
+<line x1="70" x2="338" y1="525.6" y2="525.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="529.6" font-size="11" fill="#666666" text-anchor="end">100</text>
+<line x1="70" x2="338" y1="506.5" y2="506.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="510.5" font-size="11" fill="#666666" text-anchor="end">200</text>
+<line x1="70" x2="338" y1="481.3" y2="481.3" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="485.3" font-size="11" fill="#666666" text-anchor="end">500</text>
+<line x1="70" x2="338" y1="462.3" y2="462.3" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="466.3" font-size="11" fill="#666666" text-anchor="end">1000</text>
+<line x1="70" x2="338" y1="443.2" y2="443.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="447.2" font-size="11" fill="#666666" text-anchor="end">2000</text>
+<line x1="70" x2="338" y1="418.0" y2="418.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="422.0" font-size="11" fill="#666666" text-anchor="end">5000</text>
+<line x1="70" x2="338" y1="608" y2="608" stroke="#b3b3b3" stroke-width="1"/>
+<line x1="70.0" x2="70.0" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="70.0" y="625" font-size="10.5" fill="#666666" text-anchor="middle">128</text>
+<line x1="108.3" x2="108.3" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="108.3" y="625" font-size="10.5" fill="#666666" text-anchor="middle">256</text>
+<line x1="169.0" x2="169.0" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="171.0" y="625" font-size="10.5" fill="#666666" text-anchor="end">768</text>
+<line x1="184.9" x2="184.9" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="182.9" y="625" font-size="10.5" fill="#666666" text-anchor="start">1k</text>
+<line x1="261.4" x2="261.4" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="261.4" y="625" font-size="10.5" fill="#666666" text-anchor="middle">4k</text>
+<line x1="299.7" x2="299.7" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="299.7" y="625" font-size="10.5" fill="#666666" text-anchor="middle">8k</text>
+<line x1="338.0" x2="338.0" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="338.0" y="625" font-size="10.5" fill="#666666" text-anchor="middle">16k</text>
+<text x="22" y="513.0" font-size="11" fill="#666666" text-anchor="middle" transform="rotate(-90 22 513.0)">GPU 時間（µs）</text>
+<text x="204.0" y="644" font-size="11" fill="#666666" text-anchor="middle">H（hidden dimension）</text>
+<polyline points="70.0,597.9 108.3,596.9 169.0,591.6 184.9,589.5 261.4,549.6 299.7,531.5 338.0,513.3" fill="none" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="5 3"/>
+<polyline points="70.0,601.5 108.3,599.7 169.0,590.3 184.9,589.8 261.4,536.3 299.7,514.6 338.0,498.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70.0,601.2 108.3,599.6 169.0,589.7 184.9,587.9 261.4,536.1 299.7,514.2 338.0,498.5" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70.0,601.5 108.3,601.6 169.0,596.0 184.9,592.9 261.4,550.3 299.7,532.3 338.0,514.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70.0,599.1 108.3,599.0 169.0,594.3 184.9,591.6 261.4,551.0 299.7,532.7 338.0,514.3" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="70.0,596.7 108.3,595.8 169.0,591.8 184.9,590.2 261.4,554.7 299.7,533.6 338.0,515.2" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round"/>
+<g class="pt"><title>N=128  H=128
+v3w4: 6.33 µs（最快 v3b128 6.33 µs，慢 1.00 倍）
+V2: 7.21 µs</title><circle cx="70.0" cy="601.5" r="9" fill="transparent"/><circle cx="70.0" cy="601.5" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=256
+v3w4: 6.76 µs（最快 v3b128 6.32 µs，慢 1.07 倍）
+V2: 7.50 µs</title><circle cx="108.3" cy="599.7" r="9" fill="transparent"/><circle cx="108.3" cy="599.7" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=768
+v3w4: 9.51 µs（最快 v3b128 7.73 µs，慢 1.23 倍）
+V2: 9.07 µs</title><circle cx="169.0" cy="590.3" r="9" fill="transparent"/><circle cx="169.0" cy="590.3" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=1024
+v3w4: 9.69 µs（最快 v3b128 8.66 µs，慢 1.12 倍）
+V2: 9.79 µs</title><circle cx="184.9" cy="589.8" r="9" fill="transparent"/><circle cx="184.9" cy="589.8" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=4096
+v3w4: 67.77 µs（最快 v3b512 34.69 µs，慢 1.95 倍）
+V2: 41.77 µs</title><circle cx="261.4" cy="536.3" r="9" fill="transparent"/><circle cx="261.4" cy="536.3" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=8192
+v3w4: 148.93 µs（最快 v3b512 74.69 µs，慢 1.99 倍）
+V2: 80.83 µs</title><circle cx="299.7" cy="514.6" r="9" fill="transparent"/><circle cx="299.7" cy="514.6" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=16384
+v3w4: 267.70 µs（最快 v3b512 145.84 µs，慢 1.84 倍）
+V2: 156.55 µs</title><circle cx="338.0" cy="498.5" r="9" fill="transparent"/><circle cx="338.0" cy="498.5" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=128
+v3w8: 6.41 µs（最快 v3b128 6.33 µs，慢 1.01 倍）
+V2: 7.21 µs</title><circle cx="70.0" cy="601.2" r="9" fill="transparent"/><rect x="66.4" y="597.6" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=256
+v3w8: 6.78 µs（最快 v3b128 6.32 µs，慢 1.07 倍）
+V2: 7.50 µs</title><circle cx="108.3" cy="599.6" r="9" fill="transparent"/><rect x="104.7" y="596.1" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=768
+v3w8: 9.71 µs（最快 v3b128 7.73 µs，慢 1.26 倍）
+V2: 9.07 µs</title><circle cx="169.0" cy="589.7" r="9" fill="transparent"/><rect x="165.4" y="586.2" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=1024
+v3w8: 10.37 µs（最快 v3b128 8.66 µs，慢 1.20 倍）
+V2: 9.79 µs</title><circle cx="184.9" cy="587.9" r="9" fill="transparent"/><rect x="181.3" y="584.4" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=4096
+v3w8: 68.24 µs（最快 v3b512 34.69 µs，慢 1.97 倍）
+V2: 41.77 µs</title><circle cx="261.4" cy="536.1" r="9" fill="transparent"/><rect x="257.9" y="532.5" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=8192
+v3w8: 151.57 µs（最快 v3b512 74.69 µs，慢 2.03 倍）
+V2: 80.83 µs</title><circle cx="299.7" cy="514.2" r="9" fill="transparent"/><rect x="296.1" y="510.6" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=16384
+v3w8: 268.07 µs（最快 v3b512 145.84 µs，慢 1.84 倍）
+V2: 156.55 µs</title><circle cx="338.0" cy="498.5" r="9" fill="transparent"/><rect x="334.4" y="494.9" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=128
+v3b128: 6.33 µs（最快）
+V2: 7.21 µs</title><circle cx="70.0" cy="601.5" r="9" fill="transparent"/><polygon points="70.0,596.1 75.5,605.9 64.5,605.9" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=256
+v3b128: 6.32 µs（最快）
+V2: 7.50 µs</title><circle cx="108.3" cy="601.6" r="9" fill="transparent"/><polygon points="108.3,596.1 113.7,605.9 102.8,605.9" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=768
+v3b128: 7.73 µs（最快）
+V2: 9.07 µs</title><circle cx="169.0" cy="596.0" r="9" fill="transparent"/><polygon points="169.0,590.6 174.4,600.4 163.5,600.4" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=1024
+v3b128: 8.66 µs（最快）
+V2: 9.79 µs</title><circle cx="184.9" cy="592.9" r="9" fill="transparent"/><polygon points="184.9,587.4 190.3,597.2 179.4,597.2" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=4096
+v3b128: 40.68 µs（最快 v3b512 34.69 µs，慢 1.17 倍）
+V2: 41.77 µs</title><circle cx="261.4" cy="550.3" r="9" fill="transparent"/><polygon points="261.4,544.9 266.9,554.7 256.0,554.7" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=8192
+v3b128: 78.25 µs（最快 v3b512 74.69 µs，慢 1.05 倍）
+V2: 80.83 µs</title><circle cx="299.7" cy="532.3" r="9" fill="transparent"/><polygon points="299.7,526.9 305.2,536.7 294.3,536.7" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=16384
+v3b128: 147.66 µs（最快 v3b512 145.84 µs，慢 1.01 倍）
+V2: 156.55 µs</title><circle cx="338.0" cy="514.9" r="9" fill="transparent"/><polygon points="338.0,509.4 343.5,519.2 332.5,519.2" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=128
+v3b256: 6.92 µs（最快 v3b128 6.33 µs，慢 1.09 倍）
+V2: 7.21 µs</title><circle cx="70.0" cy="599.1" r="9" fill="transparent"/><polygon points="70.0,593.4 75.7,599.1 70.0,604.7 64.3,599.1" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=256
+v3b256: 6.93 µs（最快 v3b128 6.32 µs，慢 1.10 倍）
+V2: 7.50 µs</title><circle cx="108.3" cy="599.0" r="9" fill="transparent"/><polygon points="108.3,593.4 114.0,599.0 108.3,604.7 102.6,599.0" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=768
+v3b256: 8.23 µs（最快 v3b128 7.73 µs，慢 1.07 倍）
+V2: 9.07 µs</title><circle cx="169.0" cy="594.3" r="9" fill="transparent"/><polygon points="169.0,588.6 174.6,594.3 169.0,599.9 163.3,594.3" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=1024
+v3b256: 9.06 µs（最快 v3b128 8.66 µs，慢 1.05 倍）
+V2: 9.79 µs</title><circle cx="184.9" cy="591.6" r="9" fill="transparent"/><polygon points="184.9,586.0 190.5,591.6 184.9,597.3 179.2,591.6" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=4096
+v3b256: 39.70 µs（最快 v3b512 34.69 µs，慢 1.14 倍）
+V2: 41.77 µs</title><circle cx="261.4" cy="551.0" r="9" fill="transparent"/><polygon points="261.4,545.3 267.1,551.0 261.4,556.7 255.8,551.0" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=8192
+v3b256: 77.31 µs（最快 v3b512 74.69 µs，慢 1.04 倍）
+V2: 80.83 µs</title><circle cx="299.7" cy="532.7" r="9" fill="transparent"/><polygon points="299.7,527.0 305.4,532.7 299.7,538.4 294.0,532.7" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=16384
+v3b256: 150.99 µs（最快 v3b512 145.84 µs，慢 1.04 倍）
+V2: 156.55 µs</title><circle cx="338.0" cy="514.3" r="9" fill="transparent"/><polygon points="338.0,508.6 343.7,514.3 338.0,519.9 332.3,514.3" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=128
+v3b512: 7.54 µs（最快 v3b128 6.33 µs，慢 1.19 倍）
+V2: 7.21 µs</title><circle cx="70.0" cy="596.7" r="9" fill="transparent"/><polygon points="70.0,602.2 75.5,592.3 64.5,592.3" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=256
+v3b512: 7.79 µs（最快 v3b128 6.32 µs，慢 1.23 倍）
+V2: 7.50 µs</title><circle cx="108.3" cy="595.8" r="9" fill="transparent"/><polygon points="108.3,601.3 113.7,591.4 102.8,591.4" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=768
+v3b512: 9.02 µs（最快 v3b128 7.73 µs，慢 1.17 倍）
+V2: 9.07 µs</title><circle cx="169.0" cy="591.8" r="9" fill="transparent"/><polygon points="169.0,597.2 174.4,587.4 163.5,587.4" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=1024
+v3b512: 9.55 µs（最快 v3b128 8.66 µs，慢 1.10 倍）
+V2: 9.79 µs</title><circle cx="184.9" cy="590.2" r="9" fill="transparent"/><polygon points="184.9,595.7 190.3,585.8 179.4,585.8" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=4096
+v3b512: 34.69 µs（最快）
+V2: 41.77 µs</title><circle cx="261.4" cy="554.7" r="9" fill="transparent"/><polygon points="261.4,560.2 266.9,550.4 256.0,550.4" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=8192
+v3b512: 74.69 µs（最快）
+V2: 80.83 µs</title><circle cx="299.7" cy="533.6" r="9" fill="transparent"/><polygon points="299.7,539.1 305.2,529.3 294.3,529.3" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=128  H=16384
+v3b512: 145.84 µs（最快）
+V2: 156.55 µs</title><circle cx="338.0" cy="515.2" r="9" fill="transparent"/><polygon points="338.0,520.7 343.5,510.9 332.5,510.9" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<text x="400" y="406" font-size="13" font-weight="600" fill="#191919">N = 512</text>
+<line x1="400" x2="668" y1="608.0" y2="608.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="588.9" y2="588.9" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="569.9" y2="569.9" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="544.7" y2="544.7" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="525.6" y2="525.6" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="506.5" y2="506.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="481.3" y2="481.3" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="462.3" y2="462.3" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="443.2" y2="443.2" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="418.0" y2="418.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="400" x2="668" y1="608" y2="608" stroke="#b3b3b3" stroke-width="1"/>
+<line x1="400.0" x2="400.0" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="400.0" y="625" font-size="10.5" fill="#666666" text-anchor="middle">128</text>
+<line x1="438.3" x2="438.3" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="438.3" y="625" font-size="10.5" fill="#666666" text-anchor="middle">256</text>
+<line x1="499.0" x2="499.0" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="501.0" y="625" font-size="10.5" fill="#666666" text-anchor="end">768</text>
+<line x1="514.9" x2="514.9" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="512.9" y="625" font-size="10.5" fill="#666666" text-anchor="start">1k</text>
+<line x1="591.4" x2="591.4" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="591.4" y="625" font-size="10.5" fill="#666666" text-anchor="middle">4k</text>
+<line x1="629.7" x2="629.7" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="629.7" y="625" font-size="10.5" fill="#666666" text-anchor="middle">8k</text>
+<line x1="668.0" x2="668.0" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="668.0" y="625" font-size="10.5" fill="#666666" text-anchor="middle">16k</text>
+<text x="534.0" y="644" font-size="11" fill="#666666" text-anchor="middle">H（hidden dimension）</text>
+<polyline points="400.0,587.5 438.3,584.5 499.0,565.5 514.9,558.9 591.4,514.7 629.7,496.3 668.0,477.3" fill="none" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="5 3"/>
+<polyline points="400.0,599.1 438.3,594.6 499.0,553.7 514.9,551.1 591.4,513.7 629.7,489.5 668.0,470.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,599.9 438.3,594.5 499.0,553.6 514.9,551.6 591.4,513.5 629.7,489.5 668.0,469.8" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,594.1 438.3,591.6 499.0,565.2 514.9,556.4 591.4,514.6 629.7,495.7 668.0,476.8" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,589.4 438.3,589.1 499.0,569.7 514.9,561.1 591.4,515.2 629.7,496.2 668.0,477.2" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="400.0,579.6 438.3,574.6 499.0,564.2 514.9,561.3 591.4,520.0 629.7,496.5 668.0,477.2" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round"/>
+<g class="pt"><title>N=512  H=128
+v3w4: 6.92 µs（最快 v3w8 6.72 µs，慢 1.03 倍）
+V2: 10.53 µs</title><circle cx="400.0" cy="599.1" r="9" fill="transparent"/><circle cx="400.0" cy="599.1" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=256
+v3w4: 8.13 µs（最快）
+V2: 11.74 µs</title><circle cx="438.3" cy="594.6" r="9" fill="transparent"/><circle cx="438.3" cy="594.6" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=768
+v3w4: 36.02 µs（最快 v3b256 20.09 µs，慢 1.79 倍）
+V2: 23.48 µs</title><circle cx="499.0" cy="553.7" r="9" fill="transparent"/><circle cx="499.0" cy="553.7" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=1024
+v3w4: 39.59 µs（最快 v3b512 27.32 µs，慢 1.45 倍）
+V2: 29.83 µs</title><circle cx="514.9" cy="551.1" r="9" fill="transparent"/><circle cx="514.9" cy="551.1" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=4096
+v3w4: 153.93 µs（最快 v3b512 122.69 µs，慢 1.25 倍）
+V2: 148.45 µs</title><circle cx="591.4" cy="513.7" r="9" fill="transparent"/><circle cx="591.4" cy="513.7" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=8192
+v3w4: 372.04 µs（最快 v3b512 288.05 µs，慢 1.29 倍）
+V2: 290.33 µs</title><circle cx="629.7" cy="489.5" r="9" fill="transparent"/><circle cx="629.7" cy="489.5" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=16384
+v3w4: 754.72 µs（最快 v3b256 581.56 µs，慢 1.30 倍）
+V2: 578.07 µs</title><circle cx="668.0" cy="470.0" r="9" fill="transparent"/><circle cx="668.0" cy="470.0" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=128
+v3w8: 6.72 µs（最快）
+V2: 10.53 µs</title><circle cx="400.0" cy="599.9" r="9" fill="transparent"/><rect x="396.4" y="596.3" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=256
+v3w8: 8.17 µs（最快 v3w4 8.13 µs，慢 1.01 倍）
+V2: 11.74 µs</title><circle cx="438.3" cy="594.5" r="9" fill="transparent"/><rect x="434.7" y="590.9" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=768
+v3w8: 36.17 µs（最快 v3b256 20.09 µs，慢 1.80 倍）
+V2: 23.48 µs</title><circle cx="499.0" cy="553.6" r="9" fill="transparent"/><rect x="495.4" y="550.0" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=1024
+v3w8: 38.88 µs（最快 v3b512 27.32 µs，慢 1.42 倍）
+V2: 29.83 µs</title><circle cx="514.9" cy="551.6" r="9" fill="transparent"/><rect x="511.3" y="548.0" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=4096
+v3w8: 155.24 µs（最快 v3b512 122.69 µs，慢 1.27 倍）
+V2: 148.45 µs</title><circle cx="591.4" cy="513.5" r="9" fill="transparent"/><rect x="587.9" y="509.9" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=8192
+v3w8: 371.10 µs（最快 v3b512 288.05 µs，慢 1.29 倍）
+V2: 290.33 µs</title><circle cx="629.7" cy="489.5" r="9" fill="transparent"/><rect x="626.1" y="486.0" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=16384
+v3w8: 760.30 µs（最快 v3b256 581.56 µs，慢 1.31 倍）
+V2: 578.07 µs</title><circle cx="668.0" cy="469.8" r="9" fill="transparent"/><rect x="664.4" y="466.2" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=128
+v3b128: 8.29 µs（最快 v3w8 6.72 µs，慢 1.23 倍）
+V2: 10.53 µs</title><circle cx="400.0" cy="594.1" r="9" fill="transparent"/><polygon points="400.0,588.6 405.5,598.5 394.5,598.5" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=256
+v3b128: 9.09 µs（最快 v3w4 8.13 µs，慢 1.12 倍）
+V2: 11.74 µs</title><circle cx="438.3" cy="591.6" r="9" fill="transparent"/><polygon points="438.3,586.1 443.7,595.9 432.8,595.9" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=768
+v3b128: 23.73 µs（最快 v3b256 20.09 µs，慢 1.18 倍）
+V2: 23.48 µs</title><circle cx="499.0" cy="565.2" r="9" fill="transparent"/><polygon points="499.0,559.7 504.4,569.5 493.5,569.5" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=1024
+v3b128: 32.69 µs（最快 v3b512 27.32 µs，慢 1.20 倍）
+V2: 29.83 µs</title><circle cx="514.9" cy="556.4" r="9" fill="transparent"/><polygon points="514.9,550.9 520.3,560.7 509.4,560.7" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=4096
+v3b128: 149.32 µs（最快 v3b512 122.69 µs，慢 1.22 倍）
+V2: 148.45 µs</title><circle cx="591.4" cy="514.6" r="9" fill="transparent"/><polygon points="591.4,509.1 596.9,518.9 586.0,518.9" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=8192
+v3b128: 296.12 µs（最快 v3b512 288.05 µs，慢 1.03 倍）
+V2: 290.33 µs</title><circle cx="629.7" cy="495.7" r="9" fill="transparent"/><polygon points="629.7,490.3 635.2,500.1 624.3,500.1" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=16384
+v3b128: 590.32 µs（最快 v3b256 581.56 µs，慢 1.02 倍）
+V2: 578.07 µs</title><circle cx="668.0" cy="476.8" r="9" fill="transparent"/><polygon points="668.0,471.3 673.5,481.1 662.5,481.1" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=128
+v3b256: 9.84 µs（最快 v3w8 6.72 µs，慢 1.46 倍）
+V2: 10.53 µs</title><circle cx="400.0" cy="589.4" r="9" fill="transparent"/><polygon points="400.0,583.7 405.7,589.4 400.0,595.1 394.3,589.4" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=256
+v3b256: 9.95 µs（最快 v3w4 8.13 µs，慢 1.22 倍）
+V2: 11.74 µs</title><circle cx="438.3" cy="589.1" r="9" fill="transparent"/><polygon points="438.3,583.4 444.0,589.1 438.3,594.7 432.6,589.1" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=768
+v3b256: 20.09 µs（最快）
+V2: 23.48 µs</title><circle cx="499.0" cy="569.7" r="9" fill="transparent"/><polygon points="499.0,564.1 504.6,569.7 499.0,575.4 493.3,569.7" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=1024
+v3b256: 27.51 µs（最快 v3b512 27.32 µs，慢 1.01 倍）
+V2: 29.83 µs</title><circle cx="514.9" cy="561.1" r="9" fill="transparent"/><polygon points="514.9,555.4 520.5,561.1 514.9,566.8 509.2,561.1" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=4096
+v3b256: 146.06 µs（最快 v3b512 122.69 µs，慢 1.19 倍）
+V2: 148.45 µs</title><circle cx="591.4" cy="515.2" r="9" fill="transparent"/><polygon points="591.4,509.5 597.1,515.2 591.4,520.9 585.8,515.2" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=8192
+v3b256: 291.46 µs（最快 v3b512 288.05 µs，慢 1.01 倍）
+V2: 290.33 µs</title><circle cx="629.7" cy="496.2" r="9" fill="transparent"/><polygon points="629.7,490.5 635.4,496.2 629.7,501.8 624.0,496.2" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=16384
+v3b256: 581.56 µs（最快）
+V2: 578.07 µs</title><circle cx="668.0" cy="477.2" r="9" fill="transparent"/><polygon points="668.0,471.5 673.7,477.2 668.0,482.8 662.3,477.2" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=128
+v3b512: 14.02 µs（最快 v3w8 6.72 µs，慢 2.09 倍）
+V2: 10.53 µs</title><circle cx="400.0" cy="579.6" r="9" fill="transparent"/><polygon points="400.0,585.1 405.5,575.3 394.5,575.3" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=256
+v3b512: 16.85 µs（最快 v3w4 8.13 µs，慢 2.07 倍）
+V2: 11.74 µs</title><circle cx="438.3" cy="574.6" r="9" fill="transparent"/><polygon points="438.3,580.0 443.7,570.2 432.8,570.2" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=768
+v3b512: 24.58 µs（最快 v3b256 20.09 µs，慢 1.22 倍）
+V2: 23.48 µs</title><circle cx="499.0" cy="564.2" r="9" fill="transparent"/><polygon points="499.0,569.7 504.4,559.8 493.5,559.8" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=1024
+v3b512: 27.32 µs（最快）
+V2: 29.83 µs</title><circle cx="514.9" cy="561.3" r="9" fill="transparent"/><polygon points="514.9,566.8 520.3,556.9 509.4,556.9" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=4096
+v3b512: 122.69 µs（最快）
+V2: 148.45 µs</title><circle cx="591.4" cy="520.0" r="9" fill="transparent"/><polygon points="591.4,525.4 596.9,515.6 586.0,515.6" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=8192
+v3b512: 288.05 µs（最快）
+V2: 290.33 µs</title><circle cx="629.7" cy="496.5" r="9" fill="transparent"/><polygon points="629.7,502.0 635.2,492.1 624.3,492.1" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=512  H=16384
+v3b512: 581.76 µs（最快 v3b256 581.56 µs，慢 1.00 倍）
+V2: 578.07 µs</title><circle cx="668.0" cy="477.2" r="9" fill="transparent"/><polygon points="668.0,482.6 673.5,472.8 662.5,472.8" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<text x="730" y="406" font-size="13" font-weight="600" fill="#191919">N = 2048</text>
+<line x1="730" x2="998" y1="608.0" y2="608.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="588.9" y2="588.9" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="569.9" y2="569.9" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="544.7" y2="544.7" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="525.6" y2="525.6" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="506.5" y2="506.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="481.3" y2="481.3" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="462.3" y2="462.3" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="443.2" y2="443.2" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="418.0" y2="418.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="730" x2="998" y1="608" y2="608" stroke="#b3b3b3" stroke-width="1"/>
+<line x1="730.0" x2="730.0" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="730.0" y="625" font-size="10.5" fill="#666666" text-anchor="middle">128</text>
+<line x1="768.3" x2="768.3" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="768.3" y="625" font-size="10.5" fill="#666666" text-anchor="middle">256</text>
+<line x1="829.0" x2="829.0" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="831.0" y="625" font-size="10.5" fill="#666666" text-anchor="end">768</text>
+<line x1="844.9" x2="844.9" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="842.9" y="625" font-size="10.5" fill="#666666" text-anchor="start">1k</text>
+<line x1="921.4" x2="921.4" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="921.4" y="625" font-size="10.5" fill="#666666" text-anchor="middle">4k</text>
+<line x1="959.7" x2="959.7" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="959.7" y="625" font-size="10.5" fill="#666666" text-anchor="middle">8k</text>
+<line x1="998.0" x2="998.0" y1="608" y2="612" stroke="#b3b3b3"/>
+<text x="998.0" y="625" font-size="10.5" fill="#666666" text-anchor="middle">16k</text>
+<text x="864.0" y="644" font-size="11" fill="#666666" text-anchor="middle">H（hidden dimension）</text>
+<polyline points="730.0,552.4 768.3,549.4 829.0,531.3 844.9,524.0 921.4,477.5 959.7,458.3 998.0,438.8" fill="none" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="5 3"/>
+<polyline points="730.0,575.9 768.3,555.6 829.0,518.2 844.9,515.0 921.4,475.3 959.7,450.7 998.0,431.9" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,575.9 768.3,555.6 829.0,518.2 844.9,515.3 921.4,475.2 959.7,450.9 998.0,432.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,570.8 768.3,563.3 829.0,530.2 844.9,520.1 921.4,477.1 959.7,457.6 998.0,438.4" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,558.0 768.3,553.6 829.0,535.8 844.9,526.7 921.4,478.1 959.7,458.5 998.0,439.1" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="730.0,541.6 768.3,538.8 829.0,529.4 844.9,526.0 921.4,482.4 959.7,459.0 998.0,439.3" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round"/>
+<g class="pt"><title>N=2048  H=128
+v3w4: 16.04 µs（最快 v3w8 16.04 µs，慢 1.00 倍）
+V2: 37.75 µs</title><circle cx="730.0" cy="575.9" r="9" fill="transparent"/><circle cx="730.0" cy="575.9" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=256
+v3w4: 33.57 µs（最快 v3b128 25.37 µs，慢 1.32 倍）
+V2: 42.17 µs</title><circle cx="768.3" cy="555.6" r="9" fill="transparent"/><circle cx="768.3" cy="555.6" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=768
+v3w4: 130.97 µs（最快 v3b256 69.05 µs，慢 1.90 倍）
+V2: 81.14 µs</title><circle cx="829.0" cy="518.2" r="9" fill="transparent"/><circle cx="829.0" cy="518.2" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=1024
+v3w4: 146.99 µs（最快 v3b256 96.22 µs，慢 1.53 倍）
+V2: 106.00 µs</title><circle cx="844.9" cy="515.0" r="9" fill="transparent"/><circle cx="844.9" cy="515.0" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=4096
+v3w4: 621.77 µs（最快 v3b512 481.30 µs，慢 1.29 倍）
+V2: 575.00 µs</title><circle cx="921.4" cy="475.3" r="9" fill="transparent"/><circle cx="921.4" cy="475.3" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=8192
+v3w4: 1524.16 µs（最快 v3b512 1127.49 µs，慢 1.35 倍）
+V2: 1155.71 µs</title><circle cx="959.7" cy="450.7" r="9" fill="transparent"/><circle cx="959.7" cy="450.7" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=16384
+v3w4: 3018.49 µs（最快 v3b512 2306.64 µs，慢 1.31 倍）
+V2: 2350.06 µs</title><circle cx="998.0" cy="431.9" r="9" fill="transparent"/><circle cx="998.0" cy="431.9" r="4.2" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=128
+v3w8: 16.04 µs（最快）
+V2: 37.75 µs</title><circle cx="730.0" cy="575.9" r="9" fill="transparent"/><rect x="726.4" y="572.4" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=256
+v3w8: 33.64 µs（最快 v3b128 25.37 µs，慢 1.33 倍）
+V2: 42.17 µs</title><circle cx="768.3" cy="555.6" r="9" fill="transparent"/><rect x="764.7" y="552.0" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=768
+v3w8: 130.90 µs（最快 v3b256 69.05 µs，慢 1.90 倍）
+V2: 81.14 µs</title><circle cx="829.0" cy="518.2" r="9" fill="transparent"/><rect x="825.4" y="514.6" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=1024
+v3w8: 145.26 µs（最快 v3b256 96.22 µs，慢 1.51 倍）
+V2: 106.00 µs</title><circle cx="844.9" cy="515.3" r="9" fill="transparent"/><rect x="841.3" y="511.8" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=4096
+v3w8: 625.13 µs（最快 v3b512 481.30 µs，慢 1.30 倍）
+V2: 575.00 µs</title><circle cx="921.4" cy="475.2" r="9" fill="transparent"/><rect x="917.9" y="471.6" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=8192
+v3w8: 1512.87 µs（最快 v3b512 1127.49 µs，慢 1.34 倍）
+V2: 1155.71 µs</title><circle cx="959.7" cy="450.9" r="9" fill="transparent"/><rect x="956.1" y="447.3" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=16384
+v3w8: 3008.51 µs（最快 v3b512 2306.64 µs，慢 1.30 倍）
+V2: 2350.06 µs</title><circle cx="998.0" cy="432.0" r="9" fill="transparent"/><rect x="994.4" y="428.4" width="7.1" height="7.1" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=128
+v3b128: 19.35 µs（最快 v3w8 16.04 µs，慢 1.21 倍）
+V2: 37.75 µs</title><circle cx="730.0" cy="570.8" r="9" fill="transparent"/><polygon points="730.0,565.3 735.5,575.1 724.5,575.1" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=256
+v3b128: 25.37 µs（最快）
+V2: 42.17 µs</title><circle cx="768.3" cy="563.3" r="9" fill="transparent"/><polygon points="768.3,557.9 773.7,567.7 762.8,567.7" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=768
+v3b128: 84.49 µs（最快 v3b256 69.05 µs，慢 1.22 倍）
+V2: 81.14 µs</title><circle cx="829.0" cy="530.2" r="9" fill="transparent"/><polygon points="829.0,524.8 834.4,534.6 823.5,534.6" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=1024
+v3b128: 122.10 µs（最快 v3b256 96.22 µs，慢 1.27 倍）
+V2: 106.00 µs</title><circle cx="844.9" cy="520.1" r="9" fill="transparent"/><polygon points="844.9,514.6 850.3,524.5 839.4,524.5" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=4096
+v3b128: 582.58 µs（最快 v3b512 481.30 µs，慢 1.21 倍）
+V2: 575.00 µs</title><circle cx="921.4" cy="477.1" r="9" fill="transparent"/><polygon points="921.4,471.7 926.9,481.5 916.0,481.5" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=8192
+v3b128: 1184.52 µs（最快 v3b512 1127.49 µs，慢 1.05 倍）
+V2: 1155.71 µs</title><circle cx="959.7" cy="457.6" r="9" fill="transparent"/><polygon points="959.7,452.2 965.2,462.0 954.3,462.0" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=16384
+v3b128: 2383.50 µs（最快 v3b512 2306.64 µs，慢 1.03 倍）
+V2: 2350.06 µs</title><circle cx="998.0" cy="438.4" r="9" fill="transparent"/><polygon points="998.0,432.9 1003.5,442.7 992.5,442.7" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=128
+v3b256: 30.74 µs（最快 v3w8 16.04 µs，慢 1.92 倍）
+V2: 37.75 µs</title><circle cx="730.0" cy="558.0" r="9" fill="transparent"/><polygon points="730.0,552.4 735.7,558.0 730.0,563.7 724.3,558.0" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=256
+v3b256: 36.16 µs（最快 v3b128 25.37 µs，慢 1.43 倍）
+V2: 42.17 µs</title><circle cx="768.3" cy="553.6" r="9" fill="transparent"/><polygon points="768.3,547.9 774.0,553.6 768.3,559.2 762.6,553.6" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=768
+v3b256: 69.05 µs（最快）
+V2: 81.14 µs</title><circle cx="829.0" cy="535.8" r="9" fill="transparent"/><polygon points="829.0,530.1 834.6,535.8 829.0,541.5 823.3,535.8" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=1024
+v3b256: 96.22 µs（最快）
+V2: 106.00 µs</title><circle cx="844.9" cy="526.7" r="9" fill="transparent"/><polygon points="844.9,521.0 850.5,526.7 844.9,532.3 839.2,526.7" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=4096
+v3b256: 563.08 µs（最快 v3b512 481.30 µs，慢 1.17 倍）
+V2: 575.00 µs</title><circle cx="921.4" cy="478.1" r="9" fill="transparent"/><polygon points="921.4,472.4 927.1,478.1 921.4,483.7 915.8,478.1" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=8192
+v3b256: 1144.87 µs（最快 v3b512 1127.49 µs，慢 1.02 倍）
+V2: 1155.71 µs</title><circle cx="959.7" cy="458.5" r="9" fill="transparent"/><polygon points="959.7,452.9 965.4,458.5 959.7,464.2 954.0,458.5" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=16384
+v3b256: 2319.16 µs（最快 v3b512 2306.64 µs，慢 1.01 倍）
+V2: 2350.06 µs</title><circle cx="998.0" cy="439.1" r="9" fill="transparent"/><polygon points="998.0,433.5 1003.7,439.1 998.0,444.8 992.3,439.1" fill="#f2a600" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=128
+v3b512: 55.87 µs（最快 v3w8 16.04 µs，慢 3.48 倍）
+V2: 37.75 µs</title><circle cx="730.0" cy="541.6" r="9" fill="transparent"/><polygon points="730.0,547.1 735.5,537.2 724.5,537.2" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=256
+v3b512: 61.79 µs（最快 v3b128 25.37 µs，慢 2.44 倍）
+V2: 42.17 µs</title><circle cx="768.3" cy="538.8" r="9" fill="transparent"/><polygon points="768.3,544.3 773.7,534.5 762.8,534.5" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=768
+v3b512: 87.01 µs（最快 v3b256 69.05 µs，慢 1.26 倍）
+V2: 81.14 µs</title><circle cx="829.0" cy="529.4" r="9" fill="transparent"/><polygon points="829.0,534.9 834.4,525.1 823.5,525.1" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=1024
+v3b512: 98.43 µs（最快 v3b256 96.22 µs，慢 1.02 倍）
+V2: 106.00 µs</title><circle cx="844.9" cy="526.0" r="9" fill="transparent"/><polygon points="844.9,531.5 850.3,521.7 839.4,521.7" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=4096
+v3b512: 481.30 µs（最快）
+V2: 575.00 µs</title><circle cx="921.4" cy="482.4" r="9" fill="transparent"/><polygon points="921.4,487.8 926.9,478.0 916.0,478.0" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=8192
+v3b512: 1127.49 µs（最快）
+V2: 1155.71 µs</title><circle cx="959.7" cy="459.0" r="9" fill="transparent"/><polygon points="959.7,464.4 965.2,454.6 954.3,454.6" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="pt"><title>N=2048  H=16384
+v3b512: 2306.64 µs（最快）
+V2: 2350.06 µs</title><circle cx="998.0" cy="439.3" r="9" fill="transparent"/><polygon points="998.0,444.7 1003.5,434.9 992.5,434.9" fill="#ee7fac" stroke="#ffffff" stroke-width="1.5"/></g>
+<text x="70" y="670" font-size="11" fill="#666666">GTX 1660 SUPER · GPU event 時間，每個尺寸取 9 次 run 的中位數 · pattern=random、seed 2026</text>
+<text x="70" y="688" font-size="11" fill="#666666">約 6 µs 的水平段是 kernel 啟動成本；滑鼠移到點上可看數值與該尺寸最快的設定。完整數值見 V3_HANDOFF.md 3.1 節。</text>
+</svg>

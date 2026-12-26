@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="880" viewBox="0 0 950 880" font-family="system-ui, sans-serif"><title>DRAM traffic</title><rect x="0" y="0" width="950" height="880" rx="2" fill="#ffffff"><title></title></rect><text x="24" y="33" font-size="18" fill="#172d40" text-anchor="start" font-weight="650">DRAM traffic</text><text x="24" y="59" font-size="13" fill="#52657b" text-anchor="start" font-weight="400">N = 2048   ·   MiB per kernel</text>
+<rect x="470" y="47" width="15" height="11" rx="2" fill="#126590"><title></title></rect>
+<text x="492" y="58" font-size="13" fill="#172d40" text-anchor="start" font-weight="400">Read</text>
+<rect x="670" y="47" width="15" height="11" rx="2" fill="#bd581c"><title></title></rect>
+<text x="692" y="58" font-size="13" fill="#172d40" text-anchor="start" font-weight="400">Write</text>
+<text x="22" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 128</text>
+<text x="98" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="116" width="0.6808718871056738" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read 2.006</title></rect>
+<rect x="108.68087188710567" y="116" width="0.21708928695248453" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Write 0.6396</title></rect>
+<text x="338" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">2.01 / 0.64</text>
+<text x="98" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="143" width="0.6808718871056738" height="16" rx="1" fill="#126590"><title>v4_sr Read 2.006</title></rect>
+<rect x="108.68087188710567" y="143" width="0.21737931939998287" height="16" rx="1" fill="#bd581c"><title>v4_sr Write 0.6404</title></rect>
+<text x="338" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">2.01 / 0.64</text>
+<text x="98" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="170" width="0.6808718871056738" height="16" rx="1" fill="#126590"><title>v4_sk Read 2.006</title></rect>
+<rect x="108.68087188710567" y="170" width="0.21559769150820754" height="16" rx="1" fill="#bd581c"><title>v4_sk Write 0.6352</title></rect>
+<text x="338" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">2.01 / 0.64</text>
+<text x="98" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="197" width="0.6811204863463867" height="16" rx="1" fill="#126590"><title>v4_pr Read 2.007</title></rect>
+<rect x="108.68112048634639" y="197" width="0.21522479264713829" height="16" rx="1" fill="#bd581c"><title>v4_pr Write 0.6341</title></rect>
+<text x="338" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">2.01 / 0.63</text>
+<text x="98" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="224" width="0.6810376199328158" height="16" rx="1" fill="#126590"><title>v4_pk Read 2.006</title></rect>
+<rect x="108.68103761993281" y="224" width="0.21617775640320416" height="16" rx="1" fill="#bd581c"><title>v4_pk Write 0.6369</title></rect>
+<text x="338" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">2.01 / 0.64</text>
+<text x="98" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="251" width="0.6810376199328158" height="16" rx="1" fill="#126590"><title>v4_fr Read 2.006</title></rect>
+<rect x="108.68103761993281" y="251" width="0.21551482509463657" height="16" rx="1" fill="#bd581c"><title>v4_fr Write 0.6349</title></rect>
+<text x="338" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">2.01 / 0.63</text>
+<text x="98" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="278" width="0.6810376199328158" height="16" rx="1" fill="#126590"><title>v4_fk Read 2.006</title></rect>
+<rect x="108.68103761993281" y="278" width="0.2165092220574879" height="16" rx="1" fill="#bd581c"><title>v4_fk Write 0.6379</title></rect>
+<text x="338" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">2.01 / 0.64</text>
+<text x="98" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="305" width="0.6821148833092381" height="16" rx="1" fill="#126590"><title>v3b256 Read 2.01</title></rect>
+<rect x="108.68211488330924" y="305" width="0.2182079835356923" height="16" rx="1" fill="#bd581c"><title>v3b256 Write 0.6429</title></rect>
+<text x="338" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">2.01 / 0.64</text>
+<text x="487" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 256</text>
+<text x="563" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="116" width="1.3598792799060013" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read 4.006</title></rect>
+<rect x="574.359879279906" y="116" width="0.5490935729244778" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Write 1.618</title></rect>
+<text x="803" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">4.01 / 1.62</text>
+<text x="563" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="143" width="1.3598792799060013" height="16" rx="1" fill="#126590"><title>v4_sr Read 4.006</title></rect>
+<rect x="574.359879279906" y="143" width="0.548844973683765" height="16" rx="1" fill="#bd581c"><title>v4_sr Write 1.617</title></rect>
+<text x="803" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">4.01 / 1.62</text>
+<text x="563" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="170" width="1.3598792799060013" height="16" rx="1" fill="#126590"><title>v4_sk Read 4.006</title></rect>
+<rect x="574.359879279906" y="170" width="0.5405583323266704" height="16" rx="1" fill="#bd581c"><title>v4_sk Write 1.593</title></rect>
+<text x="803" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">4.01 / 1.59</text>
+<text x="563" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="197" width="1.3601278791467144" height="16" rx="1" fill="#126590"><title>v4_pr Read 4.007</title></rect>
+<rect x="574.3601278791467" y="197" width="0.5472290786191315" height="16" rx="1" fill="#bd581c"><title>v4_pr Write 1.612</title></rect>
+<text x="803" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">4.01 / 1.61</text>
+<text x="563" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="224" width="1.360542211214569" height="16" rx="1" fill="#126590"><title>v4_pk Read 4.008</title></rect>
+<rect x="574.3605422112146" y="224" width="0.5487621072701939" height="16" rx="1" fill="#bd581c"><title>v4_pk Write 1.617</title></rect>
+<text x="803" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">4.01 / 1.62</text>
+<text x="563" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="251" width="1.3600450127331434" height="16" rx="1" fill="#126590"><title>v4_fr Read 4.007</title></rect>
+<rect x="574.3600450127332" y="251" width="0.5500879698873291" height="16" rx="1" fill="#bd581c"><title>v4_fr Write 1.621</title></rect>
+<text x="803" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">4.01 / 1.62</text>
+<text x="563" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="278" width="1.3600450127331434" height="16" rx="1" fill="#126590"><title>v4_fk Read 4.007</title></rect>
+<rect x="574.3600450127332" y="278" width="0.5501811946025964" height="16" rx="1" fill="#bd581c"><title>v4_fk Write 1.621</title></rect>
+<text x="803" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">4.01 / 1.62</text>
+<text x="563" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="305" width="1.3611222761095656" height="16" rx="1" fill="#126590"><title>v3b256 Read 4.01</title></rect>
+<rect x="574.3611222761095" y="305" width="0.5535683592573087" height="16" rx="1" fill="#bd581c"><title>v3b256 Write 1.631</title></rect>
+<text x="803" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">4.01 / 1.63</text>
+<text x="22" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 1024</text>
+<text x="98" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="378" width="5.447762327774315" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read 16.05</title></rect>
+<rect x="113.44776232777431" y="378" width="2.5903005052107932" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Write 7.632</title></rect>
+<text x="338" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">16.05 / 7.63</text>
+<text x="98" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="405" width="5.8833910639167755" height="16" rx="1" fill="#126590"><title>v4_sr Read 17.33</title></rect>
+<rect x="113.88339106391678" y="405" width="2.56983250105877" height="16" rx="1" fill="#bd581c"><title>v4_sr Write 7.571</title></rect>
+<text x="338" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">17.33 / 7.57</text>
+<text x="98" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="432" width="5.434420835189393" height="16" rx="1" fill="#126590"><title>v4_sk Read 16.01</title></rect>
+<rect x="113.4344208351894" y="432" width="2.511618845525181" height="16" rx="1" fill="#bd581c"><title>v4_sk Write 7.4</title></rect>
+<text x="338" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">16.01 / 7.40</text>
+<text x="98" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="459" width="5.447430862120031" height="16" rx="1" fill="#126590"><title>v4_pr Read 16.05</title></rect>
+<rect x="113.44743086212003" y="459" width="2.5531349187242243" height="16" rx="1" fill="#bd581c"><title>v4_pr Write 7.522</title></rect>
+<text x="338" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">16.05 / 7.52</text>
+<text x="98" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="486" width="5.445732100641827" height="16" rx="1" fill="#126590"><title>v4_pk Read 16.04</title></rect>
+<rect x="113.44573210064183" y="486" width="2.522142880048691" height="16" rx="1" fill="#bd581c"><title>v4_pk Write 7.431</title></rect>
+<text x="338" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">16.04 / 7.43</text>
+<text x="98" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="513" width="6.0846321492738165" height="16" rx="1" fill="#126590"><title>v4_fr Read 17.93</title></rect>
+<rect x="114.08463214927382" y="513" width="2.5596399321895436" height="16" rx="1" fill="#bd581c"><title>v4_fr Write 7.541</title></rect>
+<text x="338" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">17.93 / 7.54</text>
+<text x="98" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="540" width="5.4340893695351085" height="16" rx="1" fill="#126590"><title>v4_fk Read 16.01</title></rect>
+<rect x="113.43408936953512" y="540" width="2.512820408521959" height="16" rx="1" fill="#bd581c"><title>v4_fk Write 7.403</title></rect>
+<text x="338" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">16.01 / 7.40</text>
+<text x="98" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="567" width="5.882769565814994" height="16" rx="1" fill="#126590"><title>v3b256 Read 17.33</title></rect>
+<rect x="113.882769565815" y="567" width="2.570122533506268" height="16" rx="1" fill="#bd581c"><title>v3b256 Write 7.572</title></rect>
+<text x="338" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">17.33 / 7.57</text>
+<text x="487" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 4096</text>
+<text x="563" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="378" width="43.43144748232254" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read 128</title></rect>
+<rect x="616.4314474823225" y="378" width="10.7376019878858" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Write 31.64</title></rect>
+<text x="803" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">127.96 / 31.64</text>
+<text x="563" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="405" width="40.78440420041905" height="16" rx="1" fill="#126590"><title>v4_sr Read 120.2</title></rect>
+<rect x="613.7844042004191" y="405" width="10.718335546730556" height="16" rx="1" fill="#bd581c"><title>v4_sr Write 31.58</title></rect>
+<text x="803" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">120.16 / 31.58</text>
+<text x="563" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="432" width="21.772072902389514" height="16" rx="1" fill="#126590"><title>v4_sk Read 64.14</title></rect>
+<rect x="594.7720729023895" y="432" width="10.647650495954538" height="16" rx="1" fill="#bd581c"><title>v4_sk Write 31.37</title></rect>
+<text x="803" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">64.14 / 31.37</text>
+<text x="563" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="459" width="43.08436150908064" height="16" rx="1" fill="#126590"><title>v4_pr Read 126.9</title></rect>
+<rect x="616.0843615090806" y="459" width="10.698634056904064" height="16" rx="1" fill="#bd581c"><title>v4_pr Write 31.52</title></rect>
+<text x="803" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">126.93 / 31.52</text>
+<text x="563" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="486" width="21.75305506047498" height="16" rx="1" fill="#126590"><title>v4_pk Read 64.09</title></rect>
+<rect x="594.7530550604749" y="486" width="10.673214784541177" height="16" rx="1" fill="#bd581c"><title>v4_pk Write 31.45</title></rect>
+<text x="803" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">64.09 / 31.45</text>
+<text x="563" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="513" width="42.05806097700448" height="16" rx="1" fill="#126590"><title>v4_fr Read 123.9</title></rect>
+<rect x="615.0580609770045" y="513" width="10.686100511851457" height="16" rx="1" fill="#bd581c"><title>v4_fr Write 31.48</title></rect>
+<text x="803" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">123.91 / 31.48</text>
+<text x="563" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="540" width="21.767390950022754" height="16" rx="1" fill="#126590"><title>v4_fk Read 64.13</title></rect>
+<rect x="594.7673909500228" y="540" width="10.628549787626437" height="16" rx="1" fill="#bd581c"><title>v4_fk Write 31.31</title></rect>
+<text x="803" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">64.13 / 31.31</text>
+<text x="563" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="567" width="43.0875932992099" height="16" rx="1" fill="#126590"><title>v3b256 Read 126.9</title></rect>
+<rect x="616.0875932992099" y="567" width="10.724674827368732" height="16" rx="1" fill="#bd581c"><title>v3b256 Write 31.6</title></rect>
+<text x="803" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">126.94 / 31.60</text>
+<text x="22" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 8192</text>
+<text x="98" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="640" width="87.29893803285539" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read 257.2</title></rect>
+<rect x="195.2989380328554" y="640" width="21.599607179144982" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Write 63.64</title></rect>
+<text x="338" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">257.20 / 63.64</text>
+<text x="98" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="667" width="86.47909917019125" height="16" rx="1" fill="#126590"><title>v4_sr Read 254.8</title></rect>
+<rect x="194.47909917019126" y="667" width="21.59724548635821" height="16" rx="1" fill="#bd581c"><title>v4_sr Write 63.63</title></rect>
+<text x="338" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">254.78 / 63.63</text>
+<text x="98" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="694" width="43.70710260706629" height="16" rx="1" fill="#126590"><title>v4_sk Read 128.8</title></rect>
+<rect x="151.7071026070663" y="694" width="21.52925359402325" height="16" rx="1" fill="#bd581c"><title>v4_sk Write 63.43</title></rect>
+<text x="338" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">128.77 / 63.43</text>
+<text x="98" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="721" width="88.68032114708305" height="16" rx="1" fill="#126590"><title>v4_pr Read 261.3</title></rect>
+<rect x="196.68032114708305" y="721" width="21.56428537036037" height="16" rx="1" fill="#bd581c"><title>v4_pr Write 63.53</title></rect>
+<text x="338" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">261.27 / 63.53</text>
+<text x="98" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="748" width="43.73523575447363" height="16" rx="1" fill="#126590"><title>v4_pk Read 128.9</title></rect>
+<rect x="151.73523575447362" y="748" width="21.54063736758756" height="16" rx="1" fill="#bd581c"><title>v4_pk Write 63.46</title></rect>
+<text x="338" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">128.85 / 63.46</text>
+<text x="98" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="775" width="87.35785605290434" height="16" rx="1" fill="#126590"><title>v4_fr Read 257.4</title></rect>
+<rect x="195.35785605290434" y="775" width="21.55916836932236" height="16" rx="1" fill="#bd581c"><title>v4_fr Write 63.52</title></rect>
+<text x="338" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">257.37 / 63.52</text>
+<text x="98" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="802" width="44.007617655881326" height="16" rx="1" fill="#126590"><title>v4_fk Read 129.7</title></rect>
+<rect x="152.00761765588132" y="802" width="21.511188715864787" height="16" rx="1" fill="#bd581c"><title>v4_fk Write 63.38</title></rect>
+<text x="338" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">129.66 / 63.38</text>
+<text x="98" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="829" width="87.32151913055348" height="16" rx="1" fill="#126590"><title>v3b256 Read 257.3</title></rect>
+<rect x="195.3215191305535" y="829" width="21.58974607593004" height="16" rx="1" fill="#bd581c"><title>v3b256 Write 63.61</title></rect>
+<text x="338" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">257.27 / 63.61</text>
+<text x="487" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 16384</text>
+<text x="563" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="640" width="175.12996130724983" height="16" rx="1" fill="#126590"><title>v4_sr_u1 Read 516</title></rect>
+<rect x="748.1299613072498" y="640" width="43.33314719922401" height="16" rx="1" fill="#bd581c"><title>v4_sr_u1 Write 127.7</title></rect>
+<text x="803" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">515.97 / 127.67</text>
+<text x="563" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="667" width="175.60331497817046" height="16" rx="1" fill="#126590"><title>v4_sr Read 517.4</title></rect>
+<rect x="748.6033149781705" y="667" width="43.3405948181437" height="16" rx="1" fill="#bd581c"><title>v4_sr Write 127.7</title></rect>
+<text x="803" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">517.36 / 127.69</text>
+<text x="563" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="694" width="87.58151250313232" height="16" rx="1" fill="#126590"><title>v4_sk Read 258</title></rect>
+<rect x="660.5815125031323" y="694" width="43.2555842361216" height="16" rx="1" fill="#bd581c"><title>v4_sk Write 127.4</title></rect>
+<text x="803" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">258.03 / 127.44</text>
+<text x="563" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="721" width="175.2812339452236" height="16" rx="1" fill="#126590"><title>v4_pr Read 516.4</title></rect>
+<rect x="748.2812339452236" y="721" width="43.31180909772949" height="16" rx="1" fill="#bd581c"><title>v4_pr Write 127.6</title></rect>
+<text x="803" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">516.41 / 127.61</text>
+<text x="563" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="748" width="88.0903951488715" height="16" rx="1" fill="#126590"><title>v4_pk Read 259.5</title></rect>
+<rect x="661.0903951488715" y="748" width="43.279418688324945" height="16" rx="1" fill="#bd581c"><title>v4_pk Write 127.5</title></rect>
+<text x="803" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">259.53 / 127.51</text>
+<text x="563" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="775" width="175.70841030718182" height="16" rx="1" fill="#126590"><title>v4_fr Read 517.7</title></rect>
+<rect x="748.7084103071818" y="775" width="43.29158969281818" height="16" rx="1" fill="#bd581c"><title>v4_fr Write 127.5</title></rect>
+<text x="803" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">517.67 / 127.55</text>
+<text x="563" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="802" width="88.59310424679964" height="16" rx="1" fill="#126590"><title>v4_fk Read 261</title></rect>
+<rect x="661.5931042467996" y="802" width="43.24854059096807" height="16" rx="1" fill="#bd581c"><title>v4_fk Write 127.4</title></rect>
+<text x="803" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">261.01 / 127.42</text>
+<text x="563" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="829" width="175.31678363664554" height="16" rx="1" fill="#126590"><title>v3b256 Read 516.5</title></rect>
+<rect x="748.3167836366456" y="829" width="43.327346550274044" height="16" rx="1" fill="#bd581c"><title>v3b256 Write 127.7</title></rect>
+<text x="803" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">516.52 / 127.65</text></svg>

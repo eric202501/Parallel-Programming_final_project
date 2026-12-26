@@ -1,0 +1,10 @@
+#pragma once
+namespace ppl::build {
+inline constexpr const char* version = "@PROJECT_VERSION@";
+inline constexpr const char* type = "@CMAKE_BUILD_TYPE@";
+inline constexpr const char* cxx = "@CMAKE_CXX_COMPILER_ID@ @CMAKE_CXX_COMPILER_VERSION@";
+inline constexpr const char* cuda = "@CMAKE_CUDA_COMPILER_ID@ @CMAKE_CUDA_COMPILER_VERSION@";
+inline constexpr const char* architectures = "@PPL_CUDA_ARCHITECTURES@";
+inline constexpr const char* cxx_flags = R"flags(@PPL_RECORDED_CXX_FLAGS@)flags";
+inline constexpr const char* cuda_flags = R"flags(@PPL_RECORDED_CUDA_FLAGS@)flags";
+}

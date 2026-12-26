@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="880" viewBox="0 0 950 880" font-family="system-ui, sans-serif"><title>Occupancy</title><rect x="0" y="0" width="950" height="880" rx="2" fill="#ffffff"><title></title></rect><text x="24" y="33" font-size="18" fill="#172d40" text-anchor="start" font-weight="650">Occupancy</text><text x="24" y="59" font-size="13" fill="#52657b" text-anchor="start" font-weight="400">N = 2048   ·   %</text>
+<rect x="470" y="47" width="15" height="11" rx="2" fill="#126590"><title></title></rect>
+<text x="492" y="58" font-size="13" fill="#172d40" text-anchor="start" font-weight="400">Theoretical</text>
+<rect x="670" y="47" width="15" height="11" rx="2" fill="#bd581c"><title></title></rect>
+<text x="692" y="58" font-size="13" fill="#172d40" text-anchor="start" font-weight="400">Achieved</text>
+<text x="22" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 128</text>
+<text x="98" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="116" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Theoretical 100</title></rect>
+<rect x="108" y="125" width="183.4344" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Achieved 83.76</title></rect>
+<text x="338" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 83.8</text>
+<text x="98" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="143" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr Theoretical 100</title></rect>
+<rect x="108" y="152" width="184.2009" height="7" rx="1" fill="#bd581c"><title>v4_sr Achieved 84.11</title></rect>
+<text x="338" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 84.1</text>
+<text x="98" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="170" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sk Theoretical 100</title></rect>
+<rect x="108" y="179" width="188.559" height="7" rx="1" fill="#bd581c"><title>v4_sk Achieved 86.1</title></rect>
+<text x="338" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 86.1</text>
+<text x="98" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="197" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pr Theoretical 100</title></rect>
+<rect x="108" y="206" width="170.3382" height="7" rx="1" fill="#bd581c"><title>v4_pr Achieved 77.78</title></rect>
+<text x="338" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 77.8</text>
+<text x="98" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="224" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pk Theoretical 100</title></rect>
+<rect x="108" y="233" width="184.2666" height="7" rx="1" fill="#bd581c"><title>v4_pk Achieved 84.14</title></rect>
+<text x="338" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 84.1</text>
+<text x="98" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="251" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fr Theoretical 100</title></rect>
+<rect x="108" y="260" width="175.0905" height="7" rx="1" fill="#bd581c"><title>v4_fr Achieved 79.95</title></rect>
+<text x="338" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 80.0</text>
+<text x="98" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="278" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fk Theoretical 100</title></rect>
+<rect x="108" y="287" width="179.2296" height="7" rx="1" fill="#bd581c"><title>v4_fk Achieved 81.84</title></rect>
+<text x="338" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 81.8</text>
+<text x="98" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="305" width="219.0" height="7" rx="1" fill="#126590"><title>v3b256 Theoretical 100</title></rect>
+<rect x="108" y="314" width="183.01829999999998" height="7" rx="1" fill="#bd581c"><title>v3b256 Achieved 83.57</title></rect>
+<text x="338" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 83.6</text>
+<text x="487" y="100" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 256</text>
+<text x="563" y="129" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="116" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Theoretical 100</title></rect>
+<rect x="573" y="125" width="190.1358" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Achieved 86.82</title></rect>
+<text x="803" y="129" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 86.8</text>
+<text x="563" y="156" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="143" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr Theoretical 100</title></rect>
+<rect x="573" y="152" width="190.7271" height="7" rx="1" fill="#bd581c"><title>v4_sr Achieved 87.09</title></rect>
+<text x="803" y="156" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 87.1</text>
+<text x="563" y="183" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="170" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sk Theoretical 100</title></rect>
+<rect x="573" y="179" width="192.1506" height="7" rx="1" fill="#bd581c"><title>v4_sk Achieved 87.74</title></rect>
+<text x="803" y="183" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 87.7</text>
+<text x="563" y="210" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="197" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pr Theoretical 100</title></rect>
+<rect x="573" y="206" width="169.3965" height="7" rx="1" fill="#bd581c"><title>v4_pr Achieved 77.35</title></rect>
+<text x="803" y="210" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 77.3</text>
+<text x="563" y="237" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="224" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pk Theoretical 100</title></rect>
+<rect x="573" y="233" width="181.11300000000003" height="7" rx="1" fill="#bd581c"><title>v4_pk Achieved 82.7</title></rect>
+<text x="803" y="237" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 82.7</text>
+<text x="563" y="264" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="251" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fr Theoretical 100</title></rect>
+<rect x="573" y="260" width="177.3462" height="7" rx="1" fill="#bd581c"><title>v4_fr Achieved 80.98</title></rect>
+<text x="803" y="264" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 81.0</text>
+<text x="563" y="291" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="278" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fk Theoretical 100</title></rect>
+<rect x="573" y="287" width="184.4418" height="7" rx="1" fill="#bd581c"><title>v4_fk Achieved 84.22</title></rect>
+<text x="803" y="291" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 84.2</text>
+<text x="563" y="318" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="305" width="219.0" height="7" rx="1" fill="#126590"><title>v3b256 Theoretical 100</title></rect>
+<rect x="573" y="314" width="195.9174" height="7" rx="1" fill="#bd581c"><title>v3b256 Achieved 89.46</title></rect>
+<text x="803" y="318" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 89.5</text>
+<text x="22" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 1024</text>
+<text x="98" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="378" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Theoretical 100</title></rect>
+<rect x="108" y="387" width="206.6484" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Achieved 94.36</title></rect>
+<text x="338" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 94.4</text>
+<text x="98" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="405" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr Theoretical 100</title></rect>
+<rect x="108" y="414" width="194.66910000000001" height="7" rx="1" fill="#bd581c"><title>v4_sr Achieved 88.89</title></rect>
+<text x="338" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 88.9</text>
+<text x="98" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="432" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sk Theoretical 100</title></rect>
+<rect x="108" y="441" width="208.4223" height="7" rx="1" fill="#bd581c"><title>v4_sk Achieved 95.17</title></rect>
+<text x="338" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 95.2</text>
+<text x="98" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="459" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pr Theoretical 100</title></rect>
+<rect x="108" y="468" width="203.6262" height="7" rx="1" fill="#bd581c"><title>v4_pr Achieved 92.98</title></rect>
+<text x="338" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 93.0</text>
+<text x="98" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="486" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pk Theoretical 100</title></rect>
+<rect x="108" y="495" width="203.8014" height="7" rx="1" fill="#bd581c"><title>v4_pk Achieved 93.06</title></rect>
+<text x="338" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 93.1</text>
+<text x="98" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="513" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fr Theoretical 100</title></rect>
+<rect x="108" y="522" width="204.327" height="7" rx="1" fill="#bd581c"><title>v4_fr Achieved 93.3</title></rect>
+<text x="338" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 93.3</text>
+<text x="98" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="540" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fk Theoretical 100</title></rect>
+<rect x="108" y="549" width="207.96239999999997" height="7" rx="1" fill="#bd581c"><title>v4_fk Achieved 94.96</title></rect>
+<text x="338" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 95.0</text>
+<text x="98" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="567" width="219.0" height="7" rx="1" fill="#126590"><title>v3b256 Theoretical 100</title></rect>
+<rect x="108" y="576" width="197.757" height="7" rx="1" fill="#bd581c"><title>v3b256 Achieved 90.3</title></rect>
+<text x="338" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 90.3</text>
+<text x="487" y="362" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 4096</text>
+<text x="563" y="391" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="378" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Theoretical 100</title></rect>
+<rect x="573" y="387" width="214.1382" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Achieved 97.78</title></rect>
+<text x="803" y="391" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 97.8</text>
+<text x="563" y="418" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="405" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr Theoretical 100</title></rect>
+<rect x="573" y="414" width="211.5102" height="7" rx="1" fill="#bd581c"><title>v4_sr Achieved 96.58</title></rect>
+<text x="803" y="418" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 96.6</text>
+<text x="563" y="445" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="432" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sk Theoretical 100</title></rect>
+<rect x="573" y="441" width="208.6851" height="7" rx="1" fill="#bd581c"><title>v4_sk Achieved 95.29</title></rect>
+<text x="803" y="445" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 95.3</text>
+<text x="563" y="472" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="459" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pr Theoretical 100</title></rect>
+<rect x="573" y="468" width="211.4445" height="7" rx="1" fill="#bd581c"><title>v4_pr Achieved 96.55</title></rect>
+<text x="803" y="472" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 96.5</text>
+<text x="563" y="499" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="486" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pk Theoretical 100</title></rect>
+<rect x="573" y="495" width="201.9618" height="7" rx="1" fill="#bd581c"><title>v4_pk Achieved 92.22</title></rect>
+<text x="803" y="499" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 92.2</text>
+<text x="563" y="526" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="513" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fr Theoretical 100</title></rect>
+<rect x="573" y="522" width="212.2329" height="7" rx="1" fill="#bd581c"><title>v4_fr Achieved 96.91</title></rect>
+<text x="803" y="526" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 96.9</text>
+<text x="563" y="553" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="540" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fk Theoretical 100</title></rect>
+<rect x="573" y="549" width="207.34920000000002" height="7" rx="1" fill="#bd581c"><title>v4_fk Achieved 94.68</title></rect>
+<text x="803" y="553" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 94.7</text>
+<text x="563" y="580" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="567" width="219.0" height="7" rx="1" fill="#126590"><title>v3b256 Theoretical 100</title></rect>
+<rect x="573" y="576" width="214.2258" height="7" rx="1" fill="#bd581c"><title>v3b256 Achieved 97.82</title></rect>
+<text x="803" y="580" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 97.8</text>
+<text x="22" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 8192</text>
+<text x="98" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="108" y="640" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Theoretical 100</title></rect>
+<rect x="108" y="649" width="214.3572" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Achieved 97.88</title></rect>
+<text x="338" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 97.9</text>
+<text x="98" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="108" y="667" width="164.25" height="7" rx="1" fill="#126590"><title>v4_sr Theoretical 75</title></rect>
+<rect x="108" y="676" width="160.0671" height="7" rx="1" fill="#bd581c"><title>v4_sr Achieved 73.09</title></rect>
+<text x="338" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">75.0 / 73.1</text>
+<text x="98" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="108" y="694" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sk Theoretical 100</title></rect>
+<rect x="108" y="703" width="213.963" height="7" rx="1" fill="#bd581c"><title>v4_sk Achieved 97.7</title></rect>
+<text x="338" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 97.7</text>
+<text x="98" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="108" y="721" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pr Theoretical 100</title></rect>
+<rect x="108" y="730" width="212.05769999999998" height="7" rx="1" fill="#bd581c"><title>v4_pr Achieved 96.83</title></rect>
+<text x="338" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 96.8</text>
+<text x="98" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="108" y="748" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pk Theoretical 100</title></rect>
+<rect x="108" y="757" width="208.96980000000002" height="7" rx="1" fill="#bd581c"><title>v4_pk Achieved 95.42</title></rect>
+<text x="338" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 95.4</text>
+<text x="98" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="108" y="775" width="164.25" height="7" rx="1" fill="#126590"><title>v4_fr Theoretical 75</title></rect>
+<rect x="108" y="784" width="161.22780000000003" height="7" rx="1" fill="#bd581c"><title>v4_fr Achieved 73.62</title></rect>
+<text x="338" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">75.0 / 73.6</text>
+<text x="98" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="108" y="802" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fk Theoretical 100</title></rect>
+<rect x="108" y="811" width="192.8076" height="7" rx="1" fill="#bd581c"><title>v4_fk Achieved 88.04</title></rect>
+<text x="338" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 88.0</text>
+<text x="98" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="108" y="829" width="219.0" height="7" rx="1" fill="#126590"><title>v3b256 Theoretical 100</title></rect>
+<rect x="108" y="838" width="215.5617" height="7" rx="1" fill="#bd581c"><title>v3b256 Achieved 98.43</title></rect>
+<text x="338" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 98.4</text>
+<text x="487" y="624" font-size="15" fill="#172d40" text-anchor="start" font-weight="650">H = 16384</text>
+<text x="563" y="653" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr_u1</text>
+<rect x="573" y="640" width="219.0" height="7" rx="1" fill="#126590"><title>v4_sr_u1 Theoretical 100</title></rect>
+<rect x="573" y="649" width="214.8828" height="7" rx="1" fill="#bd581c"><title>v4_sr_u1 Achieved 98.12</title></rect>
+<text x="803" y="653" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 98.1</text>
+<text x="563" y="680" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sr</text>
+<rect x="573" y="667" width="164.25" height="7" rx="1" fill="#126590"><title>v4_sr Theoretical 75</title></rect>
+<rect x="573" y="676" width="160.527" height="7" rx="1" fill="#bd581c"><title>v4_sr Achieved 73.3</title></rect>
+<text x="803" y="680" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">75.0 / 73.3</text>
+<text x="563" y="707" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_sk</text>
+<rect x="573" y="694" width="164.25" height="7" rx="1" fill="#126590"><title>v4_sk Theoretical 75</title></rect>
+<rect x="573" y="703" width="163.155" height="7" rx="1" fill="#bd581c"><title>v4_sk Achieved 74.5</title></rect>
+<text x="803" y="707" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">75.0 / 74.5</text>
+<text x="563" y="734" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pr</text>
+<rect x="573" y="721" width="219.0" height="7" rx="1" fill="#126590"><title>v4_pr Theoretical 100</title></rect>
+<rect x="573" y="730" width="215.496" height="7" rx="1" fill="#bd581c"><title>v4_pr Achieved 98.4</title></rect>
+<text x="803" y="734" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 98.4</text>
+<text x="563" y="761" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_pk</text>
+<rect x="573" y="748" width="164.25" height="7" rx="1" fill="#126590"><title>v4_pk Theoretical 75</title></rect>
+<rect x="573" y="757" width="160.7679" height="7" rx="1" fill="#bd581c"><title>v4_pk Achieved 73.41</title></rect>
+<text x="803" y="761" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">75.0 / 73.4</text>
+<text x="563" y="788" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fr</text>
+<rect x="573" y="775" width="219.0" height="7" rx="1" fill="#126590"><title>v4_fr Theoretical 100</title></rect>
+<rect x="573" y="784" width="216.10920000000002" height="7" rx="1" fill="#bd581c"><title>v4_fr Achieved 98.68</title></rect>
+<text x="803" y="788" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 98.7</text>
+<text x="563" y="815" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v4_fk</text>
+<rect x="573" y="802" width="109.5" height="7" rx="1" fill="#126590"><title>v4_fk Theoretical 50</title></rect>
+<rect x="573" y="811" width="107.4195" height="7" rx="1" fill="#bd581c"><title>v4_fk Achieved 49.05</title></rect>
+<text x="803" y="815" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">50.0 / 49.0</text>
+<text x="563" y="842" font-size="12" fill="#172d40" text-anchor="end" font-weight="400">v3b256</text>
+<rect x="573" y="829" width="219.0" height="7" rx="1" fill="#126590"><title>v3b256 Theoretical 100</title></rect>
+<rect x="573" y="838" width="215.9121" height="7" rx="1" fill="#bd581c"><title>v3b256 Achieved 98.59</title></rect>
+<text x="803" y="842" font-size="12" fill="#172d40" text-anchor="start" font-weight="400">100.0 / 98.6</text></svg>

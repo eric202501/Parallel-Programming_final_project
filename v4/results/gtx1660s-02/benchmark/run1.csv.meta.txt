@@ -1,0 +1,40 @@
+PPL V0 / shared harness 1.0
+Started UTC: 2026-12-16T07:02:12Z
+Build type: Release
+C++ compiler: GNU 15.2.0
+CUDA compiler: NVIDIA 13.5.37
+CUDA architectures: 75
+C++ flags:  -O3 -DNDEBUG
+CUDA flags: -Xptxas=-v -O3 -DNDEBUG -lineinfo -O3
+OS: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+GPU: NVIDIA GeForce GTX 1660 SUPER
+Compute capability: 7.5
+SMs: 22
+Device memory bytes: 6442123264
+CUDA driver API version: 13.5
+CUDA runtime version: 13.5
+Command arguments: "./build/ppl_bench" "--impl" "v1,v4_sr,v4_sk,v3b256,v4_pr,v4_pk,v2,v4_fr,v4_fk,v3,v4_sr_u1,v3b256u1,v3b512" "--mode" "bench" "--suite" "sweep" "--seed" "2026" "--warmup" "20" "--repeats" "100" "--trials" "7" "--csv" "results/gtx1660s-02/benchmark/run1.csv"
+Epsilon (FP32): 9.99999997475e-07
+Tolerance: abs(error) <= 1e-05 + 0.0001 * abs(reference)
+Cache policy: reuse the same resident inputs; no cache flush between invocations.
+GPU timing: CUDA events around repeated complete operator launches; divide by repeats.
+Host timing: repeated launch + error check + stream completion sync; divide by repeats.
+Timing exclusions: allocation, H2D/D2H copies, reference, validation, profiling.
+Trial statistics: interpolated p25/median/p75 of per-trial averages.
+Clock control: none; Windows display activity and other GPU jobs can affect results.
+Adapter-specific compiler options are the adapter author's responsibility to record.
+Implementation v1: Separate add + RMSNorm
+Implementation v4_sr: Striped scalar, recompute
+Implementation v4_sk: Striped scalar, retain
+Implementation v3b256: Block 256, auto unroll
+Implementation v4_pr: Packed scalar, recompute
+Implementation v4_pk: Packed scalar, retain
+Implementation v2: Fused tree reduction
+Implementation v4_fr: float4, recompute
+Implementation v4_fk: float4, retain
+Implementation v3: Frozen mapping policy
+Implementation v4_sr_u1: Striped scalar, recompute, unroll 1
+Implementation v3b256u1: Block 256, unroll 1
+Implementation v3b512: Block 512, auto unroll
+Finished UTC: 2026-12-16T07:04:32Z
+Exit code: 0

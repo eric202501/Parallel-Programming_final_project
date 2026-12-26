@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="433" viewBox="0 0 900 433" font-family="system-ui, sans-serif"><title>Retention · float4</title><rect x="0" y="0" width="900" height="433" rx="2" fill="#ffffff"><title></title></rect><text x="24" y="33" font-size="18" fill="#172d40" text-anchor="start" font-weight="650">Retention · float4</text><text x="24" y="57" font-size="13" fill="#52657b" text-anchor="start" font-weight="400">v4_fr / v4_fk  ·  GPU event 中位數比值</text>
+<text x="93" y="92" font-size="13" fill="#52657b" text-anchor="end" font-weight="400">N  /  H</text>
+<text x="165" y="92" font-size="13" fill="#52657b" text-anchor="middle" font-weight="400">128</text>
+<text x="273" y="92" font-size="13" fill="#52657b" text-anchor="middle" font-weight="400">256</text>
+<text x="381" y="92" font-size="13" fill="#52657b" text-anchor="middle" font-weight="400">768</text>
+<text x="489" y="92" font-size="13" fill="#52657b" text-anchor="middle" font-weight="400">1024</text>
+<text x="597" y="92" font-size="13" fill="#52657b" text-anchor="middle" font-weight="400">4096</text>
+<text x="705" y="92" font-size="13" fill="#52657b" text-anchor="middle" font-weight="400">8192</text>
+<text x="813" y="92" font-size="13" fill="#52657b" text-anchor="middle" font-weight="400">16384</text>
+<text x="93" y="131" font-size="13" fill="#52657b" text-anchor="end" font-weight="400">1</text>
+<rect x="112" y="105" width="104" height="42" rx="4" fill="#edf1f5"><title>N=1, H=128, 4/9 wins, paired IQR 0.989–1.032</title></rect>
+<text x="164" y="131" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.017×</text>
+<rect x="220" y="105" width="104" height="42" rx="4" fill="#edf1f5"><title>N=1, H=256, 5/9 wins, paired IQR 0.974–1.022</title></rect>
+<text x="272" y="131" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.991×</text>
+<rect x="328" y="105" width="104" height="42" rx="4" fill="#edf1f5"><title>N=1, H=768, 6/9 wins, paired IQR 1.000–1.022</title></rect>
+<text x="380" y="131" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.019×</text>
+<rect x="436" y="105" width="104" height="42" rx="4" fill="#edf1f5"><title>N=1, H=1024, 4/9 wins, paired IQR 0.954–1.020</title></rect>
+<text x="488" y="131" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.985×</text>
+<rect x="544" y="105" width="104" height="42" rx="4" fill="#edf1f5"><title>N=1, H=4096, 4/9 wins, paired IQR 0.965–1.012</title></rect>
+<text x="596" y="131" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.990×</text>
+<rect x="652" y="105" width="104" height="42" rx="4" fill="#97c6c1"><title>N=1, H=8192, 8/9 wins, paired IQR 1.102–1.136</title></rect>
+<text x="704" y="131" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.109×</text>
+<rect x="760" y="105" width="104" height="42" rx="4" fill="#7ab6b0"><title>N=1, H=16384, 7/9 wins, paired IQR 1.019–1.172</title></rect>
+<text x="812" y="131" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.185×</text>
+<text x="93" y="177" font-size="13" fill="#52657b" text-anchor="end" font-weight="400">8</text>
+<rect x="112" y="151" width="104" height="42" rx="4" fill="#edf1f5"><title>N=8, H=128, 3/9 wins, paired IQR 0.960–1.083</title></rect>
+<text x="164" y="177" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.008×</text>
+<rect x="220" y="151" width="104" height="42" rx="4" fill="#edf1f5"><title>N=8, H=256, 5/9 wins, paired IQR 0.978–1.008</title></rect>
+<text x="272" y="177" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.008×</text>
+<rect x="328" y="151" width="104" height="42" rx="4" fill="#edf1f5"><title>N=8, H=768, 5/9 wins, paired IQR 0.959–1.034</title></rect>
+<text x="380" y="177" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.001×</text>
+<rect x="436" y="151" width="104" height="42" rx="4" fill="#edf1f5"><title>N=8, H=1024, 6/9 wins, paired IQR 0.996–1.027</title></rect>
+<text x="488" y="177" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.004×</text>
+<rect x="544" y="151" width="104" height="42" rx="4" fill="#edf1f5"><title>N=8, H=4096, 5/9 wins, paired IQR 0.985–1.018</title></rect>
+<text x="596" y="177" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.008×</text>
+<rect x="652" y="151" width="104" height="42" rx="4" fill="#edf1f5"><title>N=8, H=8192, 8/9 wins, paired IQR 1.027–1.121</title></rect>
+<text x="704" y="177" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.025×</text>
+<rect x="760" y="151" width="104" height="42" rx="4" fill="#77b4ae"><title>N=8, H=16384, 9/9 wins, paired IQR 1.176–1.238</title></rect>
+<text x="812" y="177" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.195×</text>
+<text x="93" y="223" font-size="13" fill="#52657b" text-anchor="end" font-weight="400">32</text>
+<rect x="112" y="197" width="104" height="42" rx="4" fill="#edf1f5"><title>N=32, H=128, 5/9 wins, paired IQR 0.975–1.027</title></rect>
+<text x="164" y="223" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.988×</text>
+<rect x="220" y="197" width="104" height="42" rx="4" fill="#edf1f5"><title>N=32, H=256, 3/9 wins, paired IQR 0.960–1.017</title></rect>
+<text x="272" y="223" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.027×</text>
+<rect x="328" y="197" width="104" height="42" rx="4" fill="#e6c6b8"><title>N=32, H=768, 1/9 wins, paired IQR 0.940–0.993</title></rect>
+<text x="380" y="223" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.960×</text>
+<rect x="436" y="197" width="104" height="42" rx="4" fill="#edf1f5"><title>N=32, H=1024, 2/9 wins, paired IQR 0.962–0.996</title></rect>
+<text x="488" y="223" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.975×</text>
+<rect x="544" y="197" width="104" height="42" rx="4" fill="#89beb9"><title>N=32, H=4096, 9/9 wins, paired IQR 1.043–1.196</title></rect>
+<text x="596" y="223" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.145×</text>
+<rect x="652" y="197" width="104" height="42" rx="4" fill="#6baea7"><title>N=32, H=8192, 8/9 wins, paired IQR 1.217–1.250</title></rect>
+<text x="704" y="223" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.227×</text>
+<rect x="760" y="197" width="104" height="42" rx="4" fill="#1f8479"><title>N=32, H=16384, 8/9 wins, paired IQR 1.437–1.461</title></rect>
+<text x="812" y="223" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.463×</text>
+<text x="93" y="269" font-size="13" fill="#52657b" text-anchor="end" font-weight="400">128</text>
+<rect x="112" y="243" width="104" height="42" rx="4" fill="#b1d4d1"><title>N=128, H=128, 7/9 wins, paired IQR 1.020–1.074</title></rect>
+<text x="164" y="269" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.045×</text>
+<rect x="220" y="243" width="104" height="42" rx="4" fill="#edf1f5"><title>N=128, H=256, 3/9 wins, paired IQR 0.975–1.007</title></rect>
+<text x="272" y="269" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.981×</text>
+<rect x="328" y="243" width="104" height="42" rx="4" fill="#edf1f5"><title>N=128, H=768, 7/9 wins, paired IQR 1.002–1.050</title></rect>
+<text x="380" y="269" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.019×</text>
+<rect x="436" y="243" width="104" height="42" rx="4" fill="#edf1f5"><title>N=128, H=1024, 4/9 wins, paired IQR 0.979–1.043</title></rect>
+<text x="488" y="269" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.043×</text>
+<rect x="544" y="243" width="104" height="42" rx="4" fill="#3a938a"><title>N=128, H=4096, 8/9 wins, paired IQR 1.358–1.393</title></rect>
+<text x="596" y="269" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.374×</text>
+<rect x="652" y="243" width="104" height="42" rx="4" fill="#007367"><title>N=128, H=8192, 9/9 wins, paired IQR 1.603–1.608</title></rect>
+<text x="704" y="269" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.606×</text>
+<rect x="760" y="243" width="104" height="42" rx="4" fill="#027468"><title>N=128, H=16384, 9/9 wins, paired IQR 1.562–1.564</title></rect>
+<text x="812" y="269" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.563×</text>
+<text x="93" y="315" font-size="13" fill="#52657b" text-anchor="end" font-weight="400">512</text>
+<rect x="112" y="289" width="104" height="42" rx="4" fill="#edf1f5"><title>N=512, H=128, 6/9 wins, paired IQR 0.992–1.033</title></rect>
+<text x="164" y="315" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.014×</text>
+<rect x="220" y="289" width="104" height="42" rx="4" fill="#edf1f5"><title>N=512, H=256, 3/9 wins, paired IQR 0.973–1.009</title></rect>
+<text x="272" y="315" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.989×</text>
+<rect x="328" y="289" width="104" height="42" rx="4" fill="#edf1f5"><title>N=512, H=768, 3/9 wins, paired IQR 0.994–1.006</title></rect>
+<text x="380" y="315" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.997×</text>
+<rect x="436" y="289" width="104" height="42" rx="4" fill="#b0d4d0"><title>N=512, H=1024, 7/9 wins, paired IQR 1.021–1.077</title></rect>
+<text x="488" y="315" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.047×</text>
+<rect x="544" y="289" width="104" height="42" rx="4" fill="#007367"><title>N=512, H=4096, 9/9 wins, paired IQR 1.584–1.586</title></rect>
+<text x="596" y="315" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.585×</text>
+<rect x="652" y="289" width="104" height="42" rx="4" fill="#007367"><title>N=512, H=8192, 9/9 wins, paired IQR 1.637–1.639</title></rect>
+<text x="704" y="315" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.638×</text>
+<rect x="760" y="289" width="104" height="42" rx="4" fill="#007367"><title>N=512, H=16384, 9/9 wins, paired IQR 1.585–1.585</title></rect>
+<text x="812" y="315" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.585×</text>
+<text x="93" y="361" font-size="13" fill="#52657b" text-anchor="end" font-weight="400">2048</text>
+<rect x="112" y="335" width="104" height="42" rx="4" fill="#edf1f5"><title>N=2048, H=128, 3/9 wins, paired IQR 0.988–1.007</title></rect>
+<text x="164" y="361" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">0.992×</text>
+<rect x="220" y="335" width="104" height="42" rx="4" fill="#b7d7d4"><title>N=2048, H=256, 7/9 wins, paired IQR 1.014–1.038</title></rect>
+<text x="272" y="361" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.031×</text>
+<rect x="328" y="335" width="104" height="42" rx="4" fill="#edf1f5"><title>N=2048, H=768, 9/9 wins, paired IQR 1.012–1.014</title></rect>
+<text x="380" y="361" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.012×</text>
+<rect x="436" y="335" width="104" height="42" rx="4" fill="#a3ccc8"><title>N=2048, H=1024, 9/9 wins, paired IQR 1.079–1.083</title></rect>
+<text x="488" y="361" font-size="14" fill="#172d40" text-anchor="middle" font-weight="600">1.080×</text>
+<rect x="544" y="335" width="104" height="42" rx="4" fill="#007367"><title>N=2048, H=4096, 9/9 wins, paired IQR 1.603–1.605</title></rect>
+<text x="596" y="361" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.604×</text>
+<rect x="652" y="335" width="104" height="42" rx="4" fill="#007367"><title>N=2048, H=8192, 9/9 wins, paired IQR 1.644–1.644</title></rect>
+<text x="704" y="361" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.644×</text>
+<rect x="760" y="335" width="104" height="42" rx="4" fill="#007367"><title>N=2048, H=16384, 9/9 wins, paired IQR 1.596–1.597</title></rect>
+<text x="812" y="361" font-size="14" fill="white" text-anchor="middle" font-weight="600">1.597×</text>
+<text x="24" y="411" font-size="13" fill="#52657b" text-anchor="start" font-weight="400">綠色為分母較快，橘色為分母較慢。灰色代表差距小或配對結果不穩定。</text></svg>

@@ -1,0 +1,5 @@
+build*/
+results/
+*.ncu-rep
+*.ncu-repz
+__pycache__/
